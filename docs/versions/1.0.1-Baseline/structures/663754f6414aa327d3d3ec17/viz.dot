@@ -1,0 +1,27 @@
+digraph  { 
+        graph [overlap=false splines=true nodesep=0.6 ranksep=0.8]
+        node [color=black fillcolor=wheat fontname=Arial fontsize=7]
+        edge [fontname=Arial fontsize=7 labelfontname=Arial labelfontsize=7 labeldistance=1.5]
+    
+        
+        structure_663754f6414aa327d3d3ec17 [ label=<<table border='0' cellborder='1' cellspacing='0'>
+            <tr>
+                <td colspan='3' bgcolor='grey'> Geographic Extent</td>
+            </tr>
+            <tr>
+                <td bgcolor='grey'>Attribute</td><td bgcolor='grey'>Data Type</td><td bgcolor='grey'>Occurs</td>
+            </tr>
+                        <tr><td align='left' balign='left' valign='top'>Coordinate</td><td align='left' balign='left' valign='top'>Coordinate</td><td PORT='attribute_6637555d414aa327d3d3eccd' align='left' balign='left' valign='top'>many</td></tr>
+        </table>>, shape=plaintext, fillcolor="grey", URL="structure_663754f6414aa327d3d3ec17"]; 
+        structure_663754f6414aa327d3d3ec17_structure_66320abf414aa327d3d38104 [ label=<<table border='0' cellborder='1' cellspacing='0'>
+            <tr>
+                <td colspan='3' bgcolor='grey'> Coordinate</td>
+            </tr>
+            <tr>
+                <td bgcolor='grey'>Attribute</td><td bgcolor='grey'>Data Type</td><td bgcolor='grey'>Occurs</td>
+            </tr>
+                        <tr><td align='left' balign='left' valign='top'>Latitude</td><td align='left' balign='left' valign='top'>number</td><td PORT='attribute_66320af6414aa327d3d3813b' align='left' balign='left' valign='top'>once</td></tr>
+                        <tr><td align='left' balign='left' valign='top'>Longitude</td><td align='left' balign='left' valign='top'>number</td><td PORT='attribute_66320b44414aa327d3d38171' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, fillcolor="grey", URL="structure_66320abf414aa327d3d38104"]; 
+        structure_663754f6414aa327d3d3ec17:attribute_6637555d414aa327d3d3eccd -> structure_663754f6414aa327d3d3ec17_structure_66320abf414aa327d3d38104 [style="solid"  arrowhead=none arrowtail=none];}
+        

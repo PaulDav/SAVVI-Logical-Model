@@ -1,0 +1,24 @@
+digraph  { 
+        graph [overlap=false splines=true nodesep=0.6 ranksep=0.8]
+        node [color=black fillcolor=wheat fontname=Arial fontsize=7]
+        edge [fontname=Arial fontsize=7 labelfontname=Arial labelfontsize=7 labeldistance=1.5]
+    
+        
+        entity_66374207414aa327d3d3c36f [ label=<<table border='0' cellborder='1' cellspacing='0'>
+                <tr>
+                    <td colspan='3' bgcolor='wheat'> Assessment</td></tr>
+                <tr><td bgcolor='wheat'>Attribute</td><td bgcolor='wheat'>Data Type</td><td bgcolor='wheat'>Occurs</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Situation</td><td align='left' balign='left' valign='top'>text</td><td PORT='attribute_66374490414aa327d3d3c4ce' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Findings</td><td align='left' balign='left' valign='top'>text</td><td PORT='attribute_66374490414aa327d3d3c4cf' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Date</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_66374490414aa327d3d3c4d0' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, URL="entity_66374207414aa327d3d3c36f"]; 
+        concept_66191b2bae822d377fe42a67 [ label="Responsible
+Organisation", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_66191b2bae822d377fe42a67"]; 
+        concept_661a5167ae822d377fe43f00 [ label="Case", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_661a5167ae822d377fe43f00"]; 
+        concept_661906c3ae822d377fe41a6f [ label="Need", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_661906c3ae822d377fe41a6f"]; 
+        concept_659d51572deb9564771d98b7 [ label="Vulnerability", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_659d51572deb9564771d98b7"]; 
+        concept_66191b2bae822d377fe42a67 -> entity_66374207414aa327d3d3c36f [style="solid" xlabel="makes\l" ];
+        concept_661a5167ae822d377fe43f00 -> entity_66374207414aa327d3d3c36f [style="solid" xlabel="contains\l" ];
+        entity_66374207414aa327d3d3c36f -> concept_661906c3ae822d377fe41a6f [style="solid" xlabel="identifies\l" ];
+        entity_66374207414aa327d3d3c36f -> concept_659d51572deb9564771d98b7 [style="solid" xlabel="assesses risk\l" ];}
+        

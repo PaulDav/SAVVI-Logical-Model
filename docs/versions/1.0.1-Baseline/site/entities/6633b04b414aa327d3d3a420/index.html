@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organisation</title>
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <nav aria-label="Breadcrumb" id="breadcrumb" hidden></nav>
+  <main class="page-content" id="main-content">
+    <h1 id="organisation">Organisation</h1>
+<h2 id="implements-concepts-from-savvi-concept-model">Implements Concepts from SAVVI Concept Model</h2>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lead Organisation</td>
+<td>An organisation responsible for coordinating a vulnerability initiative, and with remit for the PURPOSE.</td>
+</tr>
+<tr>
+<td>Responsible Organisation</td>
+<td>An organisation who is made responsible for a CASE.</td>
+</tr>
+<tr>
+<td>Delivery Organisation</td>
+<td>A service provider who delivers actions that respond to a NEED.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="../../entities/6633b04b414aa327d3d3a420/image.svg" alt="Organisation" /></p>
+<h2 id="attributes">Attributes</h2>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Name</td>
+<td></td>
+<td>line</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Department</td>
+<td></td>
+<td>line</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Contact Person</td>
+<td></td>
+<td>line</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Contact Point</td>
+<td></td>
+<td><a href="../../structures/6633b216414aa327d3d3aa28/index.html">Contact Point</a></td>
+<td>many</td>
+</tr>
+<tr>
+<td>Identifier</td>
+<td>Reference by which the organisation is known, e.g.  * GDS Register of Local Authorities * Companies House Number * Charity Number</td>
+<td><a href="../../structures/66320049414aa327d3d37720/index.html">Identifier</a></td>
+<td>many</td>
+</tr>
+</tbody>
+</table>
+<h2 id="relationships">Relationships</h2>
+<ul>
+<li><a href="../../relationships/6633b3be414aa327d3d3add0/index.html">Responsible Organisation responsible for Case</a> → <a href="../../entities/66324d26414aa327d3d39841/index.html">Case</a></li>
+<li><a href="../../relationships/66374156414aa327d3d3bfc4/index.html">Delivery Organisation determines Plan</a> → <a href="../../entities/66373fd1414aa327d3d3bbc2/index.html">Plan</a></li>
+<li><a href="../../relationships/66373e69414aa327d3d3b886/index.html">Delivery Organisation provides Service</a> → <a href="../../entities/66373b7a414aa327d3d3b5db/index.html">Service</a></li>
+<li><a href="../../relationships/6633b7f8414aa327d3d3b2c7/index.html">Delivery Organisation performs Action</a> → <a href="../../entities/6633b710414aa327d3d3b091/index.html">Action</a></li>
+</ul>
+  </main>
+  <script>(function(){
+  var K='dsd_trail',pid="entities/6633b04b414aa327d3d3a420",ptitle="Organisation",phref="entities/6633b04b414aa327d3d3a420/index.html";
+  var rootPfx="../../";
+  function h(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  var nav=document.getElementById('breadcrumb');
+  var trail=[];
+  try{trail=JSON.parse(sessionStorage.getItem(K)||'[]');}catch(e){}
+  var idx=-1;
+  for(var i=0;i<trail.length;i++){if(trail[i].id===pid){idx=i;break;}}
+  if(idx>=0){trail=trail.slice(0,idx+1);}
+  else{trail.push({id:pid,href:phref,title:ptitle});}
+  sessionStorage.setItem(K,JSON.stringify(trail));
+  if(!nav)return;
+  var ht="SAVVI Logical Model";
+  var c='<ol><li><a href="'+rootPfx+'index.html">'+h(ht)+'</a></li>';
+  for(var j=0;j<trail.length-1;j++){c+='<li><a href="'+rootPfx+h(trail[j].href)+'">'+h(trail[j].title)+'</a></li>';}
+  c+='<li><span aria-current="page">'+h(ptitle)+'</span></li></ol>';
+  nav.innerHTML=c;
+  nav.removeAttribute('hidden');
+})();</script>
+</body>
+</html>

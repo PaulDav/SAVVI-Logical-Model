@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Service</title>
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <nav aria-label="Breadcrumb" id="breadcrumb" hidden></nav>
+  <main class="page-content" id="main-content">
+    <h1 id="service">Service</h1>
+<h2 id="implements-concepts-from-savvi-concept-model">Implements Concepts from SAVVI Concept Model</h2>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Service</td>
+<td>The ability for a Delivery Organisation to carry out one or more predetermined methods designed to deliver an OUTCOME.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="../../entities/66373b7a414aa327d3d3b5db/image.svg" alt="Service" /></p>
+<h2 id="attributes">Attributes</h2>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Name</td>
+<td>The name of the Service.</td>
+<td>line</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Identifier</td>
+<td>An Identifier that can be looked up, to provide more information about the Service, such as contact information, eligibility, opening times and so on.</td>
+<td><a href="../../structures/66320049414aa327d3d37720/index.html">Identifier</a></td>
+<td>once</td>
+</tr>
+<tr>
+<td>Type</td>
+<td>A categorisation of the type of Service</td>
+<td><a href="../../structures/6632051e414aa327d3d37b8e/index.html">Type</a></td>
+<td>many</td>
+</tr>
+<tr>
+<td>URL</td>
+<td>A URL to a web page to give more information about a Service</td>
+<td>line</td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h2 id="relationships">Relationships</h2>
+<ul>
+<li><a href="../../relationships/669e2c5a802c88db048af7db/index.html">Service referral from Referral</a> → <a href="../../entities/669e29e7802c88db048af009/index.html">Referral</a></li>
+<li><a href="../../relationships/66373e69414aa327d3d3b886/index.html">Delivery Organisation provides Service</a> ← <a href="../../entities/6633b04b414aa327d3d3a420/index.html">Organisation</a></li>
+</ul>
+  </main>
+  <script>(function(){
+  var K='dsd_trail',pid="entities/66373b7a414aa327d3d3b5db",ptitle="Service",phref="entities/66373b7a414aa327d3d3b5db/index.html";
+  var rootPfx="../../";
+  function h(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  var nav=document.getElementById('breadcrumb');
+  var trail=[];
+  try{trail=JSON.parse(sessionStorage.getItem(K)||'[]');}catch(e){}
+  var idx=-1;
+  for(var i=0;i<trail.length;i++){if(trail[i].id===pid){idx=i;break;}}
+  if(idx>=0){trail=trail.slice(0,idx+1);}
+  else{trail.push({id:pid,href:phref,title:ptitle});}
+  sessionStorage.setItem(K,JSON.stringify(trail));
+  if(!nav)return;
+  var ht="SAVVI Logical Model";
+  var c='<ol><li><a href="'+rootPfx+'index.html">'+h(ht)+'</a></li>';
+  for(var j=0;j<trail.length-1;j++){c+='<li><a href="'+rootPfx+h(trail[j].href)+'">'+h(trail[j].title)+'</a></li>';}
+  c+='<li><span aria-current="page">'+h(ptitle)+'</span></li></ol>';
+  nav.innerHTML=c;
+  nav.removeAttribute('hidden');
+})();</script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+    "name": "Type",
+    "description": "To tag a thing with a type.",
+    "Attributes": [
+        {
+            "name": "Scheme",
+            "description": "To define the scheme that that the type is taken from. e.g. 'LG Inform Circumstance List'",
+            "dataType": "lookup",
+            "occurs": "once",
+            "_id": "663205a1414aa327d3d37bc1"
+        },
+        {
+            "name": "Term",
+            "description": "A term that represents a type. e.g. 'unemployed'.  Where a scheme has been defined, this should be a term from that scheme.",
+            "dataType": "line",
+            "occurs": "once",
+            "required": "yes",
+            "_id": "663205a1414aa327d3d37bc2"
+        },
+        {
+            "name": "URI",
+            "description": "A persistent identifier for the Term. This should be an HTTP Resolvable Identifier - see [Persistent resolvable identifiers - GOV.UK (www.gov.uk)](https://www.gov.uk/government/publications/open-standards-for-government/persistent-resolvable-identifiers)",
+            "dataType": "line",
+            "occurs": "once",
+            "_id": "663205a1414aa327d3d37bc3"
+        }
+    ],
+    "status": "in use",
+    "_id": "6632051e414aa327d3d37b8e",
+    "createdAt": "2025-04-07T15:36:39.330Z",
+    "updatedAt": "2025-04-07T15:36:39.330Z",
+    "DataDictionary": {
+        "_id": "6631fa5d414aa327d3d372aa",
+        "name": "SAVVI Dictionary",
+        "prefix": "savviD",
+        "idUser": 1,
+        "status": "published",
+        "seq": 1,
+        "createdAt": "2024-05-01T08:16:29.391Z",
+        "updatedAt": "2026-03-11T08:26:13.047Z",
+        "__v": 0,
+        "namespace": "http://def.savviuk.org/dictionary#"
+    }
+}

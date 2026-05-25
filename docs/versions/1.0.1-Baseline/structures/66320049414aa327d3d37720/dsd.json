@@ -1,0 +1,43 @@
+{
+    "name": "Identifier",
+    "Attributes": [
+        {
+            "name": "Scheme",
+            "description": "The name of a controlled set of identifiers.",
+            "dataType": "lookup",
+            "occurs": "once",
+            "_id": "663200e5414aa327d3d3773b"
+        },
+        {
+            "name": "Reference",
+            "description": "A reference to uniquely identify a thing",
+            "dataType": "line",
+            "occurs": "once",
+            "required": "yes",
+            "_id": "663200e5414aa327d3d3773c"
+        },
+        {
+            "name": "Pseudonymised?",
+            "description": "To indicate that the reference is pseudonymised",
+            "dataType": "yes/no",
+            "occurs": "once",
+            "_id": "663200e5414aa327d3d3773d"
+        }
+    ],
+    "status": "in use",
+    "_id": "66320049414aa327d3d37720",
+    "createdAt": "2025-04-07T15:36:39.330Z",
+    "updatedAt": "2026-03-09T17:06:30.486Z",
+    "DataDictionary": {
+        "_id": "6631fa5d414aa327d3d372aa",
+        "name": "SAVVI Dictionary",
+        "prefix": "savviD",
+        "idUser": 1,
+        "status": "published",
+        "seq": 1,
+        "createdAt": "2024-05-01T08:16:29.391Z",
+        "updatedAt": "2026-03-11T08:26:13.047Z",
+        "__v": 0,
+        "namespace": "http://def.savviuk.org/dictionary#"
+    }
+}

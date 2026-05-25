@@ -1,0 +1,38 @@
+{
+    "name": "Coordinate",
+    "description": "The absolute geographic location of a Location, expressed using the WGS84 datum.",
+    "Attributes": [
+        {
+            "name": "Latitude",
+            "description": "The latitude of a position expressed using the WGS84 datum.",
+            "dataType": "number",
+            "occurs": "once",
+            "required": "yes",
+            "_id": "66320af6414aa327d3d3813b"
+        },
+        {
+            "name": "Longitude",
+            "description": "The longitude of a position expressed using the WGS84 datum.",
+            "dataType": "number",
+            "occurs": "once",
+            "required": "yes",
+            "_id": "66320b44414aa327d3d38171"
+        }
+    ],
+    "status": "in use",
+    "_id": "66320abf414aa327d3d38104",
+    "createdAt": "2025-04-07T15:36:39.330Z",
+    "updatedAt": "2025-04-07T15:36:39.330Z",
+    "DataDictionary": {
+        "_id": "6631fa5d414aa327d3d372aa",
+        "name": "SAVVI Dictionary",
+        "prefix": "savviD",
+        "idUser": 1,
+        "status": "published",
+        "seq": 1,
+        "createdAt": "2024-05-01T08:16:29.391Z",
+        "updatedAt": "2026-03-11T08:26:13.047Z",
+        "__v": 0,
+        "namespace": "http://def.savviuk.org/dictionary#"
+    }
+}

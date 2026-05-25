@@ -1,0 +1,1907 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAVVI Logical Model</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+                   Oxygen, Ubuntu, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #1a1a1a;          /* contrast ratio > 7:1 on white — WCAG AAA */
+      background: #ffffff;
+      margin: 0;
+      padding: 0;
+    }
+
+    .page-content {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+    }
+
+    /* ── Typography ── */
+    h1, h2, h3, h4, h5, h6 {
+      line-height: 1.25;
+      margin-top: 1.5em;
+      margin-bottom: 0.4em;
+    }
+    h1 { font-size: 2rem;    border-bottom: 2px solid #949494; padding-bottom: 0.3em; }
+    h2 { font-size: 1.5rem;  border-bottom: 1px solid #949494; padding-bottom: 0.2em; }
+    h3 { font-size: 1.25rem; }
+    h4 { font-size: 1.1rem;  }
+    p  { margin: 0.4em 0 0.9em; }
+
+    a       { color: #0550ae; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    a:focus { outline: 2px solid #0550ae; outline-offset: 2px; } /* keyboard nav */
+
+    /* ── Images — fluid, never overflow ── */
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1em 0;
+    }
+
+    /* ── Tables — horizontally scrollable on small screens ── */
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      display: block;
+      overflow-x: auto;          /* scroll rather than overflow on narrow screens */
+      -webkit-overflow-scrolling: touch;
+    }
+    th, td {
+      border: 1px solid #949494;
+      padding: 0.45em 0.75em;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f6f8fa;
+      font-weight: 600;
+    }
+    tr:nth-child(even) td { background: #f9f9f9; }
+
+    /* ── Code ── */
+    code {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 0.875em;
+      background: #f0f0f0;
+      padding: 0.1em 0.3em;
+      border-radius: 3px;
+    }
+    pre {
+      background: #f6f8fa;
+      border: 1px solid #949494;
+      border-radius: 6px;
+      padding: 1em;
+      overflow-x: auto;
+    }
+    pre code { background: none; padding: 0; font-size: 0.875em; }
+
+    /* ── Blockquotes (used for version sections) ── */
+    blockquote {
+      border-left: 4px solid #949494;
+      margin: 0.5em 0;
+      padding: 0.25em 1em;
+      color: #555;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #949494;
+      margin: 2em 0;
+    }
+
+    /* ── Skip link (site pages only; harmless in makeHtmlPage which has no .skip-link element) ── */
+    .skip-link { position: absolute; top: -40px; left: 0; background: #0550ae; color: #fff; padding: 0.5rem 1rem; z-index: 100; text-decoration: none; }
+    .skip-link:focus { top: 0; }
+    /* ── Breadcrumb (site pages only; harmless without a #breadcrumb element) ── */
+    #breadcrumb { padding: 0.5rem 1.5rem; font-size: 0.875em; background: #f6f8fa; border-bottom: 1px solid #949494; }
+    #breadcrumb ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; }
+    #breadcrumb li { display: flex; align-items: center; }
+    #breadcrumb li + li::before { content: '›'; margin: 0 0.4rem; color: #57606a; }
+    #breadcrumb a { color: #0550ae; }
+
+    /* ── Responsive breakpoint ── */
+    @media (max-width: 640px) {
+      .page-content { padding: 1rem; }
+      h1 { font-size: 1.5rem; }
+      h2 { font-size: 1.25rem; }
+    }
+
+    /* ── Print ── */
+    @media print {
+      a            { color: #000; }
+      a::after     { content: ' (' attr(href) ')'; font-size: 0.8em; color: #555; }
+      .page-content { max-width: 100%; padding: 0; }
+      table        { display: table; overflow: visible; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-content" id="main-content">
+    <h1 id="logical-model-savvi-logical-model">logical model: SAVVI Logical Model</h1>
+<blockquote>
+  <h2 id="version-101---baseline">Version: 1.0.1 - Baseline</h2>
+  <p><em>Created: 25 March 2026</em></p>
+  <p>For publication by the Government Digital Service as the baseline for the Vulnerability Working Group to continue to test and develop.</p>
+  <p>improved definition of 'Extent' in the Place entity.</p>
+</blockquote>
+<p><strong>Namespace:</strong> <code>http://def.savviuk.org/logical#</code><br />
+<strong>Default Prefix:</strong> <code>savviL</code>  </p>
+<p><img src="./image.svg" alt="SAVVI Logical Model" /></p>
+<h2 id="renditions">Renditions</h2>
+<table>
+<thead>
+<tr>
+<th>Format</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Graphviz DOT</td>
+<td><a href="./viz.dot">viz.dot</a></td>
+</tr>
+<tr>
+<td>DSD JSON</td>
+<td><a href="./dsd.json">dsd.json</a></td>
+</tr>
+<tr>
+<td>CSV</td>
+<td><a href="./logicalmodel.csv">logicalmodel.csv</a></td>
+</tr>
+<tr>
+<td>RDF Schema (Turtle)</td>
+<td><a href="./logicalmodel.ttl">logicalmodel.ttl</a></td>
+</tr>
+<tr>
+<td>XSD</td>
+<td><a href="./SAVVI_Logical_Model.xsd">SAVVI<em>Logical</em>Model.xsd</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="index">Index</h2>
+<h3 id="entities">Entities</h3>
+<table>
+<thead>
+<tr>
+<th>Entity</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#action">Action</a></td>
+<td><em>Implements Concepts</em><br>• Action — An action that has been carried out as a part of responding to a NEED.</td>
+</tr>
+<tr>
+<td><a href="#assessment">Assessment</a></td>
+<td><em>Implements Concepts</em><br>• Assessment — An understanding of NEEDs and circumstances.</td>
+</tr>
+<tr>
+<td><a href="#attribute">Attribute</a></td>
+<td><em>Implements Concepts</em><br>• Risk Factor — A single fact about a Person or Household that can be combined with others to ca…</td>
+</tr>
+<tr>
+<td><a href="#case">Case</a></td>
+<td><em>Implements Concepts</em><br>• Case — A container for information established to manage one or more NEEDs for a PERSON…</td>
+</tr>
+<tr>
+<td><a href="#contact-event">Contact Event</a></td>
+<td><em>Implements Concepts</em><br>• Contact Event — A record of an event in which the situation of a person or household was sought.</td>
+</tr>
+<tr>
+<td><a href="#household">Household</a></td>
+<td><em>Implements Concepts</em><br>• Household — A collection of PERSONs who live together at the same RESIDENCE.</td>
+</tr>
+<tr>
+<td><a href="#need">Need</a></td>
+<td><em>Implements Concepts</em><br>• Need — An unmet requirement of a Person or Household that can be addressed.</td>
+</tr>
+<tr>
+<td><a href="#organisation">Organisation</a></td>
+<td><em>Implements Concepts</em><br>• Lead Organisation — An organisation responsible for coordinating a vulnerability initiative, and wit…<br>• Responsible Organisation — An organisation who is made responsible for a CASE.<br>• Delivery Organisation — A service provider who delivers actions that respond to a NEED.</td>
+</tr>
+<tr>
+<td><a href="#outcome">Outcome</a></td>
+<td><em>Implements Concepts</em><br>• Outcome — A result that has been achieved by addressing the NEEDs of a Person or Household…</td>
+</tr>
+<tr>
+<td><a href="#person">Person</a></td>
+<td><em>Implements Concepts</em><br>• Person — An Individual who may be vulnerable.</td>
+</tr>
+<tr>
+<td><a href="#place">Place</a></td>
+<td>Can mean a one-of polygon a street a neighbourhood an existing statistical or administrative geography<br><br><em>Implements Concepts</em><br>• Place — A geographic area.</td>
+</tr>
+<tr>
+<td><a href="#plan">Plan</a></td>
+<td><em>Implements Concepts</em><br>• Plan — A set of planned actions designed to respond to a NEED over a period.</td>
+</tr>
+<tr>
+<td><a href="#referral">Referral</a></td>
+<td><em>Implements Concepts</em><br>• Referral — A decision to direct a NEED to a support SERVICE.</td>
+</tr>
+<tr>
+<td><a href="#residence">Residence</a></td>
+<td><em>Implements Concepts</em><br>• Residence — A home of a PERSON</td>
+</tr>
+<tr>
+<td><a href="#service">Service</a></td>
+<td><em>Implements Concepts</em><br>• Service — The ability for a Delivery Organisation to carry out one or more predetermined m…</td>
+</tr>
+<tr>
+<td><a href="#vulnerability">Vulnerability</a></td>
+<td><em>Implements Concepts</em><br>• Vulnerability — The increased risk of a poor outcome.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="structures-in-savvi-dictionary">Structures in SAVVI Dictionary</h3>
+<table>
+<thead>
+<tr>
+<th>Structure</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#type">Type</a></td>
+<td>To tag a thing with a type.</td>
+</tr>
+<tr>
+<td><a href="#case-outcome">Case Outcome</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="#identifier">Identifier</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="#contact-point">Contact Point</a></td>
+<td>Details for all kinds of technology-mediated contact points for a person or organisation, including telephone, email, etc.</td>
+</tr>
+<tr>
+<td><a href="#person-name">Person Name</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="#birth-date">Birth Date</a></td>
+<td>The date that a Person was born.</td>
+</tr>
+<tr>
+<td><a href="#property-address">Property Address</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="#characteristic">Characteristic</a></td>
+<td>To describe a feature of a thing.</td>
+</tr>
+<tr>
+<td><a href="#coordinate">Coordinate</a></td>
+<td>The absolute geographic location of a Location, expressed using the WGS84 datum.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="relationships">Relationships</h3>
+<table>
+<thead>
+<tr>
+<th>Label</th>
+<th>Entity from</th>
+<th>Entity to</th>
+<th>Cardinality</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#responsible-organisation-responsible-for-case">Responsible Organisation responsible for Case</a></td>
+<td><a href="#organisation">Organisation</a></td>
+<td><a href="#case">Case</a></td>
+<td>one to many</td>
+</tr>
+<tr>
+<td><a href="#residence-residence-of-person">Residence residence of Person</a></td>
+<td><a href="#residence">Residence</a></td>
+<td><a href="#person">Person</a></td>
+<td>many to many</td>
+</tr>
+<tr>
+<td><a href="#service-referral-from-referral">Service referral from Referral</a></td>
+<td><a href="#service">Service</a></td>
+<td><a href="#referral">Referral</a></td>
+<td>one to many</td>
+</tr>
+<tr>
+<td><a href="#residence-contained-in-place">Residence contained in Place</a></td>
+<td><a href="#residence">Residence</a></td>
+<td><a href="#place">Place</a></td>
+<td>many to many</td>
+</tr>
+<tr>
+<td><a href="#case-contains-contact-event">Case contains Contact Event</a></td>
+<td><a href="#case">Case</a></td>
+<td><a href="#contact-event">Contact Event</a></td>
+<td>one to many</td>
+</tr>
+<tr>
+<td><a href="#case-contains-assessment">Case contains Assessment</a></td>
+<td><a href="#case">Case</a></td>
+<td><a href="#assessment">Assessment</a></td>
+<td>one to many</td>
+</tr>
+<tr>
+<td><a href="#plan-addresses-need">Plan addresses Need</a></td>
+<td><a href="#plan">Plan</a></td>
+<td><a href="#need">Need</a></td>
+<td>many to many</td>
+</tr>
+<tr>
+<td><a href="#delivery-organisation-determines-plan">Delivery Organisation determines Plan</a></td>
+<td><a href="#organisation">Organisation</a></td>
+<td><a href="#plan">Plan</a></td>
+<td>one to many</td>
+</tr>
+<tr>
+<td><a href="#need-has-referral-referral">Need has referral Referral</a></td>
+<td><a href="#need">Need</a></td>
+<td><a href="#referral">Referral</a></td>
+<td>many to many</td>
+</tr>
+<tr>
+<td><a href="#delivery-organisation-provides-service">Delivery Organisation provides Service</a></td>
+<td><a href="#organisation">Organisation</a></td>
+<td><a href="#service">Service</a></td>
+<td>one to many</td>
+</tr>
+<tr>
+<td><a href="#need-addressed-by-action">Need addressed by Action</a></td>
+<td><a href="#need">Need</a></td>
+<td><a href="#action">Action</a></td>
+<td>one to many</td>
+</tr>
+<tr>
+<td><a href="#delivery-organisation-performs-action">Delivery Organisation performs Action</a></td>
+<td><a href="#organisation">Organisation</a></td>
+<td><a href="#action">Action</a></td>
+<td>one to many</td>
+</tr>
+<tr>
+<td><a href="#household-composed-from-person">Household composed from Person</a></td>
+<td><a href="#household">Household</a></td>
+<td><a href="#person">Person</a></td>
+<td>many to many</td>
+</tr>
+<tr>
+<td><a href="#case-manages-need">Case manages Need</a></td>
+<td><a href="#case">Case</a></td>
+<td><a href="#need">Need</a></td>
+<td>one to many</td>
+</tr>
+<tr>
+<td><a href="#case-about-vulnerability">Case about Vulnerability</a></td>
+<td><a href="#case">Case</a></td>
+<td><a href="#vulnerability">Vulnerability</a></td>
+<td>one to many</td>
+</tr>
+<tr>
+<td><a href="#need-has-outcome">Need has Outcome</a></td>
+<td><a href="#need">Need</a></td>
+<td><a href="#outcome">Outcome</a></td>
+<td>one to many</td>
+</tr>
+<tr>
+<td><a href="#household-has-need-need">Household has need Need</a></td>
+<td><a href="#household">Household</a></td>
+<td><a href="#need">Need</a></td>
+<td>one to many</td>
+</tr>
+<tr>
+<td><a href="#person-has-need-need">Person has need Need</a></td>
+<td><a href="#person">Person</a></td>
+<td><a href="#need">Need</a></td>
+<td>one to many</td>
+</tr>
+<tr>
+<td><a href="#household-has-vulnerability-vulnerability">Household has vulnerability Vulnerability</a></td>
+<td><a href="#household">Household</a></td>
+<td><a href="#vulnerability">Vulnerability</a></td>
+<td>one to many</td>
+</tr>
+<tr>
+<td><a href="#person-has-vulnerability-vulnerability">Person has vulnerability Vulnerability</a></td>
+<td><a href="#person">Person</a></td>
+<td><a href="#vulnerability">Vulnerability</a></td>
+<td>one to many</td>
+</tr>
+<tr>
+<td><a href="#household-described-by-risk-factor">Household described by Risk Factor</a></td>
+<td><a href="#household">Household</a></td>
+<td><a href="#attribute">Attribute</a></td>
+<td>one to many</td>
+</tr>
+<tr>
+<td><a href="#person-described-by-risk-factor">Person described by Risk Factor</a></td>
+<td><a href="#person">Person</a></td>
+<td><a href="#attribute">Attribute</a></td>
+<td>one to many</td>
+</tr>
+<tr>
+<td><a href="#residence-residence-of-household">Residence residence of Household</a></td>
+<td><a href="#residence">Residence</a></td>
+<td><a href="#household">Household</a></td>
+<td>one to many</td>
+</tr>
+</tbody>
+</table>
+<h2 id="entities-1">Entities</h2>
+<h3 id="action">Action</h3>
+<h4 id="implements-concepts-from-savvi-concept-model">Implements Concepts from SAVVI Concept Model</h4>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Action</td>
+<td>An action that has been carried out as a part of responding to a NEED.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="./entities/6633b710414aa327d3d3b091/image.svg" alt="Action" /></p>
+<h4 id="attributes">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Type</td>
+<td>The type of action - e.g.  * food parcel * debt advice</td>
+<td><a href="#type">Type</a></td>
+<td>once</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>The date of the Action.</td>
+<td>date</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>A description of the Action.</td>
+<td>text</td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h4 id="relationships-1">Relationships</h4>
+<ul>
+<li><a href="#need-addressed-by-action">Need addressed by Action</a> ← <a href="#need">Need</a></li>
+<li><a href="#delivery-organisation-performs-action">Delivery Organisation performs Action</a> ← <a href="#organisation">Organisation</a></li>
+</ul>
+<hr />
+<h3 id="assessment">Assessment</h3>
+<h4 id="implements-concepts-from-savvi-concept-model-1">Implements Concepts from SAVVI Concept Model</h4>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Assessment</td>
+<td>An understanding of NEEDs and circumstances.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="./entities/66374207414aa327d3d3c36f/image.svg" alt="Assessment" /></p>
+<h4 id="attributes-1">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Situation</td>
+<td>A record of the situation to be assessed.</td>
+<td>text</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Findings</td>
+<td>A judgement of the Needs arising from the Situation.</td>
+<td>text</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>The date of the Assessment</td>
+<td>date</td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h4 id="relationships-2">Relationships</h4>
+<ul>
+<li><a href="#case-contains-assessment">Case contains Assessment</a> ← <a href="#case">Case</a></li>
+</ul>
+<hr />
+<h3 id="attribute">Attribute</h3>
+<h4 id="implements-concepts-from-savvi-concept-model-2">Implements Concepts from SAVVI Concept Model</h4>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Risk Factor</td>
+<td>A single fact about a Person or Household that can be combined with others to categorise the risk of a VULNERABILITY , and predict NEEDs.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="./entities/66320d12414aa327d3d3852b/image.svg" alt="Attribute" /></p>
+<h4 id="attributes-2">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Type</td>
+<td>To describe the Attribute. e.g. In receipt of Universal Credit, Living Alone.</td>
+<td><a href="#type">Type</a></td>
+<td>once</td>
+</tr>
+<tr>
+<td>Set</td>
+<td>To indicate if the presence of the Attribute is true or false.&nbsp;</td>
+<td>yes/no</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Value</td>
+<td>An optional value associated with an Attribute, e.g. if the Type is '% attendance', the Value may be 60.</td>
+<td>line</td>
+<td>once</td>
+</tr>
+<tr>
+<td>DateFrom</td>
+<td>The date from which the Attribute is true.</td>
+<td>date</td>
+<td>once</td>
+</tr>
+<tr>
+<td>DateTo</td>
+<td>The date from which the Attribute may no longer be true, or is expected to end.</td>
+<td>date</td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h4 id="relationships-3">Relationships</h4>
+<ul>
+<li><a href="#household-described-by-risk-factor">Household described by Risk Factor</a> ← <a href="#household">Household</a></li>
+<li><a href="#person-described-by-risk-factor">Person described by Risk Factor</a> ← <a href="#person">Person</a></li>
+</ul>
+<hr />
+<h3 id="case">Case</h3>
+<h4 id="implements-concepts-from-savvi-concept-model-3">Implements Concepts from SAVVI Concept Model</h4>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Case</td>
+<td>A container for information established to manage one or more NEEDs for a PERSON or HOUSEHOLD, through which events, evidence, activities, and decisions are recorded and tracked over time in order to achieve an intended OUTCOME.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="./entities/66324d26414aa327d3d39841/image.svg" alt="Case" /></p>
+<h4 id="attributes-3">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reference</td>
+<td>The Case Reference.</td>
+<td>line</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Status</td>
+<td></td>
+<td>lookup</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Date Raised</td>
+<td>The date that the Case was started.</td>
+<td>date</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Date Closed</td>
+<td>The date that the Case was closed.</td>
+<td>date</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Case Outcome</td>
+<td></td>
+<td><a href="#case-outcome">Case Outcome</a></td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h4 id="relationships-4">Relationships</h4>
+<ul>
+<li><a href="#responsible-organisation-responsible-for-case">Responsible Organisation responsible for Case</a> ← <a href="#organisation">Organisation</a></li>
+<li><a href="#case-contains-contact-event">Case contains Contact Event</a> → <a href="#contact-event">Contact Event</a></li>
+<li><a href="#case-contains-assessment">Case contains Assessment</a> → <a href="#assessment">Assessment</a></li>
+<li><a href="#case-manages-need">Case manages Need</a> → <a href="#need">Need</a></li>
+<li><a href="#case-about-vulnerability">Case about Vulnerability</a> → <a href="#vulnerability">Vulnerability</a></li>
+</ul>
+<hr />
+<h3 id="contact-event">Contact Event</h3>
+<h4 id="implements-concepts-from-savvi-concept-model-4">Implements Concepts from SAVVI Concept Model</h4>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Contact Event</td>
+<td>A record of an event in which the situation of a person or household was sought.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="./entities/6637475f414aa327d3d3c84d/image.svg" alt="Contact Event" /></p>
+<h4 id="attributes-4">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Date</td>
+<td>The date of the contact.</td>
+<td>date</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Person</td>
+<td>The name of the contacted person</td>
+<td>line</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Role</td>
+<td>The role of the contacted person e.g.  * Vulnerable Person * Friend * Relative * Public * Professional * Community Group * Elected Representative</td>
+<td>lookup</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Method</td>
+<td>The method used to make the contact e.g.  * phone * home visit * digital</td>
+<td>line</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Contact Direction</td>
+<td>To indicate who initiated the contact.</td>
+<td>lookup</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Notes</td>
+<td>Notes of the Contact Event</td>
+<td>text</td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h4 id="relationships-5">Relationships</h4>
+<ul>
+<li><a href="#case-contains-contact-event">Case contains Contact Event</a> ← <a href="#case">Case</a></li>
+</ul>
+<hr />
+<h3 id="household">Household</h3>
+<h4 id="implements-concepts-from-savvi-concept-model-5">Implements Concepts from SAVVI Concept Model</h4>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Household</td>
+<td>A collection of PERSONs who live together at the same RESIDENCE.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="./entities/663201f2414aa327d3d37a59/image.svg" alt="Household" /></p>
+<h4 id="attributes-5">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Identifier</td>
+<td></td>
+<td><a href="#identifier">Identifier</a></td>
+<td>many</td>
+</tr>
+<tr>
+<td>FromDate</td>
+<td>A date from which the Household is known to be formed.</td>
+<td>date</td>
+<td>once</td>
+</tr>
+<tr>
+<td>ToDate</td>
+<td>A date after which the Household may not be formed.</td>
+<td>date</td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h4 id="relationships-6">Relationships</h4>
+<ul>
+<li><a href="#household-composed-from-person">Household composed from Person</a> → <a href="#person">Person</a></li>
+<li><a href="#household-has-need-need">Household has need Need</a> → <a href="#need">Need</a></li>
+<li><a href="#household-has-vulnerability-vulnerability">Household has vulnerability Vulnerability</a> → <a href="#vulnerability">Vulnerability</a></li>
+<li><a href="#household-described-by-risk-factor">Household described by Risk Factor</a> → <a href="#attribute">Attribute</a></li>
+<li><a href="#residence-residence-of-household">Residence residence of Household</a> ← <a href="#residence">Residence</a></li>
+</ul>
+<hr />
+<h3 id="need">Need</h3>
+<h4 id="implements-concepts-from-savvi-concept-model-6">Implements Concepts from SAVVI Concept Model</h4>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Need</td>
+<td>An unmet requirement of a Person or Household that can be addressed.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="./entities/66324959414aa327d3d390c4/image.svg" alt="Need" /></p>
+<h4 id="attributes-6">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Type</td>
+<td></td>
+<td><a href="#type">Type</a></td>
+<td>once</td>
+</tr>
+<tr>
+<td>Rationale</td>
+<td>The reasoning for the Need.</td>
+<td>text</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>The date that the Need is established.</td>
+<td>date</td>
+<td>once</td>
+</tr>
+<tr>
+<td>End Date</td>
+<td>The date that the Need was resolved.</td>
+<td>date</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Target Date</td>
+<td>The date that the Need should be resolved by, for it to be effective.</td>
+<td>date</td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h4 id="relationships-7">Relationships</h4>
+<ul>
+<li><a href="#plan-addresses-need">Plan addresses Need</a> ← <a href="#plan">Plan</a></li>
+<li><a href="#need-has-referral-referral">Need has referral Referral</a> → <a href="#referral">Referral</a></li>
+<li><a href="#need-addressed-by-action">Need addressed by Action</a> → <a href="#action">Action</a></li>
+<li><a href="#case-manages-need">Case manages Need</a> ← <a href="#case">Case</a></li>
+<li><a href="#need-has-outcome">Need has Outcome</a> → <a href="#outcome">Outcome</a></li>
+<li><a href="#household-has-need-need">Household has need Need</a> ← <a href="#household">Household</a></li>
+<li><a href="#person-has-need-need">Person has need Need</a> ← <a href="#person">Person</a></li>
+</ul>
+<hr />
+<h3 id="organisation">Organisation</h3>
+<h4 id="implements-concepts-from-savvi-concept-model-7">Implements Concepts from SAVVI Concept Model</h4>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lead Organisation</td>
+<td>An organisation responsible for coordinating a vulnerability initiative, and with remit for the PURPOSE.</td>
+</tr>
+<tr>
+<td>Responsible Organisation</td>
+<td>An organisation who is made responsible for a CASE.</td>
+</tr>
+<tr>
+<td>Delivery Organisation</td>
+<td>A service provider who delivers actions that respond to a NEED.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="./entities/6633b04b414aa327d3d3a420/image.svg" alt="Organisation" /></p>
+<h4 id="attributes-7">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Name</td>
+<td></td>
+<td>line</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Department</td>
+<td></td>
+<td>line</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Contact Person</td>
+<td></td>
+<td>line</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Contact Point</td>
+<td></td>
+<td><a href="#contact-point">Contact Point</a></td>
+<td>many</td>
+</tr>
+<tr>
+<td>Identifier</td>
+<td>Reference by which the organisation is known, e.g.  * GDS Register of Local Authorities * Companies House Number * Charity Number</td>
+<td><a href="#identifier">Identifier</a></td>
+<td>many</td>
+</tr>
+</tbody>
+</table>
+<h4 id="relationships-8">Relationships</h4>
+<ul>
+<li><a href="#responsible-organisation-responsible-for-case">Responsible Organisation responsible for Case</a> → <a href="#case">Case</a></li>
+<li><a href="#delivery-organisation-determines-plan">Delivery Organisation determines Plan</a> → <a href="#plan">Plan</a></li>
+<li><a href="#delivery-organisation-provides-service">Delivery Organisation provides Service</a> → <a href="#service">Service</a></li>
+<li><a href="#delivery-organisation-performs-action">Delivery Organisation performs Action</a> → <a href="#action">Action</a></li>
+</ul>
+<hr />
+<h3 id="outcome">Outcome</h3>
+<h4 id="implements-concepts-from-savvi-concept-model-8">Implements Concepts from SAVVI Concept Model</h4>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Outcome</td>
+<td>A result that has been achieved by addressing the NEEDs of a Person or Household.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="./entities/66324be3414aa327d3d394e1/image.svg" alt="Outcome" /></p>
+<h4 id="attributes-8">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Type</td>
+<td></td>
+<td><a href="#type">Type</a></td>
+<td>once</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>A description of the Outcome.</td>
+<td>text</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>The date that the Outcome was achieved.</td>
+<td>date</td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h4 id="relationships-9">Relationships</h4>
+<ul>
+<li><a href="#need-has-outcome">Need has Outcome</a> ← <a href="#need">Need</a></li>
+</ul>
+<hr />
+<h3 id="person">Person</h3>
+<h4 id="implements-concepts-from-savvi-concept-model-9">Implements Concepts from SAVVI Concept Model</h4>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Person</td>
+<td>An Individual who may be vulnerable.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="./entities/6631f95a414aa327d3d371cf/image.svg" alt="Person" /></p>
+<h4 id="attributes-9">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Name</td>
+<td>The official name of a person.</td>
+<td><a href="#person-name">Person Name</a></td>
+<td>once</td>
+</tr>
+<tr>
+<td>BirthDate</td>
+<td>The date that a person was born.</td>
+<td><a href="#birth-date">Birth Date</a></td>
+<td>once</td>
+</tr>
+<tr>
+<td>RegisteredSex</td>
+<td>The sex recorded for a person in an official civil registration or legal record, such as the sex recorded at birth.</td>
+<td>lookup</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Gender</td>
+<td>A social category for the sex that a person self-presents as.</td>
+<td>lookup</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Identifier</td>
+<td>References by which a person is known, in various schemes. e.g. NiNo, Health Number, a local reference.</td>
+<td><a href="#identifier">Identifier</a></td>
+<td>many</td>
+</tr>
+<tr>
+<td>PreviousName</td>
+<td>Names that a person has previously been known as.</td>
+<td><a href="#person-name">Person Name</a></td>
+<td>many</td>
+</tr>
+<tr>
+<td>Alias</td>
+<td>An assumed or additional name that a Person sometimes uses, or a shortened diminutive version of a name, e.g. Betty, Smithy, by which a Person is generally known by family and friends, or to a Service.</td>
+<td>line</td>
+<td>many</td>
+</tr>
+</tbody>
+</table>
+<h4 id="relationships-10">Relationships</h4>
+<ul>
+<li><a href="#residence-residence-of-person">Residence residence of Person</a> ← <a href="#residence">Residence</a></li>
+<li><a href="#household-composed-from-person">Household composed from Person</a> ← <a href="#household">Household</a></li>
+<li><a href="#person-has-need-need">Person has need Need</a> → <a href="#need">Need</a></li>
+<li><a href="#person-has-vulnerability-vulnerability">Person has vulnerability Vulnerability</a> → <a href="#vulnerability">Vulnerability</a></li>
+<li><a href="#person-described-by-risk-factor">Person described by Risk Factor</a> → <a href="#attribute">Attribute</a></li>
+</ul>
+<hr />
+<h3 id="place">Place</h3>
+<p>Can mean</p>
+<ul>
+<li>a one-of polygon</li>
+<li>a street</li>
+<li>a neighbourhood</li>
+<li>an existing statistical or administrative geography</li>
+</ul>
+<h4 id="implements-concepts-from-savvi-concept-model-10">Implements Concepts from SAVVI Concept Model</h4>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Place</td>
+<td>A geographic area.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="./entities/6637541e414aa327d3d3e927/image.svg" alt="Place" /></p>
+<h4 id="attributes-10">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Name</td>
+<td>The name of the Place</td>
+<td>line</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Extent</td>
+<td>A geographic shape expressed using an established data standard such as  * the OGC Well-Known Text (WKT) geometry format (<code>POLYGON</code>). * GeoJSON</td>
+<td>line</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Identifier</td>
+<td></td>
+<td><a href="#identifier">Identifier</a></td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h4 id="relationships-11">Relationships</h4>
+<ul>
+<li><a href="#residence-contained-in-place">Residence contained in Place</a> ← <a href="#residence">Residence</a></li>
+</ul>
+<hr />
+<h3 id="plan">Plan</h3>
+<h4 id="implements-concepts-from-savvi-concept-model-11">Implements Concepts from SAVVI Concept Model</h4>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plan</td>
+<td>A set of planned actions designed to respond to a NEED over a period.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="./entities/66373fd1414aa327d3d3bbc2/image.svg" alt="Plan" /></p>
+<h4 id="attributes-11">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Start Date</td>
+<td>The date that the plan starts from.</td>
+<td>date</td>
+<td>once</td>
+</tr>
+<tr>
+<td>End Date</td>
+<td>The date when the plan has ended, or is expected to end.</td>
+<td>date</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>A description of the plan.</td>
+<td>text</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Activity Type</td>
+<td>The Activities that the Plan includes.&nbsp;</td>
+<td><a href="#type">Type</a></td>
+<td>many</td>
+</tr>
+</tbody>
+</table>
+<h4 id="relationships-12">Relationships</h4>
+<ul>
+<li><a href="#plan-addresses-need">Plan addresses Need</a> → <a href="#need">Need</a></li>
+<li><a href="#delivery-organisation-determines-plan">Delivery Organisation determines Plan</a> ← <a href="#organisation">Organisation</a></li>
+</ul>
+<hr />
+<h3 id="referral">Referral</h3>
+<h4 id="implements-concepts-from-savvi-concept-model-12">Implements Concepts from SAVVI Concept Model</h4>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Referral</td>
+<td>A decision to direct a NEED to a support SERVICE.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="./entities/669e29e7802c88db048af009/image.svg" alt="Referral" /></p>
+<h4 id="attributes-12">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Date</td>
+<td>The date that a decision was made to make the referral.</td>
+<td>date</td>
+<td>once</td>
+</tr>
+<tr>
+<td>End Date</td>
+<td>The date that the referral ended.</td>
+<td>date</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Type</td>
+<td>* direct * recommended * signposted</td>
+<td>lookup</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Service Reference</td>
+<td>The reference assigned by the Service</td>
+<td>line</td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h4 id="relationships-13">Relationships</h4>
+<ul>
+<li><a href="#service-referral-from-referral">Service referral from Referral</a> ← <a href="#service">Service</a></li>
+<li><a href="#need-has-referral-referral">Need has referral Referral</a> ← <a href="#need">Need</a></li>
+</ul>
+<hr />
+<h3 id="residence">Residence</h3>
+<h4 id="implements-concepts-from-savvi-concept-model-13">Implements Concepts from SAVVI Concept Model</h4>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Residence</td>
+<td>A home of a PERSON</td>
+</tr>
+</tbody>
+</table>
+<p><img src="./entities/66320883414aa327d3d37e53/image.svg" alt="Residence" /></p>
+<h4 id="attributes-13">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Address</td>
+<td></td>
+<td><a href="#property-address">Property Address</a></td>
+<td>once</td>
+</tr>
+<tr>
+<td>Characteristic</td>
+<td>Information about the residence such as the number or bedrooms, condition.</td>
+<td><a href="#characteristic">Characteristic</a></td>
+<td>many</td>
+</tr>
+<tr>
+<td>Identifier</td>
+<td>Properties are known by Identifiers such as the UPRN from GeoPlace.</td>
+<td><a href="#identifier">Identifier</a></td>
+<td>many</td>
+</tr>
+<tr>
+<td>Map Pin</td>
+<td></td>
+<td><a href="#coordinate">Coordinate</a></td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h4 id="relationships-14">Relationships</h4>
+<ul>
+<li><a href="#residence-residence-of-person">Residence residence of Person</a> → <a href="#person">Person</a></li>
+<li><a href="#residence-contained-in-place">Residence contained in Place</a> → <a href="#place">Place</a></li>
+<li><a href="#residence-residence-of-household">Residence residence of Household</a> → <a href="#household">Household</a></li>
+</ul>
+<hr />
+<h3 id="service">Service</h3>
+<h4 id="implements-concepts-from-savvi-concept-model-14">Implements Concepts from SAVVI Concept Model</h4>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Service</td>
+<td>The ability for a Delivery Organisation to carry out one or more predetermined methods designed to deliver an OUTCOME.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="./entities/66373b7a414aa327d3d3b5db/image.svg" alt="Service" /></p>
+<h4 id="attributes-14">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Name</td>
+<td>The name of the Service.</td>
+<td>line</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Identifier</td>
+<td>An Identifier that can be looked up, to provide more information about the Service, such as contact information, eligibility, opening times and so on.</td>
+<td><a href="#identifier">Identifier</a></td>
+<td>once</td>
+</tr>
+<tr>
+<td>Type</td>
+<td>A categorisation of the type of Service</td>
+<td><a href="#type">Type</a></td>
+<td>many</td>
+</tr>
+<tr>
+<td>URL</td>
+<td>A URL to a web page to give more information about a Service</td>
+<td>line</td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h4 id="relationships-15">Relationships</h4>
+<ul>
+<li><a href="#service-referral-from-referral">Service referral from Referral</a> → <a href="#referral">Referral</a></li>
+<li><a href="#delivery-organisation-provides-service">Delivery Organisation provides Service</a> ← <a href="#organisation">Organisation</a></li>
+</ul>
+<hr />
+<h3 id="vulnerability">Vulnerability</h3>
+<h4 id="implements-concepts-from-savvi-concept-model-15">Implements Concepts from SAVVI Concept Model</h4>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vulnerability</td>
+<td>The increased risk of a poor outcome.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="./entities/66324545414aa327d3d38a4a/image.svg" alt="Vulnerability" /></p>
+<h4 id="attributes-15">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Type</td>
+<td></td>
+<td><a href="#type">Type</a></td>
+<td>once</td>
+</tr>
+<tr>
+<td>Risk Category</td>
+<td></td>
+<td><a href="#type">Type</a></td>
+<td>many</td>
+</tr>
+</tbody>
+</table>
+<h4 id="relationships-16">Relationships</h4>
+<ul>
+<li><a href="#case-about-vulnerability">Case about Vulnerability</a> ← <a href="#case">Case</a></li>
+<li><a href="#household-has-vulnerability-vulnerability">Household has vulnerability Vulnerability</a> ← <a href="#household">Household</a></li>
+<li><a href="#person-has-vulnerability-vulnerability">Person has vulnerability Vulnerability</a> ← <a href="#person">Person</a></li>
+</ul>
+<h2 id="structures-in-savvi-dictionary-1">Structures in SAVVI Dictionary</h2>
+<h3 id="type">Type</h3>
+<p>To tag a thing with a type.</p>
+<p><img src="./structures/6632051e414aa327d3d37b8e/image.svg" alt="Type" /></p>
+<h4 id="attributes-16">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scheme</td>
+<td>To define the scheme that that the type is taken from. e.g. 'LG Inform Circumstance List'</td>
+<td>lookup</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Term</td>
+<td>A term that represents a type. e.g. 'unemployed'.&nbsp; Where a scheme has been defined, this should be a term from that scheme.</td>
+<td>line</td>
+<td>once</td>
+</tr>
+<tr>
+<td>URI</td>
+<td>A persistent identifier for the Term. This should be an HTTP Resolvable Identifier - see <a href="https://www.gov.uk/government/publications/open-standards-for-government/persistent-resolvable-identifiers">Persistent resolvable identifiers - GOV.UK (www.gov.uk)</a></td>
+<td>line</td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h4 id="used-by-entities">Used by Entities</h4>
+<ul>
+<li><a href="#action">Action</a></li>
+<li><a href="#attribute">Attribute</a></li>
+<li><a href="#need">Need</a></li>
+<li><a href="#outcome">Outcome</a></li>
+<li><a href="#plan">Plan</a></li>
+<li><a href="#service">Service</a></li>
+<li><a href="#vulnerability">Vulnerability</a></li>
+</ul>
+<h4 id="used-by-structures">Used by Structures</h4>
+<ul>
+<li><a href="#characteristic">Characteristic</a></li>
+</ul>
+<hr />
+<h3 id="case-outcome">Case Outcome</h3>
+<p><img src="./structures/66324f6c414aa327d3d39a6b/image.svg" alt="Case Outcome" /></p>
+<h4 id="attributes-17">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Code</td>
+<td></td>
+<td>lookup</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Description</td>
+<td></td>
+<td>text</td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h4 id="used-by-entities-1">Used by Entities</h4>
+<ul>
+<li><a href="#case">Case</a></li>
+</ul>
+<hr />
+<h3 id="identifier">Identifier</h3>
+<p><img src="./structures/66320049414aa327d3d37720/image.svg" alt="Identifier" /></p>
+<h4 id="attributes-18">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scheme</td>
+<td>The name of a controlled set of identifiers.</td>
+<td>lookup</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Reference</td>
+<td>A reference to uniquely identify a thing</td>
+<td>line</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Pseudonymised?</td>
+<td>To indicate that the reference is pseudonymised</td>
+<td>yes/no</td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h4 id="used-by-entities-2">Used by Entities</h4>
+<ul>
+<li><a href="#household">Household</a></li>
+<li><a href="#organisation">Organisation</a></li>
+<li><a href="#person">Person</a></li>
+<li><a href="#place">Place</a></li>
+<li><a href="#residence">Residence</a></li>
+<li><a href="#service">Service</a></li>
+</ul>
+<hr />
+<h3 id="contact-point">Contact Point</h3>
+<p>Details for all kinds of technology-mediated contact points for a person or organisation, including telephone, email, etc.</p>
+<p><img src="./structures/6633b216414aa327d3d3aa28/image.svg" alt="Contact Point" /></p>
+<h4 id="attributes-19">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>System</td>
+<td>Telecommunications form for contact point</td>
+<td>lookup</td>
+<td>once</td>
+</tr>
+<tr>
+<td>value</td>
+<td></td>
+<td>line</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h4 id="used-by-entities-3">Used by Entities</h4>
+<ul>
+<li><a href="#organisation">Organisation</a></li>
+</ul>
+<hr />
+<h3 id="person-name">Person Name</h3>
+<p><img src="./structures/6631fb90414aa327d3d372b2/image.svg" alt="Person Name" /></p>
+<h4 id="attributes-20">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Title</td>
+<td></td>
+<td>line</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Family Name</td>
+<td></td>
+<td>line</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Given Name</td>
+<td></td>
+<td>line</td>
+<td>many</td>
+</tr>
+<tr>
+<td>Unstructured Name</td>
+<td>A rendition of the name that does not attempt to indicate meaning of the parts in the name. e.g. Mr Bert Smith.</td>
+<td>line</td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h4 id="used-by-entities-4">Used by Entities</h4>
+<ul>
+<li><a href="#person">Person</a></li>
+</ul>
+<hr />
+<h3 id="birth-date">Birth Date</h3>
+<p>The date that a Person was born.</p>
+<p><img src="./structures/6631fecd414aa327d3d373db/image.svg" alt="Birth Date" /></p>
+<h4 id="attributes-21">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Date</td>
+<td></td>
+<td>date</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Estimated</td>
+<td>To indicate that the date is an estimate.&nbsp; If false, or absent, then the date is not at estimate.</td>
+<td>yes/no</td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h4 id="used-by-entities-5">Used by Entities</h4>
+<ul>
+<li><a href="#person">Person</a></li>
+</ul>
+<hr />
+<h3 id="property-address">Property Address</h3>
+<p><img src="./structures/66320808414aa327d3d37c21/image.svg" alt="Property Address" /></p>
+<h4 id="attributes-22">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Line</td>
+<td></td>
+<td>line</td>
+<td>many</td>
+</tr>
+<tr>
+<td>Postcode</td>
+<td></td>
+<td>line</td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h4 id="used-by-entities-6">Used by Entities</h4>
+<ul>
+<li><a href="#residence">Residence</a></li>
+</ul>
+<hr />
+<h3 id="characteristic">Characteristic</h3>
+<p>To describe a feature of a thing.</p>
+<p><img src="./structures/66aba108802c88db048b0b3c/image.svg" alt="Characteristic" /></p>
+<h4 id="attributes-23">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Type</td>
+<td>The Type of the Characteristic.</td>
+<td><a href="#type">Type</a></td>
+<td>once</td>
+</tr>
+<tr>
+<td>Value</td>
+<td>An optional value that quantifies the Characteristic. e.g. if the Type is 'number of bedrooms', the Value may be 3. Many Types will not need a value.</td>
+<td>line</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Date From</td>
+<td>The date from which the Characteristic is true.</td>
+<td>date</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Date To</td>
+<td>The date from which the Characteristic may no longer be true, or is expected to end.</td>
+<td>date</td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h4 id="used-by-entities-7">Used by Entities</h4>
+<ul>
+<li><a href="#residence">Residence</a></li>
+</ul>
+<hr />
+<h3 id="coordinate">Coordinate</h3>
+<p>The absolute geographic location of a Location, expressed using the WGS84 datum.</p>
+<p><img src="./structures/66320abf414aa327d3d38104/image.svg" alt="Coordinate" /></p>
+<h4 id="attributes-24">Attributes</h4>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Latitude</td>
+<td>The latitude of a position expressed using the WGS84 datum.</td>
+<td>number</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Longitude</td>
+<td>The longitude of a position expressed using the WGS84 datum.</td>
+<td>number</td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h4 id="used-by-entities-8">Used by Entities</h4>
+<ul>
+<li><a href="#residence">Residence</a></li>
+</ul>
+<h2 id="relationships-17">Relationships</h2>
+<h3 id="responsible-organisation-responsible-for-case">Responsible Organisation responsible for Case</h3>
+<p><strong>Entity from:</strong> <a href="#organisation">Organisation</a><br />
+<strong>Entity to:</strong> <a href="#case">Case</a><br />
+<strong>Cardinality:</strong> one to many  </p>
+<hr />
+<h3 id="residence-residence-of-person">Residence residence of Person</h3>
+<p><strong>Entity from:</strong> <a href="#residence">Residence</a><br />
+<strong>Entity to:</strong> <a href="#person">Person</a><br />
+<strong>Cardinality:</strong> many to many  </p>
+<hr />
+<h3 id="service-referral-from-referral">Service referral from Referral</h3>
+<p><strong>Entity from:</strong> <a href="#service">Service</a><br />
+<strong>Entity to:</strong> <a href="#referral">Referral</a><br />
+<strong>Cardinality:</strong> one to many  </p>
+<hr />
+<h3 id="residence-contained-in-place">Residence contained in Place</h3>
+<p><strong>Entity from:</strong> <a href="#residence">Residence</a><br />
+<strong>Entity to:</strong> <a href="#place">Place</a><br />
+<strong>Cardinality:</strong> many to many  </p>
+<hr />
+<h3 id="case-contains-contact-event">Case contains Contact Event</h3>
+<p><strong>Entity from:</strong> <a href="#case">Case</a><br />
+<strong>Entity to:</strong> <a href="#contact-event">Contact Event</a><br />
+<strong>Cardinality:</strong> one to many  </p>
+<hr />
+<h3 id="case-contains-assessment">Case contains Assessment</h3>
+<p><strong>Entity from:</strong> <a href="#case">Case</a><br />
+<strong>Entity to:</strong> <a href="#assessment">Assessment</a><br />
+<strong>Cardinality:</strong> one to many  </p>
+<hr />
+<h3 id="plan-addresses-need">Plan addresses Need</h3>
+<p><strong>Entity from:</strong> <a href="#plan">Plan</a><br />
+<strong>Entity to:</strong> <a href="#need">Need</a><br />
+<strong>Cardinality:</strong> many to many  </p>
+<hr />
+<h3 id="delivery-organisation-determines-plan">Delivery Organisation determines Plan</h3>
+<p><strong>Entity from:</strong> <a href="#organisation">Organisation</a><br />
+<strong>Entity to:</strong> <a href="#plan">Plan</a><br />
+<strong>Cardinality:</strong> one to many  </p>
+<hr />
+<h3 id="need-has-referral-referral">Need has referral Referral</h3>
+<p><strong>Entity from:</strong> <a href="#need">Need</a><br />
+<strong>Entity to:</strong> <a href="#referral">Referral</a><br />
+<strong>Cardinality:</strong> many to many  </p>
+<hr />
+<h3 id="delivery-organisation-provides-service">Delivery Organisation provides Service</h3>
+<p><strong>Entity from:</strong> <a href="#organisation">Organisation</a><br />
+<strong>Entity to:</strong> <a href="#service">Service</a><br />
+<strong>Cardinality:</strong> one to many  </p>
+<hr />
+<h3 id="need-addressed-by-action">Need addressed by Action</h3>
+<p><strong>Entity from:</strong> <a href="#need">Need</a><br />
+<strong>Entity to:</strong> <a href="#action">Action</a><br />
+<strong>Cardinality:</strong> one to many  </p>
+<hr />
+<h3 id="delivery-organisation-performs-action">Delivery Organisation performs Action</h3>
+<p><strong>Entity from:</strong> <a href="#organisation">Organisation</a><br />
+<strong>Entity to:</strong> <a href="#action">Action</a><br />
+<strong>Cardinality:</strong> one to many  </p>
+<hr />
+<h3 id="household-composed-from-person">Household composed from Person</h3>
+<p><strong>Entity from:</strong> <a href="#household">Household</a><br />
+<strong>Entity to:</strong> <a href="#person">Person</a><br />
+<strong>Cardinality:</strong> many to many  </p>
+<hr />
+<h3 id="case-manages-need">Case manages Need</h3>
+<p><strong>Entity from:</strong> <a href="#case">Case</a><br />
+<strong>Entity to:</strong> <a href="#need">Need</a><br />
+<strong>Cardinality:</strong> one to many  </p>
+<hr />
+<h3 id="case-about-vulnerability">Case about Vulnerability</h3>
+<p><strong>Entity from:</strong> <a href="#case">Case</a><br />
+<strong>Entity to:</strong> <a href="#vulnerability">Vulnerability</a><br />
+<strong>Cardinality:</strong> one to many  </p>
+<hr />
+<h3 id="need-has-outcome">Need has Outcome</h3>
+<p><strong>Entity from:</strong> <a href="#need">Need</a><br />
+<strong>Entity to:</strong> <a href="#outcome">Outcome</a><br />
+<strong>Cardinality:</strong> one to many  </p>
+<hr />
+<h3 id="household-has-need-need">Household has need Need</h3>
+<p><strong>Entity from:</strong> <a href="#household">Household</a><br />
+<strong>Entity to:</strong> <a href="#need">Need</a><br />
+<strong>Cardinality:</strong> one to many  </p>
+<hr />
+<h3 id="person-has-need-need">Person has need Need</h3>
+<p><strong>Entity from:</strong> <a href="#person">Person</a><br />
+<strong>Entity to:</strong> <a href="#need">Need</a><br />
+<strong>Cardinality:</strong> one to many  </p>
+<hr />
+<h3 id="household-has-vulnerability-vulnerability">Household has vulnerability Vulnerability</h3>
+<p><strong>Entity from:</strong> <a href="#household">Household</a><br />
+<strong>Entity to:</strong> <a href="#vulnerability">Vulnerability</a><br />
+<strong>Cardinality:</strong> one to many  </p>
+<hr />
+<h3 id="person-has-vulnerability-vulnerability">Person has vulnerability Vulnerability</h3>
+<p><strong>Entity from:</strong> <a href="#person">Person</a><br />
+<strong>Entity to:</strong> <a href="#vulnerability">Vulnerability</a><br />
+<strong>Cardinality:</strong> one to many  </p>
+<hr />
+<h3 id="household-described-by-risk-factor">Household described by Risk Factor</h3>
+<p><strong>Entity from:</strong> <a href="#household">Household</a><br />
+<strong>Entity to:</strong> <a href="#attribute">Attribute</a><br />
+<strong>Cardinality:</strong> one to many  </p>
+<hr />
+<h3 id="person-described-by-risk-factor">Person described by Risk Factor</h3>
+<p><strong>Entity from:</strong> <a href="#person">Person</a><br />
+<strong>Entity to:</strong> <a href="#attribute">Attribute</a><br />
+<strong>Cardinality:</strong> one to many  </p>
+<hr />
+<h3 id="residence-residence-of-household">Residence residence of Household</h3>
+<p><strong>Entity from:</strong> <a href="#residence">Residence</a><br />
+<strong>Entity to:</strong> <a href="#household">Household</a><br />
+<strong>Cardinality:</strong> one to many  </p>
+  </main>
+</body>
+</html>

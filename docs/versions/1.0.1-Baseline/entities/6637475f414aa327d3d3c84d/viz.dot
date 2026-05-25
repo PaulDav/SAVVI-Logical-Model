@@ -1,0 +1,20 @@
+digraph  { 
+        graph [overlap=false splines=true nodesep=0.6 ranksep=0.8]
+        node [color=black fillcolor=wheat fontname=Arial fontsize=7]
+        edge [fontname=Arial fontsize=7 labelfontname=Arial labelfontsize=7 labeldistance=1.5]
+    
+        
+        entity_6637475f414aa327d3d3c84d [ label=<<table border='0' cellborder='1' cellspacing='0'>
+                <tr>
+                    <td colspan='3' bgcolor='wheat'> Contact Event</td></tr>
+                <tr><td bgcolor='wheat'>Attribute</td><td bgcolor='wheat'>Data Type</td><td bgcolor='wheat'>Occurs</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Date</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_66374afd414aa327d3d3cc23' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Person</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_66374bd3414aa327d3d3ce1b' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Role</td><td align='left' balign='left' valign='top'>lookup</td><td PORT='attribute_66374bd3414aa327d3d3ce1c' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Method</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_66374bd3414aa327d3d3ce1d' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Contact Direction</td><td align='left' balign='left' valign='top'>lookup</td><td PORT='attribute_66374bd3414aa327d3d3ce1e' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Notes</td><td align='left' balign='left' valign='top'>text</td><td PORT='attribute_66374bff414aa327d3d3cf9d' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, URL="entity_6637475f414aa327d3d3c84d"]; 
+        concept_661a5167ae822d377fe43f00 [ label="Case", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_661a5167ae822d377fe43f00"]; 
+        concept_661a5167ae822d377fe43f00 -> entity_6637475f414aa327d3d3c84d [style="solid" xlabel="contains\l" ];}
+        

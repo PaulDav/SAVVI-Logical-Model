@@ -1,0 +1,1797 @@
+<!DOCTYPE html>
+<html lang="en" class="govuk-template">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SAVVI Logical Model</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/govuk-frontend@6.1.0/dist/govuk/govuk-frontend.min.css">
+</head>
+<body class="govuk-template__body">
+  <script>document.body.className += ' js-enabled' + ('noModule' in HTMLScriptElement.prototype ? ' govuk-frontend-supported' : '');</script>
+  <a href="#main-content" class="govuk-skip-link" data-module="govuk-skip-link">Skip to main content</a>
+  <div class="govuk-width-container">
+    <main class="govuk-main-wrapper" id="main-content">
+      <h1 class="govuk-heading-xl" id="logical-model-savvi-logical-model">logical model: SAVVI Logical Model</h1>
+<blockquote class="govuk-inset-text govuk-!-margin-left-0">
+<h2 class="govuk-heading-l" id="version-101---baseline">Version: 1.0.1 - Baseline</h2>
+<p class="govuk-body"><em>Created: 25 March 2026</em></p>
+<p class="govuk-body">For publication by the Government Digital Service as the baseline for the Vulnerability Working Group to continue to test and develop.</p>
+<p class="govuk-body">improved definition of 'Extent' in the Place entity.</p>
+</blockquote>
+<p class="govuk-body"><strong>Namespace:</strong> <code>http://def.savviuk.org/logical#</code><br>
+<strong>Default Prefix:</strong> <code>savviL</code></p>
+<p class="govuk-body"><img src="./image.svg" alt="SAVVI Logical Model"></p>
+<h2 class="govuk-heading-l" id="renditions">Renditions</h2>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Format</th>
+<th class="govuk-table__header">Link</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Graphviz DOT</td>
+<td class="govuk-table__cell"><a href="./viz.dot" class="govuk-link">viz.dot</a></td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">DSD JSON</td>
+<td class="govuk-table__cell"><a href="./dsd.json" class="govuk-link">dsd.json</a></td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">CSV</td>
+<td class="govuk-table__cell"><a href="./logicalmodel.csv" class="govuk-link">logicalmodel.csv</a></td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">RDF Schema (Turtle)</td>
+<td class="govuk-table__cell"><a href="./logicalmodel.ttl" class="govuk-link">logicalmodel.ttl</a></td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">XSD</td>
+<td class="govuk-table__cell"><a href="./SAVVI_Logical_Model.xsd" class="govuk-link">SAVVI_Logical_Model.xsd</a></td>
+</tr>
+</tbody>
+</table>
+<h2 class="govuk-heading-l" id="index">Index</h2>
+<h3 class="govuk-heading-m" id="entities">Entities</h3>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Entity</th>
+<th class="govuk-table__header">Description</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#action" class="govuk-link">Action</a></td>
+<td class="govuk-table__cell"><em>Implements Concepts</em>&lt;br&gt;• Action — An action that has been carried out as a part of responding to a NEED.</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#assessment" class="govuk-link">Assessment</a></td>
+<td class="govuk-table__cell"><em>Implements Concepts</em>&lt;br&gt;• Assessment — An understanding of NEEDs and circumstances.</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#attribute" class="govuk-link">Attribute</a></td>
+<td class="govuk-table__cell"><em>Implements Concepts</em>&lt;br&gt;• Risk Factor — A single fact about a Person or Household that can be combined with others to ca…</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#case" class="govuk-link">Case</a></td>
+<td class="govuk-table__cell"><em>Implements Concepts</em>&lt;br&gt;• Case — A container for information established to manage one or more NEEDs for a PERSON…</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#contact-event" class="govuk-link">Contact Event</a></td>
+<td class="govuk-table__cell"><em>Implements Concepts</em>&lt;br&gt;• Contact Event — A record of an event in which the situation of a person or household was sought.</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#household" class="govuk-link">Household</a></td>
+<td class="govuk-table__cell"><em>Implements Concepts</em>&lt;br&gt;• Household — A collection of PERSONs who live together at the same RESIDENCE.</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#need" class="govuk-link">Need</a></td>
+<td class="govuk-table__cell"><em>Implements Concepts</em>&lt;br&gt;• Need — An unmet requirement of a Person or Household that can be addressed.</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#organisation" class="govuk-link">Organisation</a></td>
+<td class="govuk-table__cell"><em>Implements Concepts</em>&lt;br&gt;• Lead Organisation — An organisation responsible for coordinating a vulnerability initiative, and wit…&lt;br&gt;• Responsible Organisation — An organisation who is made responsible for a CASE.&lt;br&gt;• Delivery Organisation — A service provider who delivers actions that respond to a NEED.</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#outcome" class="govuk-link">Outcome</a></td>
+<td class="govuk-table__cell"><em>Implements Concepts</em>&lt;br&gt;• Outcome — A result that has been achieved by addressing the NEEDs of a Person or Household…</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#person" class="govuk-link">Person</a></td>
+<td class="govuk-table__cell"><em>Implements Concepts</em>&lt;br&gt;• Person — An Individual who may be vulnerable.</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#place" class="govuk-link">Place</a></td>
+<td class="govuk-table__cell">Can mean a one-of polygon a street a neighbourhood an existing statistical or administrative geography&lt;br&gt;&lt;br&gt;<em>Implements Concepts</em>&lt;br&gt;• Place — A geographic area.</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#plan" class="govuk-link">Plan</a></td>
+<td class="govuk-table__cell"><em>Implements Concepts</em>&lt;br&gt;• Plan — A set of planned actions designed to respond to a NEED over a period.</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#referral" class="govuk-link">Referral</a></td>
+<td class="govuk-table__cell"><em>Implements Concepts</em>&lt;br&gt;• Referral — A decision to direct a NEED to a support SERVICE.</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#residence" class="govuk-link">Residence</a></td>
+<td class="govuk-table__cell"><em>Implements Concepts</em>&lt;br&gt;• Residence — A home of a PERSON</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#service" class="govuk-link">Service</a></td>
+<td class="govuk-table__cell"><em>Implements Concepts</em>&lt;br&gt;• Service — The ability for a Delivery Organisation to carry out one or more predetermined m…</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#vulnerability" class="govuk-link">Vulnerability</a></td>
+<td class="govuk-table__cell"><em>Implements Concepts</em>&lt;br&gt;• Vulnerability — The increased risk of a poor outcome.</td>
+</tr>
+</tbody>
+</table>
+<h3 class="govuk-heading-m" id="structures-in-savvi-dictionary">Structures in SAVVI Dictionary</h3>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Structure</th>
+<th class="govuk-table__header">Description</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#type" class="govuk-link">Type</a></td>
+<td class="govuk-table__cell">To tag a thing with a type.</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#case-outcome" class="govuk-link">Case Outcome</a></td>
+<td class="govuk-table__cell"></td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#identifier" class="govuk-link">Identifier</a></td>
+<td class="govuk-table__cell"></td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#contact-point" class="govuk-link">Contact Point</a></td>
+<td class="govuk-table__cell">Details for all kinds of technology-mediated contact points for a person or organisation, including telephone, email, etc.</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#person-name" class="govuk-link">Person Name</a></td>
+<td class="govuk-table__cell"></td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#birth-date" class="govuk-link">Birth Date</a></td>
+<td class="govuk-table__cell">The date that a Person was born.</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#property-address" class="govuk-link">Property Address</a></td>
+<td class="govuk-table__cell"></td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#characteristic" class="govuk-link">Characteristic</a></td>
+<td class="govuk-table__cell">To describe a feature of a thing.</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#coordinate" class="govuk-link">Coordinate</a></td>
+<td class="govuk-table__cell">The absolute geographic location of a Location, expressed using the WGS84 datum.</td>
+</tr>
+</tbody>
+</table>
+<h3 class="govuk-heading-m" id="relationships">Relationships</h3>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Label</th>
+<th class="govuk-table__header">Entity from</th>
+<th class="govuk-table__header">Entity to</th>
+<th class="govuk-table__header">Cardinality</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#responsible-organisation-responsible-for-case" class="govuk-link">Responsible Organisation responsible for Case</a></td>
+<td class="govuk-table__cell"><a href="#organisation" class="govuk-link">Organisation</a></td>
+<td class="govuk-table__cell"><a href="#case" class="govuk-link">Case</a></td>
+<td class="govuk-table__cell">one to many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#residence-residence-of-person" class="govuk-link">Residence residence of Person</a></td>
+<td class="govuk-table__cell"><a href="#residence" class="govuk-link">Residence</a></td>
+<td class="govuk-table__cell"><a href="#person" class="govuk-link">Person</a></td>
+<td class="govuk-table__cell">many to many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#service-referral-from-referral" class="govuk-link">Service referral from Referral</a></td>
+<td class="govuk-table__cell"><a href="#service" class="govuk-link">Service</a></td>
+<td class="govuk-table__cell"><a href="#referral" class="govuk-link">Referral</a></td>
+<td class="govuk-table__cell">one to many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#residence-contained-in-place" class="govuk-link">Residence contained in Place</a></td>
+<td class="govuk-table__cell"><a href="#residence" class="govuk-link">Residence</a></td>
+<td class="govuk-table__cell"><a href="#place" class="govuk-link">Place</a></td>
+<td class="govuk-table__cell">many to many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#case-contains-contact-event" class="govuk-link">Case contains Contact Event</a></td>
+<td class="govuk-table__cell"><a href="#case" class="govuk-link">Case</a></td>
+<td class="govuk-table__cell"><a href="#contact-event" class="govuk-link">Contact Event</a></td>
+<td class="govuk-table__cell">one to many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#case-contains-assessment" class="govuk-link">Case contains Assessment</a></td>
+<td class="govuk-table__cell"><a href="#case" class="govuk-link">Case</a></td>
+<td class="govuk-table__cell"><a href="#assessment" class="govuk-link">Assessment</a></td>
+<td class="govuk-table__cell">one to many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#plan-addresses-need" class="govuk-link">Plan addresses Need</a></td>
+<td class="govuk-table__cell"><a href="#plan" class="govuk-link">Plan</a></td>
+<td class="govuk-table__cell"><a href="#need" class="govuk-link">Need</a></td>
+<td class="govuk-table__cell">many to many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#delivery-organisation-determines-plan" class="govuk-link">Delivery Organisation determines Plan</a></td>
+<td class="govuk-table__cell"><a href="#organisation" class="govuk-link">Organisation</a></td>
+<td class="govuk-table__cell"><a href="#plan" class="govuk-link">Plan</a></td>
+<td class="govuk-table__cell">one to many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#need-has-referral-referral" class="govuk-link">Need has referral Referral</a></td>
+<td class="govuk-table__cell"><a href="#need" class="govuk-link">Need</a></td>
+<td class="govuk-table__cell"><a href="#referral" class="govuk-link">Referral</a></td>
+<td class="govuk-table__cell">many to many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#delivery-organisation-provides-service" class="govuk-link">Delivery Organisation provides Service</a></td>
+<td class="govuk-table__cell"><a href="#organisation" class="govuk-link">Organisation</a></td>
+<td class="govuk-table__cell"><a href="#service" class="govuk-link">Service</a></td>
+<td class="govuk-table__cell">one to many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#need-addressed-by-action" class="govuk-link">Need addressed by Action</a></td>
+<td class="govuk-table__cell"><a href="#need" class="govuk-link">Need</a></td>
+<td class="govuk-table__cell"><a href="#action" class="govuk-link">Action</a></td>
+<td class="govuk-table__cell">one to many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#delivery-organisation-performs-action" class="govuk-link">Delivery Organisation performs Action</a></td>
+<td class="govuk-table__cell"><a href="#organisation" class="govuk-link">Organisation</a></td>
+<td class="govuk-table__cell"><a href="#action" class="govuk-link">Action</a></td>
+<td class="govuk-table__cell">one to many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#household-composed-from-person" class="govuk-link">Household composed from Person</a></td>
+<td class="govuk-table__cell"><a href="#household" class="govuk-link">Household</a></td>
+<td class="govuk-table__cell"><a href="#person" class="govuk-link">Person</a></td>
+<td class="govuk-table__cell">many to many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#case-manages-need" class="govuk-link">Case manages Need</a></td>
+<td class="govuk-table__cell"><a href="#case" class="govuk-link">Case</a></td>
+<td class="govuk-table__cell"><a href="#need" class="govuk-link">Need</a></td>
+<td class="govuk-table__cell">one to many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#case-about-vulnerability" class="govuk-link">Case about Vulnerability</a></td>
+<td class="govuk-table__cell"><a href="#case" class="govuk-link">Case</a></td>
+<td class="govuk-table__cell"><a href="#vulnerability" class="govuk-link">Vulnerability</a></td>
+<td class="govuk-table__cell">one to many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#need-has-outcome" class="govuk-link">Need has Outcome</a></td>
+<td class="govuk-table__cell"><a href="#need" class="govuk-link">Need</a></td>
+<td class="govuk-table__cell"><a href="#outcome" class="govuk-link">Outcome</a></td>
+<td class="govuk-table__cell">one to many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#household-has-need-need" class="govuk-link">Household has need Need</a></td>
+<td class="govuk-table__cell"><a href="#household" class="govuk-link">Household</a></td>
+<td class="govuk-table__cell"><a href="#need" class="govuk-link">Need</a></td>
+<td class="govuk-table__cell">one to many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#person-has-need-need" class="govuk-link">Person has need Need</a></td>
+<td class="govuk-table__cell"><a href="#person" class="govuk-link">Person</a></td>
+<td class="govuk-table__cell"><a href="#need" class="govuk-link">Need</a></td>
+<td class="govuk-table__cell">one to many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#household-has-vulnerability-vulnerability" class="govuk-link">Household has vulnerability Vulnerability</a></td>
+<td class="govuk-table__cell"><a href="#household" class="govuk-link">Household</a></td>
+<td class="govuk-table__cell"><a href="#vulnerability" class="govuk-link">Vulnerability</a></td>
+<td class="govuk-table__cell">one to many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#person-has-vulnerability-vulnerability" class="govuk-link">Person has vulnerability Vulnerability</a></td>
+<td class="govuk-table__cell"><a href="#person" class="govuk-link">Person</a></td>
+<td class="govuk-table__cell"><a href="#vulnerability" class="govuk-link">Vulnerability</a></td>
+<td class="govuk-table__cell">one to many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#household-described-by-risk-factor" class="govuk-link">Household described by Risk Factor</a></td>
+<td class="govuk-table__cell"><a href="#household" class="govuk-link">Household</a></td>
+<td class="govuk-table__cell"><a href="#attribute" class="govuk-link">Attribute</a></td>
+<td class="govuk-table__cell">one to many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#person-described-by-risk-factor" class="govuk-link">Person described by Risk Factor</a></td>
+<td class="govuk-table__cell"><a href="#person" class="govuk-link">Person</a></td>
+<td class="govuk-table__cell"><a href="#attribute" class="govuk-link">Attribute</a></td>
+<td class="govuk-table__cell">one to many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell"><a href="#residence-residence-of-household" class="govuk-link">Residence residence of Household</a></td>
+<td class="govuk-table__cell"><a href="#residence" class="govuk-link">Residence</a></td>
+<td class="govuk-table__cell"><a href="#household" class="govuk-link">Household</a></td>
+<td class="govuk-table__cell">one to many</td>
+</tr>
+</tbody>
+</table>
+<h2 class="govuk-heading-l" id="entities-1">Entities</h2>
+<h3 class="govuk-heading-m" id="action">Action</h3>
+<h4 class="govuk-heading-s" id="implements-concepts-from-savvi-concept-model">Implements Concepts from SAVVI Concept Model</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Concept</th>
+<th class="govuk-table__header">Description</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Action</td>
+<td class="govuk-table__cell">An action that has been carried out as a part of responding to a NEED.</td>
+</tr>
+</tbody>
+</table>
+<p class="govuk-body"><img src="./entities/6633b710414aa327d3d3b091/image.svg" alt="Action"></p>
+<h4 class="govuk-heading-s" id="attributes">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Type</td>
+<td class="govuk-table__cell">The type of action - e.g.  * food parcel * debt advice</td>
+<td class="govuk-table__cell"><a href="#type" class="govuk-link">Type</a></td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Date</td>
+<td class="govuk-table__cell">The date of the Action.</td>
+<td class="govuk-table__cell">date</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Description</td>
+<td class="govuk-table__cell">A description of the Action.</td>
+<td class="govuk-table__cell">text</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="relationships-1">Relationships</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#need-addressed-by-action" class="govuk-link">Need addressed by Action</a> ← <a href="#need" class="govuk-link">Need</a></li>
+<li><a href="#delivery-organisation-performs-action" class="govuk-link">Delivery Organisation performs Action</a> ← <a href="#organisation" class="govuk-link">Organisation</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="assessment">Assessment</h3>
+<h4 class="govuk-heading-s" id="implements-concepts-from-savvi-concept-model-1">Implements Concepts from SAVVI Concept Model</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Concept</th>
+<th class="govuk-table__header">Description</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Assessment</td>
+<td class="govuk-table__cell">An understanding of NEEDs and circumstances.</td>
+</tr>
+</tbody>
+</table>
+<p class="govuk-body"><img src="./entities/66374207414aa327d3d3c36f/image.svg" alt="Assessment"></p>
+<h4 class="govuk-heading-s" id="attributes-1">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Situation</td>
+<td class="govuk-table__cell">A record of the situation to be assessed.</td>
+<td class="govuk-table__cell">text</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Findings</td>
+<td class="govuk-table__cell">A judgement of the Needs arising from the Situation.</td>
+<td class="govuk-table__cell">text</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Date</td>
+<td class="govuk-table__cell">The date of the Assessment</td>
+<td class="govuk-table__cell">date</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="relationships-2">Relationships</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#case-contains-assessment" class="govuk-link">Case contains Assessment</a> ← <a href="#case" class="govuk-link">Case</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="attribute">Attribute</h3>
+<h4 class="govuk-heading-s" id="implements-concepts-from-savvi-concept-model-2">Implements Concepts from SAVVI Concept Model</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Concept</th>
+<th class="govuk-table__header">Description</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Risk Factor</td>
+<td class="govuk-table__cell">A single fact about a Person or Household that can be combined with others to categorise the risk of a VULNERABILITY , and predict NEEDs.</td>
+</tr>
+</tbody>
+</table>
+<p class="govuk-body"><img src="./entities/66320d12414aa327d3d3852b/image.svg" alt="Attribute"></p>
+<h4 class="govuk-heading-s" id="attributes-2">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Type</td>
+<td class="govuk-table__cell">To describe the Attribute. e.g. In receipt of Universal Credit, Living Alone.</td>
+<td class="govuk-table__cell"><a href="#type" class="govuk-link">Type</a></td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Set</td>
+<td class="govuk-table__cell">To indicate if the presence of the Attribute is true or false.</td>
+<td class="govuk-table__cell">yes/no</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Value</td>
+<td class="govuk-table__cell">An optional value associated with an Attribute, e.g. if the Type is '% attendance', the Value may be 60.</td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">DateFrom</td>
+<td class="govuk-table__cell">The date from which the Attribute is true.</td>
+<td class="govuk-table__cell">date</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">DateTo</td>
+<td class="govuk-table__cell">The date from which the Attribute may no longer be true, or is expected to end.</td>
+<td class="govuk-table__cell">date</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="relationships-3">Relationships</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#household-described-by-risk-factor" class="govuk-link">Household described by Risk Factor</a> ← <a href="#household" class="govuk-link">Household</a></li>
+<li><a href="#person-described-by-risk-factor" class="govuk-link">Person described by Risk Factor</a> ← <a href="#person" class="govuk-link">Person</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="case">Case</h3>
+<h4 class="govuk-heading-s" id="implements-concepts-from-savvi-concept-model-3">Implements Concepts from SAVVI Concept Model</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Concept</th>
+<th class="govuk-table__header">Description</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Case</td>
+<td class="govuk-table__cell">A container for information established to manage one or more NEEDs for a PERSON or HOUSEHOLD, through which events, evidence, activities, and decisions are recorded and tracked over time in order to achieve an intended OUTCOME.</td>
+</tr>
+</tbody>
+</table>
+<p class="govuk-body"><img src="./entities/66324d26414aa327d3d39841/image.svg" alt="Case"></p>
+<h4 class="govuk-heading-s" id="attributes-3">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Reference</td>
+<td class="govuk-table__cell">The Case Reference.</td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Status</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell">lookup</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Date Raised</td>
+<td class="govuk-table__cell">The date that the Case was started.</td>
+<td class="govuk-table__cell">date</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Date Closed</td>
+<td class="govuk-table__cell">The date that the Case was closed.</td>
+<td class="govuk-table__cell">date</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Case Outcome</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell"><a href="#case-outcome" class="govuk-link">Case Outcome</a></td>
+<td class="govuk-table__cell">once</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="relationships-4">Relationships</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#responsible-organisation-responsible-for-case" class="govuk-link">Responsible Organisation responsible for Case</a> ← <a href="#organisation" class="govuk-link">Organisation</a></li>
+<li><a href="#case-contains-contact-event" class="govuk-link">Case contains Contact Event</a> → <a href="#contact-event" class="govuk-link">Contact Event</a></li>
+<li><a href="#case-contains-assessment" class="govuk-link">Case contains Assessment</a> → <a href="#assessment" class="govuk-link">Assessment</a></li>
+<li><a href="#case-manages-need" class="govuk-link">Case manages Need</a> → <a href="#need" class="govuk-link">Need</a></li>
+<li><a href="#case-about-vulnerability" class="govuk-link">Case about Vulnerability</a> → <a href="#vulnerability" class="govuk-link">Vulnerability</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="contact-event">Contact Event</h3>
+<h4 class="govuk-heading-s" id="implements-concepts-from-savvi-concept-model-4">Implements Concepts from SAVVI Concept Model</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Concept</th>
+<th class="govuk-table__header">Description</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Contact Event</td>
+<td class="govuk-table__cell">A record of an event in which the situation of a person or household was sought.</td>
+</tr>
+</tbody>
+</table>
+<p class="govuk-body"><img src="./entities/6637475f414aa327d3d3c84d/image.svg" alt="Contact Event"></p>
+<h4 class="govuk-heading-s" id="attributes-4">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Date</td>
+<td class="govuk-table__cell">The date of the contact.</td>
+<td class="govuk-table__cell">date</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Person</td>
+<td class="govuk-table__cell">The name of the contacted person</td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Role</td>
+<td class="govuk-table__cell">The role of the contacted person e.g.  * Vulnerable Person * Friend * Relative * Public * Professional * Community Group * Elected Representative</td>
+<td class="govuk-table__cell">lookup</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Method</td>
+<td class="govuk-table__cell">The method used to make the contact e.g.  * phone * home visit * digital</td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Contact Direction</td>
+<td class="govuk-table__cell">To indicate who initiated the contact.</td>
+<td class="govuk-table__cell">lookup</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Notes</td>
+<td class="govuk-table__cell">Notes of the Contact Event</td>
+<td class="govuk-table__cell">text</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="relationships-5">Relationships</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#case-contains-contact-event" class="govuk-link">Case contains Contact Event</a> ← <a href="#case" class="govuk-link">Case</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="household">Household</h3>
+<h4 class="govuk-heading-s" id="implements-concepts-from-savvi-concept-model-5">Implements Concepts from SAVVI Concept Model</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Concept</th>
+<th class="govuk-table__header">Description</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Household</td>
+<td class="govuk-table__cell">A collection of PERSONs who live together at the same RESIDENCE.</td>
+</tr>
+</tbody>
+</table>
+<p class="govuk-body"><img src="./entities/663201f2414aa327d3d37a59/image.svg" alt="Household"></p>
+<h4 class="govuk-heading-s" id="attributes-5">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Identifier</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell"><a href="#identifier" class="govuk-link">Identifier</a></td>
+<td class="govuk-table__cell">many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">FromDate</td>
+<td class="govuk-table__cell">A date from which the Household is known to be formed.</td>
+<td class="govuk-table__cell">date</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">ToDate</td>
+<td class="govuk-table__cell">A date after which the Household may not be formed.</td>
+<td class="govuk-table__cell">date</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="relationships-6">Relationships</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#household-composed-from-person" class="govuk-link">Household composed from Person</a> → <a href="#person" class="govuk-link">Person</a></li>
+<li><a href="#household-has-need-need" class="govuk-link">Household has need Need</a> → <a href="#need" class="govuk-link">Need</a></li>
+<li><a href="#household-has-vulnerability-vulnerability" class="govuk-link">Household has vulnerability Vulnerability</a> → <a href="#vulnerability" class="govuk-link">Vulnerability</a></li>
+<li><a href="#household-described-by-risk-factor" class="govuk-link">Household described by Risk Factor</a> → <a href="#attribute" class="govuk-link">Attribute</a></li>
+<li><a href="#residence-residence-of-household" class="govuk-link">Residence residence of Household</a> ← <a href="#residence" class="govuk-link">Residence</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="need">Need</h3>
+<h4 class="govuk-heading-s" id="implements-concepts-from-savvi-concept-model-6">Implements Concepts from SAVVI Concept Model</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Concept</th>
+<th class="govuk-table__header">Description</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Need</td>
+<td class="govuk-table__cell">An unmet requirement of a Person or Household that can be addressed.</td>
+</tr>
+</tbody>
+</table>
+<p class="govuk-body"><img src="./entities/66324959414aa327d3d390c4/image.svg" alt="Need"></p>
+<h4 class="govuk-heading-s" id="attributes-6">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Type</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell"><a href="#type" class="govuk-link">Type</a></td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Rationale</td>
+<td class="govuk-table__cell">The reasoning for the Need.</td>
+<td class="govuk-table__cell">text</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Date</td>
+<td class="govuk-table__cell">The date that the Need is established.</td>
+<td class="govuk-table__cell">date</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">End Date</td>
+<td class="govuk-table__cell">The date that the Need was resolved.</td>
+<td class="govuk-table__cell">date</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Target Date</td>
+<td class="govuk-table__cell">The date that the Need should be resolved by, for it to be effective.</td>
+<td class="govuk-table__cell">date</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="relationships-7">Relationships</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#plan-addresses-need" class="govuk-link">Plan addresses Need</a> ← <a href="#plan" class="govuk-link">Plan</a></li>
+<li><a href="#need-has-referral-referral" class="govuk-link">Need has referral Referral</a> → <a href="#referral" class="govuk-link">Referral</a></li>
+<li><a href="#need-addressed-by-action" class="govuk-link">Need addressed by Action</a> → <a href="#action" class="govuk-link">Action</a></li>
+<li><a href="#case-manages-need" class="govuk-link">Case manages Need</a> ← <a href="#case" class="govuk-link">Case</a></li>
+<li><a href="#need-has-outcome" class="govuk-link">Need has Outcome</a> → <a href="#outcome" class="govuk-link">Outcome</a></li>
+<li><a href="#household-has-need-need" class="govuk-link">Household has need Need</a> ← <a href="#household" class="govuk-link">Household</a></li>
+<li><a href="#person-has-need-need" class="govuk-link">Person has need Need</a> ← <a href="#person" class="govuk-link">Person</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="organisation">Organisation</h3>
+<h4 class="govuk-heading-s" id="implements-concepts-from-savvi-concept-model-7">Implements Concepts from SAVVI Concept Model</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Concept</th>
+<th class="govuk-table__header">Description</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Lead Organisation</td>
+<td class="govuk-table__cell">An organisation responsible for coordinating a vulnerability initiative, and with remit for the PURPOSE.</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Responsible Organisation</td>
+<td class="govuk-table__cell">An organisation who is made responsible for a CASE.</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Delivery Organisation</td>
+<td class="govuk-table__cell">A service provider who delivers actions that respond to a NEED.</td>
+</tr>
+</tbody>
+</table>
+<p class="govuk-body"><img src="./entities/6633b04b414aa327d3d3a420/image.svg" alt="Organisation"></p>
+<h4 class="govuk-heading-s" id="attributes-7">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Name</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Department</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Contact Person</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Contact Point</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell"><a href="#contact-point" class="govuk-link">Contact Point</a></td>
+<td class="govuk-table__cell">many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Identifier</td>
+<td class="govuk-table__cell">Reference by which the organisation is known, e.g.  * GDS Register of Local Authorities * Companies House Number * Charity Number</td>
+<td class="govuk-table__cell"><a href="#identifier" class="govuk-link">Identifier</a></td>
+<td class="govuk-table__cell">many</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="relationships-8">Relationships</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#responsible-organisation-responsible-for-case" class="govuk-link">Responsible Organisation responsible for Case</a> → <a href="#case" class="govuk-link">Case</a></li>
+<li><a href="#delivery-organisation-determines-plan" class="govuk-link">Delivery Organisation determines Plan</a> → <a href="#plan" class="govuk-link">Plan</a></li>
+<li><a href="#delivery-organisation-provides-service" class="govuk-link">Delivery Organisation provides Service</a> → <a href="#service" class="govuk-link">Service</a></li>
+<li><a href="#delivery-organisation-performs-action" class="govuk-link">Delivery Organisation performs Action</a> → <a href="#action" class="govuk-link">Action</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="outcome">Outcome</h3>
+<h4 class="govuk-heading-s" id="implements-concepts-from-savvi-concept-model-8">Implements Concepts from SAVVI Concept Model</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Concept</th>
+<th class="govuk-table__header">Description</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Outcome</td>
+<td class="govuk-table__cell">A result that has been achieved by addressing the NEEDs of a Person or Household.</td>
+</tr>
+</tbody>
+</table>
+<p class="govuk-body"><img src="./entities/66324be3414aa327d3d394e1/image.svg" alt="Outcome"></p>
+<h4 class="govuk-heading-s" id="attributes-8">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Type</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell"><a href="#type" class="govuk-link">Type</a></td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Description</td>
+<td class="govuk-table__cell">A description of the Outcome.</td>
+<td class="govuk-table__cell">text</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Date</td>
+<td class="govuk-table__cell">The date that the Outcome was achieved.</td>
+<td class="govuk-table__cell">date</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="relationships-9">Relationships</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#need-has-outcome" class="govuk-link">Need has Outcome</a> ← <a href="#need" class="govuk-link">Need</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="person">Person</h3>
+<h4 class="govuk-heading-s" id="implements-concepts-from-savvi-concept-model-9">Implements Concepts from SAVVI Concept Model</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Concept</th>
+<th class="govuk-table__header">Description</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Person</td>
+<td class="govuk-table__cell">An Individual who may be vulnerable.</td>
+</tr>
+</tbody>
+</table>
+<p class="govuk-body"><img src="./entities/6631f95a414aa327d3d371cf/image.svg" alt="Person"></p>
+<h4 class="govuk-heading-s" id="attributes-9">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Name</td>
+<td class="govuk-table__cell">The official name of a person.</td>
+<td class="govuk-table__cell"><a href="#person-name" class="govuk-link">Person Name</a></td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">BirthDate</td>
+<td class="govuk-table__cell">The date that a person was born.</td>
+<td class="govuk-table__cell"><a href="#birth-date" class="govuk-link">Birth Date</a></td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">RegisteredSex</td>
+<td class="govuk-table__cell">The sex recorded for a person in an official civil registration or legal record, such as the sex recorded at birth.</td>
+<td class="govuk-table__cell">lookup</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Gender</td>
+<td class="govuk-table__cell">A social category for the sex that a person self-presents as.</td>
+<td class="govuk-table__cell">lookup</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Identifier</td>
+<td class="govuk-table__cell">References by which a person is known, in various schemes. e.g. NiNo, Health Number, a local reference.</td>
+<td class="govuk-table__cell"><a href="#identifier" class="govuk-link">Identifier</a></td>
+<td class="govuk-table__cell">many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">PreviousName</td>
+<td class="govuk-table__cell">Names that a person has previously been known as.</td>
+<td class="govuk-table__cell"><a href="#person-name" class="govuk-link">Person Name</a></td>
+<td class="govuk-table__cell">many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Alias</td>
+<td class="govuk-table__cell">An assumed or additional name that a Person sometimes uses, or a shortened diminutive version of a name, e.g. Betty, Smithy, by which a Person is generally known by family and friends, or to a Service.</td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">many</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="relationships-10">Relationships</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#residence-residence-of-person" class="govuk-link">Residence residence of Person</a> ← <a href="#residence" class="govuk-link">Residence</a></li>
+<li><a href="#household-composed-from-person" class="govuk-link">Household composed from Person</a> ← <a href="#household" class="govuk-link">Household</a></li>
+<li><a href="#person-has-need-need" class="govuk-link">Person has need Need</a> → <a href="#need" class="govuk-link">Need</a></li>
+<li><a href="#person-has-vulnerability-vulnerability" class="govuk-link">Person has vulnerability Vulnerability</a> → <a href="#vulnerability" class="govuk-link">Vulnerability</a></li>
+<li><a href="#person-described-by-risk-factor" class="govuk-link">Person described by Risk Factor</a> → <a href="#attribute" class="govuk-link">Attribute</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="place">Place</h3>
+<p class="govuk-body">Can mean</p>
+<ul class="govuk-list govuk-list--bullet">
+<li>a one-of polygon</li>
+<li>a street</li>
+<li>a neighbourhood</li>
+<li>an existing statistical or administrative geography</li>
+</ul>
+<h4 class="govuk-heading-s" id="implements-concepts-from-savvi-concept-model-10">Implements Concepts from SAVVI Concept Model</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Concept</th>
+<th class="govuk-table__header">Description</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Place</td>
+<td class="govuk-table__cell">A geographic area.</td>
+</tr>
+</tbody>
+</table>
+<p class="govuk-body"><img src="./entities/6637541e414aa327d3d3e927/image.svg" alt="Place"></p>
+<h4 class="govuk-heading-s" id="attributes-10">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Name</td>
+<td class="govuk-table__cell">The name of the Place</td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Extent</td>
+<td class="govuk-table__cell">A geographic shape expressed using an established data standard such as  * the OGC Well-Known Text (WKT) geometry format (<code>POLYGON</code>). * GeoJSON</td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Identifier</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell"><a href="#identifier" class="govuk-link">Identifier</a></td>
+<td class="govuk-table__cell">once</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="relationships-11">Relationships</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#residence-contained-in-place" class="govuk-link">Residence contained in Place</a> ← <a href="#residence" class="govuk-link">Residence</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="plan">Plan</h3>
+<h4 class="govuk-heading-s" id="implements-concepts-from-savvi-concept-model-11">Implements Concepts from SAVVI Concept Model</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Concept</th>
+<th class="govuk-table__header">Description</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Plan</td>
+<td class="govuk-table__cell">A set of planned actions designed to respond to a NEED over a period.</td>
+</tr>
+</tbody>
+</table>
+<p class="govuk-body"><img src="./entities/66373fd1414aa327d3d3bbc2/image.svg" alt="Plan"></p>
+<h4 class="govuk-heading-s" id="attributes-11">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Start Date</td>
+<td class="govuk-table__cell">The date that the plan starts from.</td>
+<td class="govuk-table__cell">date</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">End Date</td>
+<td class="govuk-table__cell">The date when the plan has ended, or is expected to end.</td>
+<td class="govuk-table__cell">date</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Description</td>
+<td class="govuk-table__cell">A description of the plan.</td>
+<td class="govuk-table__cell">text</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Activity Type</td>
+<td class="govuk-table__cell">The Activities that the Plan includes.</td>
+<td class="govuk-table__cell"><a href="#type" class="govuk-link">Type</a></td>
+<td class="govuk-table__cell">many</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="relationships-12">Relationships</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#plan-addresses-need" class="govuk-link">Plan addresses Need</a> → <a href="#need" class="govuk-link">Need</a></li>
+<li><a href="#delivery-organisation-determines-plan" class="govuk-link">Delivery Organisation determines Plan</a> ← <a href="#organisation" class="govuk-link">Organisation</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="referral">Referral</h3>
+<h4 class="govuk-heading-s" id="implements-concepts-from-savvi-concept-model-12">Implements Concepts from SAVVI Concept Model</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Concept</th>
+<th class="govuk-table__header">Description</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Referral</td>
+<td class="govuk-table__cell">A decision to direct a NEED to a support SERVICE.</td>
+</tr>
+</tbody>
+</table>
+<p class="govuk-body"><img src="./entities/669e29e7802c88db048af009/image.svg" alt="Referral"></p>
+<h4 class="govuk-heading-s" id="attributes-12">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Date</td>
+<td class="govuk-table__cell">The date that a decision was made to make the referral.</td>
+<td class="govuk-table__cell">date</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">End Date</td>
+<td class="govuk-table__cell">The date that the referral ended.</td>
+<td class="govuk-table__cell">date</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Type</td>
+<td class="govuk-table__cell">* direct * recommended * signposted</td>
+<td class="govuk-table__cell">lookup</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Service Reference</td>
+<td class="govuk-table__cell">The reference assigned by the Service</td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="relationships-13">Relationships</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#service-referral-from-referral" class="govuk-link">Service referral from Referral</a> ← <a href="#service" class="govuk-link">Service</a></li>
+<li><a href="#need-has-referral-referral" class="govuk-link">Need has referral Referral</a> ← <a href="#need" class="govuk-link">Need</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="residence">Residence</h3>
+<h4 class="govuk-heading-s" id="implements-concepts-from-savvi-concept-model-13">Implements Concepts from SAVVI Concept Model</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Concept</th>
+<th class="govuk-table__header">Description</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Residence</td>
+<td class="govuk-table__cell">A home of a PERSON</td>
+</tr>
+</tbody>
+</table>
+<p class="govuk-body"><img src="./entities/66320883414aa327d3d37e53/image.svg" alt="Residence"></p>
+<h4 class="govuk-heading-s" id="attributes-13">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Address</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell"><a href="#property-address" class="govuk-link">Property Address</a></td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Characteristic</td>
+<td class="govuk-table__cell">Information about the residence such as the number or bedrooms, condition.</td>
+<td class="govuk-table__cell"><a href="#characteristic" class="govuk-link">Characteristic</a></td>
+<td class="govuk-table__cell">many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Identifier</td>
+<td class="govuk-table__cell">Properties are known by Identifiers such as the UPRN from GeoPlace.</td>
+<td class="govuk-table__cell"><a href="#identifier" class="govuk-link">Identifier</a></td>
+<td class="govuk-table__cell">many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Map Pin</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell"><a href="#coordinate" class="govuk-link">Coordinate</a></td>
+<td class="govuk-table__cell">once</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="relationships-14">Relationships</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#residence-residence-of-person" class="govuk-link">Residence residence of Person</a> → <a href="#person" class="govuk-link">Person</a></li>
+<li><a href="#residence-contained-in-place" class="govuk-link">Residence contained in Place</a> → <a href="#place" class="govuk-link">Place</a></li>
+<li><a href="#residence-residence-of-household" class="govuk-link">Residence residence of Household</a> → <a href="#household" class="govuk-link">Household</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="service">Service</h3>
+<h4 class="govuk-heading-s" id="implements-concepts-from-savvi-concept-model-14">Implements Concepts from SAVVI Concept Model</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Concept</th>
+<th class="govuk-table__header">Description</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Service</td>
+<td class="govuk-table__cell">The ability for a Delivery Organisation to carry out one or more predetermined methods designed to deliver an OUTCOME.</td>
+</tr>
+</tbody>
+</table>
+<p class="govuk-body"><img src="./entities/66373b7a414aa327d3d3b5db/image.svg" alt="Service"></p>
+<h4 class="govuk-heading-s" id="attributes-14">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Name</td>
+<td class="govuk-table__cell">The name of the Service.</td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Identifier</td>
+<td class="govuk-table__cell">An Identifier that can be looked up, to provide more information about the Service, such as contact information, eligibility, opening times and so on.</td>
+<td class="govuk-table__cell"><a href="#identifier" class="govuk-link">Identifier</a></td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Type</td>
+<td class="govuk-table__cell">A categorisation of the type of Service</td>
+<td class="govuk-table__cell"><a href="#type" class="govuk-link">Type</a></td>
+<td class="govuk-table__cell">many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">URL</td>
+<td class="govuk-table__cell">A URL to a web page to give more information about a Service</td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="relationships-15">Relationships</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#service-referral-from-referral" class="govuk-link">Service referral from Referral</a> → <a href="#referral" class="govuk-link">Referral</a></li>
+<li><a href="#delivery-organisation-provides-service" class="govuk-link">Delivery Organisation provides Service</a> ← <a href="#organisation" class="govuk-link">Organisation</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="vulnerability">Vulnerability</h3>
+<h4 class="govuk-heading-s" id="implements-concepts-from-savvi-concept-model-15">Implements Concepts from SAVVI Concept Model</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Concept</th>
+<th class="govuk-table__header">Description</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Vulnerability</td>
+<td class="govuk-table__cell">The increased risk of a poor outcome.</td>
+</tr>
+</tbody>
+</table>
+<p class="govuk-body"><img src="./entities/66324545414aa327d3d38a4a/image.svg" alt="Vulnerability"></p>
+<h4 class="govuk-heading-s" id="attributes-15">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Type</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell"><a href="#type" class="govuk-link">Type</a></td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Risk Category</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell"><a href="#type" class="govuk-link">Type</a></td>
+<td class="govuk-table__cell">many</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="relationships-16">Relationships</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#case-about-vulnerability" class="govuk-link">Case about Vulnerability</a> ← <a href="#case" class="govuk-link">Case</a></li>
+<li><a href="#household-has-vulnerability-vulnerability" class="govuk-link">Household has vulnerability Vulnerability</a> ← <a href="#household" class="govuk-link">Household</a></li>
+<li><a href="#person-has-vulnerability-vulnerability" class="govuk-link">Person has vulnerability Vulnerability</a> ← <a href="#person" class="govuk-link">Person</a></li>
+</ul>
+<h2 class="govuk-heading-l" id="structures-in-savvi-dictionary-1">Structures in SAVVI Dictionary</h2>
+<h3 class="govuk-heading-m" id="type">Type</h3>
+<p class="govuk-body">To tag a thing with a type.</p>
+<p class="govuk-body"><img src="./structures/6632051e414aa327d3d37b8e/image.svg" alt="Type"></p>
+<h4 class="govuk-heading-s" id="attributes-16">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Scheme</td>
+<td class="govuk-table__cell">To define the scheme that that the type is taken from. e.g. 'LG Inform Circumstance List'</td>
+<td class="govuk-table__cell">lookup</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Term</td>
+<td class="govuk-table__cell">A term that represents a type. e.g. 'unemployed'.  Where a scheme has been defined, this should be a term from that scheme.</td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">URI</td>
+<td class="govuk-table__cell">A persistent identifier for the Term. This should be an HTTP Resolvable Identifier - see <a href="https://www.gov.uk/government/publications/open-standards-for-government/persistent-resolvable-identifiers" class="govuk-link">Persistent resolvable identifiers - GOV.UK (www.gov.uk)</a></td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="used-by-entities">Used by Entities</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#action" class="govuk-link">Action</a></li>
+<li><a href="#attribute" class="govuk-link">Attribute</a></li>
+<li><a href="#need" class="govuk-link">Need</a></li>
+<li><a href="#outcome" class="govuk-link">Outcome</a></li>
+<li><a href="#plan" class="govuk-link">Plan</a></li>
+<li><a href="#service" class="govuk-link">Service</a></li>
+<li><a href="#vulnerability" class="govuk-link">Vulnerability</a></li>
+</ul>
+<h4 class="govuk-heading-s" id="used-by-structures">Used by Structures</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#characteristic" class="govuk-link">Characteristic</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="case-outcome">Case Outcome</h3>
+<p class="govuk-body"><img src="./structures/66324f6c414aa327d3d39a6b/image.svg" alt="Case Outcome"></p>
+<h4 class="govuk-heading-s" id="attributes-17">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Code</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell">lookup</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Description</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell">text</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="used-by-entities-1">Used by Entities</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#case" class="govuk-link">Case</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="identifier">Identifier</h3>
+<p class="govuk-body"><img src="./structures/66320049414aa327d3d37720/image.svg" alt="Identifier"></p>
+<h4 class="govuk-heading-s" id="attributes-18">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Scheme</td>
+<td class="govuk-table__cell">The name of a controlled set of identifiers.</td>
+<td class="govuk-table__cell">lookup</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Reference</td>
+<td class="govuk-table__cell">A reference to uniquely identify a thing</td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Pseudonymised?</td>
+<td class="govuk-table__cell">To indicate that the reference is pseudonymised</td>
+<td class="govuk-table__cell">yes/no</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="used-by-entities-2">Used by Entities</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#household" class="govuk-link">Household</a></li>
+<li><a href="#organisation" class="govuk-link">Organisation</a></li>
+<li><a href="#person" class="govuk-link">Person</a></li>
+<li><a href="#place" class="govuk-link">Place</a></li>
+<li><a href="#residence" class="govuk-link">Residence</a></li>
+<li><a href="#service" class="govuk-link">Service</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="contact-point">Contact Point</h3>
+<p class="govuk-body">Details for all kinds of technology-mediated contact points for a person or organisation, including telephone, email, etc.</p>
+<p class="govuk-body"><img src="./structures/6633b216414aa327d3d3aa28/image.svg" alt="Contact Point"></p>
+<h4 class="govuk-heading-s" id="attributes-19">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">System</td>
+<td class="govuk-table__cell">Telecommunications form for contact point</td>
+<td class="govuk-table__cell">lookup</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">value</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell"></td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="used-by-entities-3">Used by Entities</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#organisation" class="govuk-link">Organisation</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="person-name">Person Name</h3>
+<p class="govuk-body"><img src="./structures/6631fb90414aa327d3d372b2/image.svg" alt="Person Name"></p>
+<h4 class="govuk-heading-s" id="attributes-20">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Title</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Family Name</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Given Name</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Unstructured Name</td>
+<td class="govuk-table__cell">A rendition of the name that does not attempt to indicate meaning of the parts in the name. e.g. Mr Bert Smith.</td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="used-by-entities-4">Used by Entities</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#person" class="govuk-link">Person</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="birth-date">Birth Date</h3>
+<p class="govuk-body">The date that a Person was born.</p>
+<p class="govuk-body"><img src="./structures/6631fecd414aa327d3d373db/image.svg" alt="Birth Date"></p>
+<h4 class="govuk-heading-s" id="attributes-21">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Date</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell">date</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Estimated</td>
+<td class="govuk-table__cell">To indicate that the date is an estimate.  If false, or absent, then the date is not at estimate.</td>
+<td class="govuk-table__cell">yes/no</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="used-by-entities-5">Used by Entities</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#person" class="govuk-link">Person</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="property-address">Property Address</h3>
+<p class="govuk-body"><img src="./structures/66320808414aa327d3d37c21/image.svg" alt="Property Address"></p>
+<h4 class="govuk-heading-s" id="attributes-22">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Line</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">many</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Postcode</td>
+<td class="govuk-table__cell"></td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="used-by-entities-6">Used by Entities</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#residence" class="govuk-link">Residence</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="characteristic">Characteristic</h3>
+<p class="govuk-body">To describe a feature of a thing.</p>
+<p class="govuk-body"><img src="./structures/66aba108802c88db048b0b3c/image.svg" alt="Characteristic"></p>
+<h4 class="govuk-heading-s" id="attributes-23">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Type</td>
+<td class="govuk-table__cell">The Type of the Characteristic.</td>
+<td class="govuk-table__cell"><a href="#type" class="govuk-link">Type</a></td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Value</td>
+<td class="govuk-table__cell">An optional value that quantifies the Characteristic. e.g. if the Type is 'number of bedrooms', the Value may be 3. Many Types will not need a value.</td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Date From</td>
+<td class="govuk-table__cell">The date from which the Characteristic is true.</td>
+<td class="govuk-table__cell">date</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Date To</td>
+<td class="govuk-table__cell">The date from which the Characteristic may no longer be true, or is expected to end.</td>
+<td class="govuk-table__cell">date</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="used-by-entities-7">Used by Entities</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#residence" class="govuk-link">Residence</a></li>
+</ul>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="coordinate">Coordinate</h3>
+<p class="govuk-body">The absolute geographic location of a Location, expressed using the WGS84 datum.</p>
+<p class="govuk-body"><img src="./structures/66320abf414aa327d3d38104/image.svg" alt="Coordinate"></p>
+<h4 class="govuk-heading-s" id="attributes-24">Attributes</h4>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Latitude</td>
+<td class="govuk-table__cell">The latitude of a position expressed using the WGS84 datum.</td>
+<td class="govuk-table__cell">number</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Longitude</td>
+<td class="govuk-table__cell">The longitude of a position expressed using the WGS84 datum.</td>
+<td class="govuk-table__cell">number</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+</tbody>
+</table>
+<h4 class="govuk-heading-s" id="used-by-entities-8">Used by Entities</h4>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="#residence" class="govuk-link">Residence</a></li>
+</ul>
+<h2 class="govuk-heading-l" id="relationships-17">Relationships</h2>
+<h3 class="govuk-heading-m" id="responsible-organisation-responsible-for-case">Responsible Organisation responsible for Case</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#organisation" class="govuk-link">Organisation</a><br>
+<strong>Entity to:</strong> <a href="#case" class="govuk-link">Case</a><br>
+<strong>Cardinality:</strong> one to many</p>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="residence-residence-of-person">Residence residence of Person</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#residence" class="govuk-link">Residence</a><br>
+<strong>Entity to:</strong> <a href="#person" class="govuk-link">Person</a><br>
+<strong>Cardinality:</strong> many to many</p>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="service-referral-from-referral">Service referral from Referral</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#service" class="govuk-link">Service</a><br>
+<strong>Entity to:</strong> <a href="#referral" class="govuk-link">Referral</a><br>
+<strong>Cardinality:</strong> one to many</p>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="residence-contained-in-place">Residence contained in Place</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#residence" class="govuk-link">Residence</a><br>
+<strong>Entity to:</strong> <a href="#place" class="govuk-link">Place</a><br>
+<strong>Cardinality:</strong> many to many</p>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="case-contains-contact-event">Case contains Contact Event</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#case" class="govuk-link">Case</a><br>
+<strong>Entity to:</strong> <a href="#contact-event" class="govuk-link">Contact Event</a><br>
+<strong>Cardinality:</strong> one to many</p>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="case-contains-assessment">Case contains Assessment</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#case" class="govuk-link">Case</a><br>
+<strong>Entity to:</strong> <a href="#assessment" class="govuk-link">Assessment</a><br>
+<strong>Cardinality:</strong> one to many</p>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="plan-addresses-need">Plan addresses Need</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#plan" class="govuk-link">Plan</a><br>
+<strong>Entity to:</strong> <a href="#need" class="govuk-link">Need</a><br>
+<strong>Cardinality:</strong> many to many</p>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="delivery-organisation-determines-plan">Delivery Organisation determines Plan</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#organisation" class="govuk-link">Organisation</a><br>
+<strong>Entity to:</strong> <a href="#plan" class="govuk-link">Plan</a><br>
+<strong>Cardinality:</strong> one to many</p>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="need-has-referral-referral">Need has referral Referral</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#need" class="govuk-link">Need</a><br>
+<strong>Entity to:</strong> <a href="#referral" class="govuk-link">Referral</a><br>
+<strong>Cardinality:</strong> many to many</p>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="delivery-organisation-provides-service">Delivery Organisation provides Service</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#organisation" class="govuk-link">Organisation</a><br>
+<strong>Entity to:</strong> <a href="#service" class="govuk-link">Service</a><br>
+<strong>Cardinality:</strong> one to many</p>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="need-addressed-by-action">Need addressed by Action</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#need" class="govuk-link">Need</a><br>
+<strong>Entity to:</strong> <a href="#action" class="govuk-link">Action</a><br>
+<strong>Cardinality:</strong> one to many</p>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="delivery-organisation-performs-action">Delivery Organisation performs Action</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#organisation" class="govuk-link">Organisation</a><br>
+<strong>Entity to:</strong> <a href="#action" class="govuk-link">Action</a><br>
+<strong>Cardinality:</strong> one to many</p>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="household-composed-from-person">Household composed from Person</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#household" class="govuk-link">Household</a><br>
+<strong>Entity to:</strong> <a href="#person" class="govuk-link">Person</a><br>
+<strong>Cardinality:</strong> many to many</p>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="case-manages-need">Case manages Need</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#case" class="govuk-link">Case</a><br>
+<strong>Entity to:</strong> <a href="#need" class="govuk-link">Need</a><br>
+<strong>Cardinality:</strong> one to many</p>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="case-about-vulnerability">Case about Vulnerability</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#case" class="govuk-link">Case</a><br>
+<strong>Entity to:</strong> <a href="#vulnerability" class="govuk-link">Vulnerability</a><br>
+<strong>Cardinality:</strong> one to many</p>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="need-has-outcome">Need has Outcome</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#need" class="govuk-link">Need</a><br>
+<strong>Entity to:</strong> <a href="#outcome" class="govuk-link">Outcome</a><br>
+<strong>Cardinality:</strong> one to many</p>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="household-has-need-need">Household has need Need</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#household" class="govuk-link">Household</a><br>
+<strong>Entity to:</strong> <a href="#need" class="govuk-link">Need</a><br>
+<strong>Cardinality:</strong> one to many</p>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="person-has-need-need">Person has need Need</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#person" class="govuk-link">Person</a><br>
+<strong>Entity to:</strong> <a href="#need" class="govuk-link">Need</a><br>
+<strong>Cardinality:</strong> one to many</p>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="household-has-vulnerability-vulnerability">Household has vulnerability Vulnerability</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#household" class="govuk-link">Household</a><br>
+<strong>Entity to:</strong> <a href="#vulnerability" class="govuk-link">Vulnerability</a><br>
+<strong>Cardinality:</strong> one to many</p>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="person-has-vulnerability-vulnerability">Person has vulnerability Vulnerability</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#person" class="govuk-link">Person</a><br>
+<strong>Entity to:</strong> <a href="#vulnerability" class="govuk-link">Vulnerability</a><br>
+<strong>Cardinality:</strong> one to many</p>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="household-described-by-risk-factor">Household described by Risk Factor</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#household" class="govuk-link">Household</a><br>
+<strong>Entity to:</strong> <a href="#attribute" class="govuk-link">Attribute</a><br>
+<strong>Cardinality:</strong> one to many</p>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="person-described-by-risk-factor">Person described by Risk Factor</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#person" class="govuk-link">Person</a><br>
+<strong>Entity to:</strong> <a href="#attribute" class="govuk-link">Attribute</a><br>
+<strong>Cardinality:</strong> one to many</p>
+<hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
+<h3 class="govuk-heading-m" id="residence-residence-of-household">Residence residence of Household</h3>
+<p class="govuk-body"><strong>Entity from:</strong> <a href="#residence" class="govuk-link">Residence</a><br>
+<strong>Entity to:</strong> <a href="#household" class="govuk-link">Household</a><br>
+<strong>Cardinality:</strong> one to many</p>
+
+    </main>
+  </div>
+  <script type="module">
+    import { initAll } from 'https://cdn.jsdelivr.net/npm/govuk-frontend@6.1.0/dist/govuk/govuk-frontend.min.js';
+    initAll();
+  </script>
+</body>
+</html>

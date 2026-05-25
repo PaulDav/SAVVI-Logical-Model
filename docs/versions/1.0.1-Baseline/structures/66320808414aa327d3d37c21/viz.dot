@@ -1,0 +1,17 @@
+digraph  { 
+        graph [overlap=false splines=true nodesep=0.6 ranksep=0.8]
+        node [color=black fillcolor=wheat fontname=Arial fontsize=7]
+        edge [fontname=Arial fontsize=7 labelfontname=Arial labelfontsize=7 labeldistance=1.5]
+    
+        
+        structure_66320808414aa327d3d37c21 [ label=<<table border='0' cellborder='1' cellspacing='0'>
+            <tr>
+                <td colspan='3' bgcolor='grey'> Property Address</td>
+            </tr>
+            <tr>
+                <td bgcolor='grey'>Attribute</td><td bgcolor='grey'>Data Type</td><td bgcolor='grey'>Occurs</td>
+            </tr>
+                        <tr><td align='left' balign='left' valign='top'>Line</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_66320848414aa327d3d37c4e' align='left' balign='left' valign='top'>many</td></tr>
+                        <tr><td align='left' balign='left' valign='top'>Postcode</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_66320848414aa327d3d37c4f' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, fillcolor="grey", URL="structure_66320808414aa327d3d37c21"]; }
+        

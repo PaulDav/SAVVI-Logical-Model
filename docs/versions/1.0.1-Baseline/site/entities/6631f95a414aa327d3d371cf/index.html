@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Person</title>
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <nav aria-label="Breadcrumb" id="breadcrumb" hidden></nav>
+  <main class="page-content" id="main-content">
+    <h1 id="person">Person</h1>
+<h2 id="implements-concepts-from-savvi-concept-model">Implements Concepts from SAVVI Concept Model</h2>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Person</td>
+<td>An Individual who may be vulnerable.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="../../entities/6631f95a414aa327d3d371cf/image.svg" alt="Person" /></p>
+<h2 id="attributes">Attributes</h2>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Name</td>
+<td>The official name of a person.</td>
+<td><a href="../../structures/6631fb90414aa327d3d372b2/index.html">Person Name</a></td>
+<td>once</td>
+</tr>
+<tr>
+<td>BirthDate</td>
+<td>The date that a person was born.</td>
+<td><a href="../../structures/6631fecd414aa327d3d373db/index.html">Birth Date</a></td>
+<td>once</td>
+</tr>
+<tr>
+<td>RegisteredSex</td>
+<td>The sex recorded for a person in an official civil registration or legal record, such as the sex recorded at birth.</td>
+<td>lookup</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Gender</td>
+<td>A social category for the sex that a person self-presents as.</td>
+<td>lookup</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Identifier</td>
+<td>References by which a person is known, in various schemes. e.g. NiNo, Health Number, a local reference.</td>
+<td><a href="../../structures/66320049414aa327d3d37720/index.html">Identifier</a></td>
+<td>many</td>
+</tr>
+<tr>
+<td>PreviousName</td>
+<td>Names that a person has previously been known as.</td>
+<td><a href="../../structures/6631fb90414aa327d3d372b2/index.html">Person Name</a></td>
+<td>many</td>
+</tr>
+<tr>
+<td>Alias</td>
+<td>An assumed or additional name that a Person sometimes uses, or a shortened diminutive version of a name, e.g. Betty, Smithy, by which a Person is generally known by family and friends, or to a Service.</td>
+<td>line</td>
+<td>many</td>
+</tr>
+</tbody>
+</table>
+<h2 id="relationships">Relationships</h2>
+<ul>
+<li><a href="../../relationships/6734678016d33080f7eccc4d/index.html">Residence residence of Person</a> ← <a href="../../entities/66320883414aa327d3d37e53/index.html">Residence</a></li>
+<li><a href="../../relationships/6632022c414aa327d3d37a79/index.html">Household composed from Person</a> ← <a href="../../entities/663201f2414aa327d3d37a59/index.html">Household</a></li>
+<li><a href="../../relationships/66324b15414aa327d3d39245/index.html">Person has need Need</a> → <a href="../../entities/66324959414aa327d3d390c4/index.html">Need</a></li>
+<li><a href="../../relationships/663248d6414aa327d3d38e54/index.html">Person has vulnerability Vulnerability</a> → <a href="../../entities/66324545414aa327d3d38a4a/index.html">Vulnerability</a></li>
+<li><a href="../../relationships/66320e3b414aa327d3d38672/index.html">Person described by Risk Factor</a> → <a href="../../entities/66320d12414aa327d3d3852b/index.html">Attribute</a></li>
+</ul>
+  </main>
+  <script>(function(){
+  var K='dsd_trail',pid="entities/6631f95a414aa327d3d371cf",ptitle="Person",phref="entities/6631f95a414aa327d3d371cf/index.html";
+  var rootPfx="../../";
+  function h(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  var nav=document.getElementById('breadcrumb');
+  var trail=[];
+  try{trail=JSON.parse(sessionStorage.getItem(K)||'[]');}catch(e){}
+  var idx=-1;
+  for(var i=0;i<trail.length;i++){if(trail[i].id===pid){idx=i;break;}}
+  if(idx>=0){trail=trail.slice(0,idx+1);}
+  else{trail.push({id:pid,href:phref,title:ptitle});}
+  sessionStorage.setItem(K,JSON.stringify(trail));
+  if(!nav)return;
+  var ht="SAVVI Logical Model";
+  var c='<ol><li><a href="'+rootPfx+'index.html">'+h(ht)+'</a></li>';
+  for(var j=0;j<trail.length-1;j++){c+='<li><a href="'+rootPfx+h(trail[j].href)+'">'+h(trail[j].title)+'</a></li>';}
+  c+='<li><span aria-current="page">'+h(ptitle)+'</span></li></ol>';
+  nav.innerHTML=c;
+  nav.removeAttribute('hidden');
+})();</script>
+</body>
+</html>

@@ -1,0 +1,637 @@
+{
+    "name": "Attribute",
+    "Concepts": [
+        {
+            "idConcept": "66190885ae822d377fe41abd",
+            "_id": "66320d12414aa327d3d3852c",
+            "Concept": {
+                "name": "Risk Factor",
+                "description": "A single fact about a Person or Household that can be combined with others to\ncategorise the risk of a VULNERABILITY , and predict NEEDs.",
+                "notes": "Examples of RISK FACTORs include\n\n* Lives Alone\n* has a Blue Badge\n* has Rent Arrears\n* Not Registered with a GP\n* No Adult in Household in Employment\nRISK FACTORs can also be ‘protective’ - that is, information that demonstrates that a risk is reduced, or is already being managed.\n\n  \nA RISK-FACTOR is a type of ATTRIBUTE so that it can be represented as a single fact about a Person or Household; preferably boolean but could have a single value that can be acted on in a Rules Engine.\n\n  \nATTRIBUTEs support data-minimisation so that only the necessary information is passed, using a precise definition.\n\n  \nATTRIBUTEs are also useful for other uses such as establishing eligibility for a Service.  ",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "66190f33ae822d377fe41ca5"
+                    }
+                ],
+                "status": "in use",
+                "seq": 94,
+                "_id": "66190885ae822d377fe41abd",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        }
+    ],
+    "Attributes": [
+        {
+            "name": "Type",
+            "description": "To describe the Attribute. e.g. In receipt of Universal Credit, Living Alone.",
+            "type": "structure",
+            "idStructure": "6632051e414aa327d3d37b8e",
+            "occurs": "once",
+            "required": "yes",
+            "_id": "66320df4414aa327d3d38631",
+            "Structure": {
+                "name": "Type",
+                "description": "To tag a thing with a type.",
+                "Attributes": [
+                    {
+                        "name": "Scheme",
+                        "description": "To define the scheme that that the type is taken from. e.g. 'LG Inform Circumstance List'",
+                        "dataType": "lookup",
+                        "occurs": "once",
+                        "_id": "663205a1414aa327d3d37bc1"
+                    },
+                    {
+                        "name": "Term",
+                        "description": "A term that represents a type. e.g. 'unemployed'.  Where a scheme has been defined, this should be a term from that scheme.",
+                        "dataType": "line",
+                        "occurs": "once",
+                        "required": "yes",
+                        "_id": "663205a1414aa327d3d37bc2"
+                    },
+                    {
+                        "name": "URI",
+                        "description": "A persistent identifier for the Term. This should be an HTTP Resolvable Identifier - see [Persistent resolvable identifiers - GOV.UK (www.gov.uk)](https://www.gov.uk/government/publications/open-standards-for-government/persistent-resolvable-identifiers)",
+                        "dataType": "line",
+                        "occurs": "once",
+                        "_id": "663205a1414aa327d3d37bc3"
+                    }
+                ],
+                "status": "in use",
+                "_id": "6632051e414aa327d3d37b8e",
+                "createdAt": "2025-04-07T15:36:39.330Z",
+                "updatedAt": "2025-04-07T15:36:39.330Z",
+                "DataDictionary": {
+                    "_id": "6631fa5d414aa327d3d372aa",
+                    "name": "SAVVI Dictionary",
+                    "prefix": "savviD",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2024-05-01T08:16:29.391Z",
+                    "updatedAt": "2026-03-11T08:26:13.047Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/dictionary#"
+                }
+            }
+        },
+        {
+            "name": "Set",
+            "description": "To indicate if the presence of the Attribute is true or false. ",
+            "type": "data type",
+            "dataType": "yes/no",
+            "occurs": "once",
+            "required": "yes",
+            "_id": "679e00cf2e140d4d08ed7993"
+        },
+        {
+            "name": "Value",
+            "description": "An optional value associated with an Attribute, e.g. if the Type is '%\nattendance', the Value may be 60.",
+            "type": "data type",
+            "dataType": "line",
+            "occurs": "once",
+            "required": "no",
+            "_id": "66aba32c802c88db048b0e6d"
+        },
+        {
+            "name": "DateFrom",
+            "description": "The date from which the Attribute is true.",
+            "type": "data type",
+            "dataType": "date",
+            "occurs": "once",
+            "_id": "66aba32c802c88db048b0e6e"
+        },
+        {
+            "name": "DateTo",
+            "description": "The date from which the Attribute may no longer be true, or is expected to end.",
+            "dataType": "date",
+            "occurs": "once",
+            "_id": "66aba32c802c88db048b0e6f"
+        }
+    ],
+    "status": "in use",
+    "seq": 21,
+    "_id": "66320d12414aa327d3d3852b",
+    "createdAt": "2025-04-07T15:36:39.462Z",
+    "updatedAt": "2025-04-07T15:36:39.462Z",
+    "Links": [
+        {
+            "name": "RiskFactorDescribesPerson",
+            "label": "describes",
+            "inverseLabel": "described by",
+            "idConceptFrom": "66190885ae822d377fe41abd",
+            "idConceptTo": "661919ffae822d377fe42480",
+            "status": "in use",
+            "seq": 56,
+            "_id": "661a4bbdae822d377fe432c3",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Risk Factor",
+                "description": "A single fact about a Person or Household that can be combined with others to\ncategorise the risk of a VULNERABILITY , and predict NEEDs.",
+                "notes": "Examples of RISK FACTORs include\n\n* Lives Alone\n* has a Blue Badge\n* has Rent Arrears\n* Not Registered with a GP\n* No Adult in Household in Employment\nRISK FACTORs can also be ‘protective’ - that is, information that demonstrates that a risk is reduced, or is already being managed.\n\n  \nA RISK-FACTOR is a type of ATTRIBUTE so that it can be represented as a single fact about a Person or Household; preferably boolean but could have a single value that can be acted on in a Rules Engine.\n\n  \nATTRIBUTEs support data-minimisation so that only the necessary information is passed, using a precise definition.\n\n  \nATTRIBUTEs are also useful for other uses such as establishing eligibility for a Service.  ",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "66190f33ae822d377fe41ca5"
+                    }
+                ],
+                "status": "in use",
+                "seq": 94,
+                "_id": "66190885ae822d377fe41abd",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Person",
+                "description": "An Individual who may be vulnerable.",
+                "proposals": "",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "6578341b0d8f43a6ba086b76"
+                    }
+                ],
+                "status": "in use",
+                "seq": 97,
+                "_id": "661919ffae822d377fe42480",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "RiskFactorDescribesHousehold",
+            "label": "describes",
+            "inverseLabel": "described by",
+            "idConceptFrom": "66190885ae822d377fe41abd",
+            "idConceptTo": "66191893ae822d377fe423f1",
+            "status": "in use",
+            "seq": 57,
+            "_id": "661a4c38ae822d377fe434af",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Risk Factor",
+                "description": "A single fact about a Person or Household that can be combined with others to\ncategorise the risk of a VULNERABILITY , and predict NEEDs.",
+                "notes": "Examples of RISK FACTORs include\n\n* Lives Alone\n* has a Blue Badge\n* has Rent Arrears\n* Not Registered with a GP\n* No Adult in Household in Employment\nRISK FACTORs can also be ‘protective’ - that is, information that demonstrates that a risk is reduced, or is already being managed.\n\n  \nA RISK-FACTOR is a type of ATTRIBUTE so that it can be represented as a single fact about a Person or Household; preferably boolean but could have a single value that can be acted on in a Rules Engine.\n\n  \nATTRIBUTEs support data-minimisation so that only the necessary information is passed, using a precise definition.\n\n  \nATTRIBUTEs are also useful for other uses such as establishing eligibility for a Service.  ",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "66190f33ae822d377fe41ca5"
+                    }
+                ],
+                "status": "in use",
+                "seq": 94,
+                "_id": "66190885ae822d377fe41abd",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Household",
+                "description": "A collection of PERSONs who live together at the same RESIDENCE.",
+                "notes": "See definition [https://dictionary.cambridge.org/dictionary/english/household](https://dictionary.cambridge.org/dictionary/english/household)\n\nSome use cases may constrain this definition further, such as **...**\n\n**The** [**ONS definition**](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/articles/familiesandhouseholdsstatisticsexplained/2021-03-02)\n\nOne person living alone, or a group of people (not necessarily related) living at the same address who share cooking facilities and share a living room, sitting room or dining area.\n\n**The** [**Individualised Learner Record definition**](https://guidance.submit-learner-data.service.gov.uk/20-21/psm/article/definitions-used-for-household-data)\n\nA household is defined as a housekeeping unit or, operationally, as a social unit:\n\n* Having common arrangements;\n* Sharing household expenses or daily needs;\n* In a shared common residence.\n\nA household includes either one person living alone or a group of people, not necessarily related, living at the same address with common housekeeping, i.e. sharing at least one meal per day or sharing a living or sitting room.",
+                "proposals": "  \n  ",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 96,
+                "_id": "66191893ae822d377fe423f1",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "RiskModelUsesRiskFactor",
+            "label": "uses",
+            "inverseLabel": "used by",
+            "idConceptFrom": "661907c6ae822d377fe41aa1",
+            "idConceptTo": "66190885ae822d377fe41abd",
+            "status": "in use",
+            "seq": 116,
+            "_id": "661a5c3bae822d377fe45570",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Risk Model",
+                "description": "The rules by which RISK FACTORs will be used to prioritise VULNERABILITY risk, and predict NEEDs.",
+                "notes": "RISK FACTORS can be combined and weighted to identify and categorise people and households who may have a VULNERABILITY, and predict NEEDs.  \n\n  \nRisk Models should be based on evidence and studies, and will be continually improved by learning.",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 93,
+                "_id": "661907c6ae822d377fe41aa1",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Risk Factor",
+                "description": "A single fact about a Person or Household that can be combined with others to\ncategorise the risk of a VULNERABILITY , and predict NEEDs.",
+                "notes": "Examples of RISK FACTORs include\n\n* Lives Alone\n* has a Blue Badge\n* has Rent Arrears\n* Not Registered with a GP\n* No Adult in Household in Employment\nRISK FACTORs can also be ‘protective’ - that is, information that demonstrates that a risk is reduced, or is already being managed.\n\n  \nA RISK-FACTOR is a type of ATTRIBUTE so that it can be represented as a single fact about a Person or Household; preferably boolean but could have a single value that can be acted on in a Rules Engine.\n\n  \nATTRIBUTEs support data-minimisation so that only the necessary information is passed, using a precise definition.\n\n  \nATTRIBUTEs are also useful for other uses such as establishing eligibility for a Service.  ",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "66190f33ae822d377fe41ca5"
+                    }
+                ],
+                "status": "in use",
+                "seq": 94,
+                "_id": "66190885ae822d377fe41abd",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "ProposesUseOfRiskFactor",
+            "label": "proposes use of",
+            "inverseLabel": "reuse proposed in",
+            "idConceptFrom": "661912bbae822d377fe41f57",
+            "idConceptTo": "66190885ae822d377fe41abd",
+            "status": "in use",
+            "seq": 124,
+            "_id": "661a9f89ae822d377fe4983c",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Data Reuse Proposition",
+                "description": "A proposition that sets out the foundation for how a group of RISK-FACTORs derived from an INFORMATION-TYPE can be reused for a specified PURPOSE, allowed by an ENABLER.",
+                "notes": "A proposition will include\n\n* Lawful Basis\n* Legal Gateways\n  This is not a replacement for a DPIA, or a Data Sharing Agreement between actual organisations.",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 95,
+                "_id": "661912bbae822d377fe41f57",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Risk Factor",
+                "description": "A single fact about a Person or Household that can be combined with others to\ncategorise the risk of a VULNERABILITY , and predict NEEDs.",
+                "notes": "Examples of RISK FACTORs include\n\n* Lives Alone\n* has a Blue Badge\n* has Rent Arrears\n* Not Registered with a GP\n* No Adult in Household in Employment\nRISK FACTORs can also be ‘protective’ - that is, information that demonstrates that a risk is reduced, or is already being managed.\n\n  \nA RISK-FACTOR is a type of ATTRIBUTE so that it can be represented as a single fact about a Person or Household; preferably boolean but could have a single value that can be acted on in a Rules Engine.\n\n  \nATTRIBUTEs support data-minimisation so that only the necessary information is passed, using a precise definition.\n\n  \nATTRIBUTEs are also useful for other uses such as establishing eligibility for a Service.  ",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "66190f33ae822d377fe41ca5"
+                    }
+                ],
+                "status": "in use",
+                "seq": 94,
+                "_id": "66190885ae822d377fe41abd",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "DataProductProvidesAccessTo",
+            "label": "provides",
+            "inverseLabel": "provided from",
+            "idConceptFrom": "66190de9ae822d377fe41c8b",
+            "idConceptTo": "66190885ae822d377fe41abd",
+            "status": "in use",
+            "seq": 94,
+            "_id": "661ceb45ae822d377fe53a60",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Data Product",
+                "description": "A facility that provides controlled access to one or more ATTRIBUTEs.",
+                "notes": "A DATA-PRODUCT will be designed to meet the requirements of a data consumer, and therefore will likely be a transformation from an operational data set, into a smaller set of ATTRIBUTES.\n\n  \nA Data Product may be a traditional database or spreadsheet that is updated periodically; however, a better solution is to provide an API or Data Stream that can be pulled and queried, against a pre-agreed PURPOSE and Terms.\n\n  \nSome partnerships are setting up a ‘Data Mesh’ in which Data Products are ‘nodes’ that are designed for consumers.\n\n  \nA consumer may ‘pull’ from many DATA-PRODUCTs across many Source Organisations. Conversely, a Source Organisation may find that a single DATA-PRODUCT can be re-used to satisfy the requirements of many consumers. ",
+                "proposals": "It would be useful to have a central Catalogue of DATA-PRODUCTs and the PURPOSEs that they can be used for. ",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 100,
+                "_id": "66190de9ae822d377fe41c8b",
+                "createdAt": "2025-04-07T15:36:39.284Z",
+                "updatedAt": "2025-04-07T15:36:39.284Z",
+                "ConceptModel": {
+                    "_id": "66190da2ae822d377fe41c81",
+                    "name": "iStandUK General Concepts",
+                    "prefix": "istanduk",
+                    "idUser": 5,
+                    "status": "published",
+                    "seq": 3,
+                    "createdAt": "2024-04-12T10:32:02.271Z",
+                    "updatedAt": "2025-04-07T15:36:39.284Z",
+                    "__v": 0,
+                    "namespace": "http://def.istanduk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Risk Factor",
+                "description": "A single fact about a Person or Household that can be combined with others to\ncategorise the risk of a VULNERABILITY , and predict NEEDs.",
+                "notes": "Examples of RISK FACTORs include\n\n* Lives Alone\n* has a Blue Badge\n* has Rent Arrears\n* Not Registered with a GP\n* No Adult in Household in Employment\nRISK FACTORs can also be ‘protective’ - that is, information that demonstrates that a risk is reduced, or is already being managed.\n\n  \nA RISK-FACTOR is a type of ATTRIBUTE so that it can be represented as a single fact about a Person or Household; preferably boolean but could have a single value that can be acted on in a Rules Engine.\n\n  \nATTRIBUTEs support data-minimisation so that only the necessary information is passed, using a precise definition.\n\n  \nATTRIBUTEs are also useful for other uses such as establishing eligibility for a Service.  ",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "66190f33ae822d377fe41ca5"
+                    }
+                ],
+                "status": "in use",
+                "seq": 94,
+                "_id": "66190885ae822d377fe41abd",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "InformationTypeIsASourceOfRiskFactor",
+            "label": "is a source of",
+            "inverseLabel": "can be found in",
+            "idConceptFrom": "6619117bae822d377fe41ead",
+            "idConceptTo": "66190885ae822d377fe41abd",
+            "status": "in use",
+            "seq": 104,
+            "_id": "673f4c1f16d33080f7eceeb3",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Information Type",
+                "description": "A generic description of a dataset that one or many organisations may hold, collected for a single PURPOSE.",
+                "notes": "Examples of INFORMATION-TYPEs include\n\n* Adult Social Care\n* Council Tax\n* Universal Credit\nThe [Supporting Families programme](https://www.gov.uk/government/publications/supporting-families-programme-guidance-2022-to-2025/chapter-3-the-national-supporting-families-outcome-framework#getting-a-good-education) gives examples including\n\n* A&E records\n* Health Visitor\n* Police reports\n* School Attendance",
+                "proposals": "",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 48,
+                "_id": "6619117bae822d377fe41ead",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Risk Factor",
+                "description": "A single fact about a Person or Household that can be combined with others to\ncategorise the risk of a VULNERABILITY , and predict NEEDs.",
+                "notes": "Examples of RISK FACTORs include\n\n* Lives Alone\n* has a Blue Badge\n* has Rent Arrears\n* Not Registered with a GP\n* No Adult in Household in Employment\nRISK FACTORs can also be ‘protective’ - that is, information that demonstrates that a risk is reduced, or is already being managed.\n\n  \nA RISK-FACTOR is a type of ATTRIBUTE so that it can be represented as a single fact about a Person or Household; preferably boolean but could have a single value that can be acted on in a Rules Engine.\n\n  \nATTRIBUTEs support data-minimisation so that only the necessary information is passed, using a precise definition.\n\n  \nATTRIBUTEs are also useful for other uses such as establishing eligibility for a Service.  ",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "66190f33ae822d377fe41ca5"
+                    }
+                ],
+                "status": "in use",
+                "seq": 94,
+                "_id": "66190885ae822d377fe41abd",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        }
+    ],
+    "Revisions": [
+        {
+            "_id": "66ea96f6c4a94b12e878012e",
+            "idAbout": "66320d12414aa327d3d3852b",
+            "description": "Value is now NOT optional. so that at least true/false is needed. This ensures that the absence of an Attribute is not taken to mean that the Attribute is not true.\n\n  \nThe definition of Value has been changed to match.",
+            "report": true,
+            "idUser": 1,
+            "seq": 11,
+            "createdAt": "2024-09-18T09:01:42.856Z",
+            "updatedAt": "2025-04-07T15:01:36.008Z",
+            "__v": 0
+        },
+        {
+            "_id": "679e00cf2e140d4d08ed790f",
+            "idAbout": "66320d12414aa327d3d3852b",
+            "report": true,
+            "idUser": 1,
+            "seq": 73,
+            "createdAt": "2025-02-01T11:09:03.594Z",
+            "updatedAt": "2025-02-01T11:09:03.594Z",
+            "__v": 0
+        }
+    ],
+    "LogicalModel": {
+        "_id": "6631f774414aa327d3d36fe9",
+        "name": "SAVVI Logical Model",
+        "prefix": "savviL",
+        "idUser": 1,
+        "status": "published",
+        "seq": 1,
+        "createdAt": "2024-05-01T08:04:04.933Z",
+        "updatedAt": "2026-03-11T08:27:17.133Z",
+        "__v": 0,
+        "namespace": "http://def.savviuk.org/logical#",
+        "id": "6631f774414aa327d3d36fe9",
+        "uri": "http://def.digitalservicedesigner.com/logicalmodel/1",
+        "Owner": {
+            "id": 1,
+            "username": "savvi",
+            "organisation": "SAVVI Team",
+            "uriOrganisation": "http://id.savviuk.org/organisations/savvi"
+        },
+        "Version": {
+            "_id": "69c419239f84c55e298e9861",
+            "idAbout": "6631f774414aa327d3d36fe9",
+            "name": "1.0.1 - Baseline",
+            "description": "For publication by the Government Digital Service as the baseline for the Vulnerability Working Group to continue to test and develop.\n\nimproved definition of 'Extent' in the Place entity.",
+            "type": "logicalmodel",
+            "idUser": 1,
+            "seq": 59,
+            "createdAt": "2026-03-25T17:19:31.261Z",
+            "updatedAt": "2026-03-25T17:19:31.261Z",
+            "__v": 0
+        }
+    }
+}

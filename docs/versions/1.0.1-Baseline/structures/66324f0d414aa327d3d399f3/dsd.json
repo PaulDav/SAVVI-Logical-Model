@@ -1,0 +1,91 @@
+{
+    "name": "Case Status",
+    "description": "",
+    "Attributes": [
+        {
+            "name": "Status",
+            "description": "",
+            "dataType": "lookup",
+            "idTerminology": "68823d1bb6f61b177e321fc6",
+            "occurs": "once",
+            "required": "yes",
+            "_id": "66324f5a414aa327d3d39a2c",
+            "Terminology": {
+                "_id": "68823d1bb6f61b177e321fc6",
+                "name": "Case Statuses",
+                "description": "Derived from [Codesystem-episode-of-care-status - FHIR v5.0.0](http://hl7.org/fhir/codesystem-episode-of-care-status.html)",
+                "idStructure": null,
+                "status": "in use",
+                "Terms": [
+                    {
+                        "_id": "68823d1bb6f61b177e321fc7",
+                        "term": "planned",
+                        "description": "The case is planned to start at the date specified."
+                    },
+                    {
+                        "_id": "68823d1bb6f61b177e321fc8",
+                        "term": "waitlist",
+                        "description": "The episode has been placed on a waitlist."
+                    },
+                    {
+                        "_id": "68823d1bb6f61b177e321fc9",
+                        "term": "active",
+                        "description": "The case is current."
+                    },
+                    {
+                        "_id": "68823d1bb6f61b177e321fca",
+                        "term": "onhold",
+                        "description": "The case is on hold."
+                    },
+                    {
+                        "_id": "68823d1bb6f61b177e321fcb",
+                        "term": "finished",
+                        "description": "The case is finished."
+                    },
+                    {
+                        "_id": "68823d1bb6f61b177e321fcc",
+                        "term": "cancelled",
+                        "description": "The case was cancelled."
+                    },
+                    {
+                        "_id": "68823d1bb6f61b177e321fcd",
+                        "term": "Entered in Error",
+                        "description": "The case should not have been entered."
+                    }
+                ],
+                "createdAt": "2025-07-24T14:03:07.908Z",
+                "updatedAt": "2026-01-21T11:19:29.280Z",
+                "namespace": "http://def.savviuk.org/dictionary/casestatuses#",
+                "prefix": "statuses",
+                "DataDictionary": {
+                    "_id": "6631fa5d414aa327d3d372aa",
+                    "name": "SAVVI Dictionary",
+                    "prefix": "savviD",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2024-05-01T08:16:29.391Z",
+                    "updatedAt": "2026-03-11T08:26:13.047Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/dictionary#"
+                }
+            }
+        }
+    ],
+    "status": "in use",
+    "_id": "66324f0d414aa327d3d399f3",
+    "createdAt": "2025-04-07T15:36:39.330Z",
+    "updatedAt": "2025-07-24T14:03:51.976Z",
+    "DataDictionary": {
+        "_id": "6631fa5d414aa327d3d372aa",
+        "name": "SAVVI Dictionary",
+        "prefix": "savviD",
+        "idUser": 1,
+        "status": "published",
+        "seq": 1,
+        "createdAt": "2024-05-01T08:16:29.391Z",
+        "updatedAt": "2026-03-11T08:26:13.047Z",
+        "__v": 0,
+        "namespace": "http://def.savviuk.org/dictionary#"
+    }
+}

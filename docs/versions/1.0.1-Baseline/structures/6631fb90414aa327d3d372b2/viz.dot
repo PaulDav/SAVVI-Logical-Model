@@ -1,0 +1,19 @@
+digraph  { 
+        graph [overlap=false splines=true nodesep=0.6 ranksep=0.8]
+        node [color=black fillcolor=wheat fontname=Arial fontsize=7]
+        edge [fontname=Arial fontsize=7 labelfontname=Arial labelfontsize=7 labeldistance=1.5]
+    
+        
+        structure_6631fb90414aa327d3d372b2 [ label=<<table border='0' cellborder='1' cellspacing='0'>
+            <tr>
+                <td colspan='3' bgcolor='grey'> Person Name</td>
+            </tr>
+            <tr>
+                <td bgcolor='grey'>Attribute</td><td bgcolor='grey'>Data Type</td><td bgcolor='grey'>Occurs</td>
+            </tr>
+                        <tr><td align='left' balign='left' valign='top'>Title</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_6631fcca414aa327d3d372bc' align='left' balign='left' valign='top'>once</td></tr>
+                        <tr><td align='left' balign='left' valign='top'>Family Name</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_6631fcca414aa327d3d372bd' align='left' balign='left' valign='top'>once</td></tr>
+                        <tr><td align='left' balign='left' valign='top'>Given Name</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_6631fcca414aa327d3d372be' align='left' balign='left' valign='top'>many</td></tr>
+                        <tr><td align='left' balign='left' valign='top'>Unstructured Name</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_6631fcca414aa327d3d372bf' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, fillcolor="grey", URL="structure_6631fb90414aa327d3d372b2"]; }
+        

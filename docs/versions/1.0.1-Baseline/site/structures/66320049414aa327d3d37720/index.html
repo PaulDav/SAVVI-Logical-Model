@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Identifier</title>
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <nav aria-label="Breadcrumb" id="breadcrumb" hidden></nav>
+  <main class="page-content" id="main-content">
+    <h1 id="identifier">Identifier</h1>
+<p><img src="../../structures/66320049414aa327d3d37720/image.svg" alt="Identifier" /></p>
+<h2 id="attributes">Attributes</h2>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scheme</td>
+<td>The name of a controlled set of identifiers.</td>
+<td>lookup</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Reference</td>
+<td>A reference to uniquely identify a thing</td>
+<td>line</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Pseudonymised?</td>
+<td>To indicate that the reference is pseudonymised</td>
+<td>yes/no</td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h2 id="used-by-entities">Used by Entities</h2>
+<ul>
+<li><a href="../../entities/663201f2414aa327d3d37a59/index.html">Household</a></li>
+<li><a href="../../entities/6633b04b414aa327d3d3a420/index.html">Organisation</a></li>
+<li><a href="../../entities/6631f95a414aa327d3d371cf/index.html">Person</a></li>
+<li><a href="../../entities/6637541e414aa327d3d3e927/index.html">Place</a></li>
+<li><a href="../../entities/66320883414aa327d3d37e53/index.html">Residence</a></li>
+<li><a href="../../entities/66373b7a414aa327d3d3b5db/index.html">Service</a></li>
+</ul>
+  </main>
+  <script>(function(){
+  var K='dsd_trail',pid="structures/66320049414aa327d3d37720",ptitle="Identifier",phref="structures/66320049414aa327d3d37720/index.html";
+  var rootPfx="../../";
+  function h(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  var nav=document.getElementById('breadcrumb');
+  var trail=[];
+  try{trail=JSON.parse(sessionStorage.getItem(K)||'[]');}catch(e){}
+  var idx=-1;
+  for(var i=0;i<trail.length;i++){if(trail[i].id===pid){idx=i;break;}}
+  if(idx>=0){trail=trail.slice(0,idx+1);}
+  else{trail.push({id:pid,href:phref,title:ptitle});}
+  sessionStorage.setItem(K,JSON.stringify(trail));
+  if(!nav)return;
+  var ht="SAVVI Logical Model";
+  var c='<ol><li><a href="'+rootPfx+'index.html">'+h(ht)+'</a></li>';
+  for(var j=0;j<trail.length-1;j++){c+='<li><a href="'+rootPfx+h(trail[j].href)+'">'+h(trail[j].title)+'</a></li>';}
+  c+='<li><span aria-current="page">'+h(ptitle)+'</span></li></ol>';
+  nav.innerHTML=c;
+  nav.removeAttribute('hidden');
+})();</script>
+</body>
+</html>

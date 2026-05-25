@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" class="govuk-template">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Referral</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/govuk-frontend@6.1.0/dist/govuk/govuk-frontend.min.css">
+</head>
+<body class="govuk-template__body">
+  <script>document.body.className += ' js-enabled' + ('noModule' in HTMLScriptElement.prototype ? ' govuk-frontend-supported' : '');</script>
+  <a href="#main-content" class="govuk-skip-link" data-module="govuk-skip-link">Skip to main content</a>
+  <div class="govuk-width-container">
+    <nav aria-label="Breadcrumb" id="breadcrumb" class="govuk-breadcrumbs" hidden></nav>
+    <main class="govuk-main-wrapper" id="main-content">
+      <h1 class="govuk-heading-xl" id="referral">Referral</h1>
+<h2 class="govuk-heading-l" id="implements-concepts-from-savvi-concept-model">Implements Concepts from SAVVI Concept Model</h2>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Concept</th>
+<th class="govuk-table__header">Description</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Referral</td>
+<td class="govuk-table__cell">A decision to direct a NEED to a support SERVICE.</td>
+</tr>
+</tbody>
+</table>
+<p class="govuk-body"><img src="../../entities/669e29e7802c88db048af009/image.svg" alt="Referral"></p>
+<h2 class="govuk-heading-l" id="attributes">Attributes</h2>
+<table class="govuk-table">
+<thead class="govuk-table__head">
+<tr class="govuk-table__row">
+<th class="govuk-table__header">Attribute</th>
+<th class="govuk-table__header">Description</th>
+<th class="govuk-table__header">Data type /&lt;br&gt;Structure /&lt;br&gt;Enumeration</th>
+<th class="govuk-table__header">Occurs</th>
+</tr>
+</thead>
+<tbody class="govuk-table__body">
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Date</td>
+<td class="govuk-table__cell">The date that a decision was made to make the referral.</td>
+<td class="govuk-table__cell">date</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">End Date</td>
+<td class="govuk-table__cell">The date that the referral ended.</td>
+<td class="govuk-table__cell">date</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Type</td>
+<td class="govuk-table__cell">* direct * recommended * signposted</td>
+<td class="govuk-table__cell">lookup</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+<tr class="govuk-table__row">
+<td class="govuk-table__cell">Service Reference</td>
+<td class="govuk-table__cell">The reference assigned by the Service</td>
+<td class="govuk-table__cell">line</td>
+<td class="govuk-table__cell">once</td>
+</tr>
+</tbody>
+</table>
+<h2 class="govuk-heading-l" id="relationships">Relationships</h2>
+<ul class="govuk-list govuk-list--bullet">
+<li><a href="../../relationships/669e2c5a802c88db048af7db/index.html" class="govuk-link">Service referral from Referral</a> ← <a href="../../entities/66373b7a414aa327d3d3b5db/index.html" class="govuk-link">Service</a></li>
+<li><a href="../../relationships/66373ecb414aa327d3d3b939/index.html" class="govuk-link">Need has referral Referral</a> ← <a href="../../entities/66324959414aa327d3d390c4/index.html" class="govuk-link">Need</a></li>
+</ul>
+
+    </main>
+  </div>
+  <script type="module">
+    import { initAll } from 'https://cdn.jsdelivr.net/npm/govuk-frontend@6.1.0/dist/govuk/govuk-frontend.min.js';
+    initAll();
+  </script>
+  <script>(function(){
+  var K='dsd_trail',pid="entities/669e29e7802c88db048af009",ptitle="Referral",phref="entities/669e29e7802c88db048af009/index.html";
+  var rootPfx="../../";
+  function h(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  var nav=document.getElementById('breadcrumb');
+  var trail=[];
+  try{trail=JSON.parse(sessionStorage.getItem(K)||'[]');}catch(e){}
+  var idx=-1;
+  for(var i=0;i<trail.length;i++){if(trail[i].id===pid){idx=i;break;}}
+  if(idx>=0){trail=trail.slice(0,idx+1);}
+  else{trail.push({id:pid,href:phref,title:ptitle});}
+  sessionStorage.setItem(K,JSON.stringify(trail));
+  if(!nav)return;
+  var ht="SAVVI Logical Model";
+  var c='<ol class="govuk-breadcrumbs__list"><li class="govuk-breadcrumbs__list-item"><a class="govuk-breadcrumbs__link" href="'+rootPfx+'index.html">'+h(ht)+'</a></li>';
+  for(var j=0;j<trail.length-1;j++){c+='<li class="govuk-breadcrumbs__list-item"><a class="govuk-breadcrumbs__link" href="'+rootPfx+h(trail[j].href)+'">'+h(trail[j].title)+'</a></li>';}
+  c+='<li class="govuk-breadcrumbs__list-item" aria-current="page">'+h(ptitle)+'</li></ol>';
+  nav.innerHTML=c;
+  nav.removeAttribute('hidden');
+})();</script>
+</body>
+</html>

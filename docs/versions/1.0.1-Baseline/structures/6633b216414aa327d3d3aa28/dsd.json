@@ -1,0 +1,76 @@
+{
+    "name": "Contact Point",
+    "description": "Details for all kinds of technology-mediated contact points for a person or organisation, including telephone, email, etc.",
+    "Attributes": [
+        {
+            "name": "System",
+            "description": "Telecommunications form for contact point",
+            "dataType": "lookup",
+            "idTerminology": "69b122bcc3a89f06e1a05914",
+            "occurs": "once",
+            "_id": "6633b315414aa327d3d3aa6b",
+            "Terminology": {
+                "_id": "69b122bcc3a89f06e1a05914",
+                "name": "Contact System Types",
+                "prefix": "contactsystemtypes",
+                "notes": "",
+                "idStructure": null,
+                "status": "in use",
+                "Terms": [
+                    {
+                        "_id": "69b122bcc3a89f06e1a05915",
+                        "term": "phone"
+                    },
+                    {
+                        "_id": "69b122bcc3a89f06e1a05916",
+                        "term": "email"
+                    },
+                    {
+                        "_id": "69b122bcc3a89f06e1a05917",
+                        "term": "sms"
+                    },
+                    {
+                        "_id": "69b122bcc3a89f06e1a05918",
+                        "term": "other"
+                    }
+                ],
+                "createdAt": "2026-03-11T08:07:24.709Z",
+                "updatedAt": "2026-03-11T08:16:48.831Z",
+                "namespace": "http://def.savviuk.org/dictionary/contactsystemtypes#",
+                "DataDictionary": {
+                    "_id": "6631fa5d414aa327d3d372aa",
+                    "name": "SAVVI Dictionary",
+                    "prefix": "savviD",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2024-05-01T08:16:29.391Z",
+                    "updatedAt": "2026-03-11T08:26:13.047Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/dictionary#"
+                }
+            }
+        },
+        {
+            "name": "value",
+            "dataType": "line",
+            "_id": "6633b315414aa327d3d3aa6c"
+        }
+    ],
+    "status": "in use",
+    "_id": "6633b216414aa327d3d3aa28",
+    "createdAt": "2025-04-07T15:36:39.330Z",
+    "updatedAt": "2026-03-11T08:16:00.585Z",
+    "DataDictionary": {
+        "_id": "6631fa5d414aa327d3d372aa",
+        "name": "SAVVI Dictionary",
+        "prefix": "savviD",
+        "idUser": 1,
+        "status": "published",
+        "seq": 1,
+        "createdAt": "2024-05-01T08:16:29.391Z",
+        "updatedAt": "2026-03-11T08:26:13.047Z",
+        "__v": 0,
+        "namespace": "http://def.savviuk.org/dictionary#"
+    }
+}

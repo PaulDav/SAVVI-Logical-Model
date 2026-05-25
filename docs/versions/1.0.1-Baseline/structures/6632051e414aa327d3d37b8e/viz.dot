@@ -1,0 +1,18 @@
+digraph  { 
+        graph [overlap=false splines=true nodesep=0.6 ranksep=0.8]
+        node [color=black fillcolor=wheat fontname=Arial fontsize=7]
+        edge [fontname=Arial fontsize=7 labelfontname=Arial labelfontsize=7 labeldistance=1.5]
+    
+        
+        structure_6632051e414aa327d3d37b8e [ label=<<table border='0' cellborder='1' cellspacing='0'>
+            <tr>
+                <td colspan='3' bgcolor='grey'> Type</td>
+            </tr>
+            <tr>
+                <td bgcolor='grey'>Attribute</td><td bgcolor='grey'>Data Type</td><td bgcolor='grey'>Occurs</td>
+            </tr>
+                        <tr><td align='left' balign='left' valign='top'>Scheme</td><td align='left' balign='left' valign='top'>lookup</td><td PORT='attribute_663205a1414aa327d3d37bc1' align='left' balign='left' valign='top'>once</td></tr>
+                        <tr><td align='left' balign='left' valign='top'>Term</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_663205a1414aa327d3d37bc2' align='left' balign='left' valign='top'>once</td></tr>
+                        <tr><td align='left' balign='left' valign='top'>URI</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_663205a1414aa327d3d37bc3' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, fillcolor="grey", URL="structure_6632051e414aa327d3d37b8e"]; }
+        

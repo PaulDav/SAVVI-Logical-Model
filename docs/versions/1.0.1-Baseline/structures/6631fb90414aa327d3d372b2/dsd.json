@@ -1,0 +1,46 @@
+{
+    "name": "Person Name",
+    "Attributes": [
+        {
+            "name": "Title",
+            "dataType": "line",
+            "occurs": "once",
+            "_id": "6631fcca414aa327d3d372bc"
+        },
+        {
+            "name": "Family Name",
+            "dataType": "line",
+            "occurs": "once",
+            "_id": "6631fcca414aa327d3d372bd"
+        },
+        {
+            "name": "Given Name",
+            "dataType": "line",
+            "occurs": "many",
+            "_id": "6631fcca414aa327d3d372be"
+        },
+        {
+            "name": "Unstructured Name",
+            "description": "A rendition of the name that does not attempt to indicate meaning of the parts in the name. e.g. Mr Bert Smith.",
+            "dataType": "line",
+            "occurs": "once",
+            "_id": "6631fcca414aa327d3d372bf"
+        }
+    ],
+    "status": "in use",
+    "_id": "6631fb90414aa327d3d372b2",
+    "createdAt": "2025-04-07T15:36:39.330Z",
+    "updatedAt": "2025-04-07T15:36:39.330Z",
+    "DataDictionary": {
+        "_id": "6631fa5d414aa327d3d372aa",
+        "name": "SAVVI Dictionary",
+        "prefix": "savviD",
+        "idUser": 1,
+        "status": "published",
+        "seq": 1,
+        "createdAt": "2024-05-01T08:16:29.391Z",
+        "updatedAt": "2026-03-11T08:26:13.047Z",
+        "__v": 0,
+        "namespace": "http://def.savviuk.org/dictionary#"
+    }
+}

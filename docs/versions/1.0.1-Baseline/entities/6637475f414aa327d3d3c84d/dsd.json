@@ -1,0 +1,254 @@
+{
+    "name": "Contact Event",
+    "Concepts": [
+        {
+            "idConcept": "66191793ae822d377fe4225a",
+            "_id": "6637475f414aa327d3d3c84e",
+            "Concept": {
+                "name": "Contact Event",
+                "description": "A record of an event in which the situation of a person or household was sought.",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 53,
+                "_id": "66191793ae822d377fe4225a",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        }
+    ],
+    "Attributes": [
+        {
+            "name": "Date",
+            "description": "The date of the contact.",
+            "dataType": "date",
+            "occurs": "once",
+            "_id": "66374afd414aa327d3d3cc23"
+        },
+        {
+            "name": "Person",
+            "description": "The name of the contacted person",
+            "dataType": "line",
+            "occurs": "once",
+            "_id": "66374bd3414aa327d3d3ce1b"
+        },
+        {
+            "name": "Role",
+            "description": "The role of the contacted person e.g.\n\n* Vulnerable Person\n* Friend\n* Relative\n* Public\n* Professional\n* Community Group\n* Elected Representative",
+            "dataType": "lookup",
+            "occurs": "once",
+            "_id": "66374bd3414aa327d3d3ce1c"
+        },
+        {
+            "name": "Method",
+            "description": "The method used to make the contact e.g.\n\n* phone\n* home visit\n* digital",
+            "type": "data type",
+            "dataType": "line",
+            "idTerminology": null,
+            "occurs": "once",
+            "_id": "66374bd3414aa327d3d3ce1d"
+        },
+        {
+            "name": "Contact Direction",
+            "description": "To indicate who initiated the contact.",
+            "dataType": "lookup",
+            "idTerminology": "69b12725c3a89f06e1a06716",
+            "occurs": "once",
+            "_id": "66374bd3414aa327d3d3ce1e",
+            "Terminology": {
+                "_id": "69b12725c3a89f06e1a06716",
+                "name": "Contact Directions",
+                "namespace": "http://def.savviuk.org/dictionary/contactdirections#",
+                "prefix": "contactdirections",
+                "idStructure": null,
+                "status": "in use",
+                "Terms": [
+                    {
+                        "_id": "69b12725c3a89f06e1a06717",
+                        "term": "inbound"
+                    },
+                    {
+                        "_id": "69b12725c3a89f06e1a06718",
+                        "term": "outbound"
+                    }
+                ],
+                "createdAt": "2026-03-11T08:26:13.047Z",
+                "updatedAt": "2026-03-11T08:26:13.047Z",
+                "DataDictionary": {
+                    "_id": "6631fa5d414aa327d3d372aa",
+                    "name": "SAVVI Dictionary",
+                    "prefix": "savviD",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2024-05-01T08:16:29.391Z",
+                    "updatedAt": "2026-03-11T08:26:13.047Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/dictionary#"
+                }
+            }
+        },
+        {
+            "name": "Notes",
+            "description": "Notes of the Contact Event",
+            "dataType": "text",
+            "occurs": "once",
+            "_id": "66374bff414aa327d3d3cf9d"
+        }
+    ],
+    "status": "in use",
+    "seq": 31,
+    "_id": "6637475f414aa327d3d3c84d",
+    "createdAt": "2025-04-07T15:36:39.462Z",
+    "updatedAt": "2026-03-11T08:27:17.133Z",
+    "Links": [
+        {
+            "name": "CaseContainsEvent",
+            "label": "contains",
+            "inverseLabel": "contained in",
+            "idConceptFrom": "661a5167ae822d377fe43f00",
+            "idConceptTo": "66191793ae822d377fe4225a",
+            "status": "in use",
+            "seq": 64,
+            "_id": "661a56afae822d377fe44cef",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Case",
+                "description": "A container for information established to manage one or more NEEDs for a PERSON or HOUSEHOLD, through which events, evidence, activities, and decisions are recorded and tracked over time in order to achieve an intended OUTCOME.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657832790d8f43a6ba086a2b"
+                    }
+                ],
+                "status": "in use",
+                "seq": 98,
+                "_id": "661a5167ae822d377fe43f00",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-01-26T11:20:24.403Z",
+                "notes": "",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Contact Event",
+                "description": "A record of an event in which the situation of a person or household was sought.",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 53,
+                "_id": "66191793ae822d377fe4225a",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        }
+    ],
+    "Revisions": [
+        {
+            "_id": "69b12337c3a89f06e1a05e84",
+            "idAbout": "6637475f414aa327d3d3c84d",
+            "report": true,
+            "idUser": 1,
+            "seq": 761,
+            "createdAt": "2026-03-11T08:09:27.513Z",
+            "updatedAt": "2026-03-11T08:09:27.513Z",
+            "__v": 0
+        },
+        {
+            "_id": "69b12439c3a89f06e1a06176",
+            "idAbout": "6637475f414aa327d3d3c84d",
+            "report": true,
+            "idUser": 1,
+            "seq": 762,
+            "createdAt": "2026-03-11T08:13:45.375Z",
+            "updatedAt": "2026-03-11T08:13:45.375Z",
+            "__v": 0
+        },
+        {
+            "_id": "69b12765c3a89f06e1a06b94",
+            "idAbout": "6637475f414aa327d3d3c84d",
+            "report": true,
+            "idUser": 1,
+            "seq": 765,
+            "createdAt": "2026-03-11T08:27:17.408Z",
+            "updatedAt": "2026-03-11T08:27:17.408Z",
+            "__v": 0
+        }
+    ],
+    "LogicalModel": {
+        "_id": "6631f774414aa327d3d36fe9",
+        "name": "SAVVI Logical Model",
+        "prefix": "savviL",
+        "idUser": 1,
+        "status": "published",
+        "seq": 1,
+        "createdAt": "2024-05-01T08:04:04.933Z",
+        "updatedAt": "2026-03-11T08:27:17.133Z",
+        "__v": 0,
+        "namespace": "http://def.savviuk.org/logical#",
+        "id": "6631f774414aa327d3d36fe9",
+        "uri": "http://def.digitalservicedesigner.com/logicalmodel/1",
+        "Owner": {
+            "id": 1,
+            "username": "savvi",
+            "organisation": "SAVVI Team",
+            "uriOrganisation": "http://id.savviuk.org/organisations/savvi"
+        },
+        "Version": {
+            "_id": "69c419239f84c55e298e9861",
+            "idAbout": "6631f774414aa327d3d36fe9",
+            "name": "1.0.1 - Baseline",
+            "description": "For publication by the Government Digital Service as the baseline for the Vulnerability Working Group to continue to test and develop.\n\nimproved definition of 'Extent' in the Place entity.",
+            "type": "logicalmodel",
+            "idUser": 1,
+            "seq": 59,
+            "createdAt": "2026-03-25T17:19:31.261Z",
+            "updatedAt": "2026-03-25T17:19:31.261Z",
+            "__v": 0
+        }
+    }
+}

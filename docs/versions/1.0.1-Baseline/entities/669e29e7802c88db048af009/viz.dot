@@ -1,0 +1,23 @@
+digraph  { 
+        graph [overlap=false splines=true nodesep=0.6 ranksep=0.8]
+        node [color=black fillcolor=wheat fontname=Arial fontsize=7]
+        edge [fontname=Arial fontsize=7 labelfontname=Arial labelfontsize=7 labeldistance=1.5]
+    
+        
+        entity_669e29e7802c88db048af009 [ label=<<table border='0' cellborder='1' cellspacing='0'>
+                <tr>
+                    <td colspan='3' bgcolor='wheat'> Referral</td></tr>
+                <tr><td bgcolor='wheat'>Attribute</td><td bgcolor='wheat'>Data Type</td><td bgcolor='wheat'>Occurs</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Date</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_669e2a07802c88db048af247' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>End Date</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_669e2aeb802c88db048af3e2' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Type</td><td align='left' balign='left' valign='top'>lookup</td><td PORT='attribute_669e2aeb802c88db048af3e3' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Service Reference</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_669e2d73802c88db048af9f2' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, URL="entity_669e29e7802c88db048af009"]; 
+        concept_661909e5ae822d377fe41b1d [ label="Service", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_661909e5ae822d377fe41b1d"]; 
+        concept_661906c3ae822d377fe41a6f [ label="Need", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_661906c3ae822d377fe41a6f"]; 
+        concept_66191b2bae822d377fe42a67 [ label="Responsible
+Organisation", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_66191b2bae822d377fe42a67"]; 
+        entity_669e29e7802c88db048af009 -> concept_661909e5ae822d377fe41b1d [style="solid" xlabel="referral to\l" ];
+        concept_661906c3ae822d377fe41a6f -> entity_669e29e7802c88db048af009 [style="solid" xlabel="has referral\l" ];
+        concept_66191b2bae822d377fe42a67 -> entity_669e29e7802c88db048af009 [style="solid" xlabel="makes\l" ];}
+        

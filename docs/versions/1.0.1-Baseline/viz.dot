@@ -1,0 +1,200 @@
+digraph  {
+        graph [overlap=false splines=true nodesep=0.6 ranksep=0.8];
+        node [color=black fillcolor=wheat fontname=Arial fontsize=7];
+        edge [fontname=Arial fontsize=7 labelfontname=Arial labelfontsize=7 labeldistance=1.5];
+    
+        subgraph cluster_6631f774414aa327d3d36fe9 {
+            style=filled;
+            color=grey92;
+            label="SAVVI Logical Model";
+            fontname="Arial";
+            fontsize=7;
+        
+            entity_6633b710414aa327d3d3b091 [ label=<<table border='0' cellborder='1' cellspacing='0'>
+                <tr>
+                    <td colspan='3' bgcolor='wheat'> Action</td></tr>
+                <tr><td bgcolor='wheat'>Attribute</td><td bgcolor='wheat'>Data Type</td><td bgcolor='wheat'>Occurs</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Type</td><td align='left' balign='left' valign='top'>Type</td><td PORT='attribute_6633b7c7414aa327d3d3b228' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Date</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_6633b7c7414aa327d3d3b229' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Description</td><td align='left' balign='left' valign='top'>text</td><td PORT='attribute_6633b7c7414aa327d3d3b22a' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, URL="entity_6633b710414aa327d3d3b091"]; 
+
+            entity_66374207414aa327d3d3c36f [ label=<<table border='0' cellborder='1' cellspacing='0'>
+                <tr>
+                    <td colspan='3' bgcolor='wheat'> Assessment</td></tr>
+                <tr><td bgcolor='wheat'>Attribute</td><td bgcolor='wheat'>Data Type</td><td bgcolor='wheat'>Occurs</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Situation</td><td align='left' balign='left' valign='top'>text</td><td PORT='attribute_66374490414aa327d3d3c4ce' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Findings</td><td align='left' balign='left' valign='top'>text</td><td PORT='attribute_66374490414aa327d3d3c4cf' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Date</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_66374490414aa327d3d3c4d0' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, URL="entity_66374207414aa327d3d3c36f"]; 
+
+            entity_66320d12414aa327d3d3852b [ label=<<table border='0' cellborder='1' cellspacing='0'>
+                <tr>
+                    <td colspan='3' bgcolor='wheat'> Attribute</td></tr>
+                <tr><td bgcolor='wheat'>Attribute</td><td bgcolor='wheat'>Data Type</td><td bgcolor='wheat'>Occurs</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Type</td><td align='left' balign='left' valign='top'>Type</td><td PORT='attribute_66320df4414aa327d3d38631' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Set</td><td align='left' balign='left' valign='top'>yes/no</td><td PORT='attribute_679e00cf2e140d4d08ed7993' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Value</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_66aba32c802c88db048b0e6d' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>DateFrom</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_66aba32c802c88db048b0e6e' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>DateTo</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_66aba32c802c88db048b0e6f' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, URL="entity_66320d12414aa327d3d3852b"]; 
+
+            entity_66324d26414aa327d3d39841 [ label=<<table border='0' cellborder='1' cellspacing='0'>
+                <tr>
+                    <td colspan='3' bgcolor='wheat'> Case</td></tr>
+                <tr><td bgcolor='wheat'>Attribute</td><td bgcolor='wheat'>Data Type</td><td bgcolor='wheat'>Occurs</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Reference</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_66324ed3414aa327d3d39996' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Status</td><td align='left' balign='left' valign='top'>lookup</td><td PORT='attribute_66324ed3414aa327d3d39997' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Date Raised</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_66324ed3414aa327d3d39998' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Date Closed</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_66324ed3414aa327d3d39999' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Case Outcome</td><td align='left' balign='left' valign='top'>Case Outcome</td><td PORT='attribute_66324ed3414aa327d3d3999a' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, URL="entity_66324d26414aa327d3d39841"]; 
+
+            entity_6637475f414aa327d3d3c84d [ label=<<table border='0' cellborder='1' cellspacing='0'>
+                <tr>
+                    <td colspan='3' bgcolor='wheat'> Contact Event</td></tr>
+                <tr><td bgcolor='wheat'>Attribute</td><td bgcolor='wheat'>Data Type</td><td bgcolor='wheat'>Occurs</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Date</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_66374afd414aa327d3d3cc23' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Person</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_66374bd3414aa327d3d3ce1b' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Role</td><td align='left' balign='left' valign='top'>lookup</td><td PORT='attribute_66374bd3414aa327d3d3ce1c' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Method</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_66374bd3414aa327d3d3ce1d' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Contact Direction</td><td align='left' balign='left' valign='top'>lookup</td><td PORT='attribute_66374bd3414aa327d3d3ce1e' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Notes</td><td align='left' balign='left' valign='top'>text</td><td PORT='attribute_66374bff414aa327d3d3cf9d' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, URL="entity_6637475f414aa327d3d3c84d"]; 
+
+            entity_663201f2414aa327d3d37a59 [ label=<<table border='0' cellborder='1' cellspacing='0'>
+                <tr>
+                    <td colspan='3' bgcolor='wheat'> Household</td></tr>
+                <tr><td bgcolor='wheat'>Attribute</td><td bgcolor='wheat'>Data Type</td><td bgcolor='wheat'>Occurs</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Identifier</td><td align='left' balign='left' valign='top'>Identifier</td><td PORT='attribute_663204bb414aa327d3d37b68' align='left' balign='left' valign='top'>many</td></tr>
+                <tr><td align='left' balign='left' valign='top'>FromDate</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_663204bb414aa327d3d37b69' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>ToDate</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_663204bb414aa327d3d37b6a' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, URL="entity_663201f2414aa327d3d37a59"]; 
+
+            entity_66324959414aa327d3d390c4 [ label=<<table border='0' cellborder='1' cellspacing='0'>
+                <tr>
+                    <td colspan='3' bgcolor='wheat'> Need</td></tr>
+                <tr><td bgcolor='wheat'>Attribute</td><td bgcolor='wheat'>Data Type</td><td bgcolor='wheat'>Occurs</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Type</td><td align='left' balign='left' valign='top'>Type</td><td PORT='attribute_66324ab1414aa327d3d391e4' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Rationale</td><td align='left' balign='left' valign='top'>text</td><td PORT='attribute_66324ab1414aa327d3d391e5' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Date</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_66324ab1414aa327d3d391e6' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>End Date</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_66324ab1414aa327d3d391e7' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Target Date</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_66324ab1414aa327d3d391e8' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, URL="entity_66324959414aa327d3d390c4"]; 
+
+            entity_6633b04b414aa327d3d3a420 [ label=<<table border='0' cellborder='1' cellspacing='0'>
+                <tr>
+                    <td colspan='3' bgcolor='wheat'> Organisation</td></tr>
+                <tr><td bgcolor='wheat'>Attribute</td><td bgcolor='wheat'>Data Type</td><td bgcolor='wheat'>Occurs</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Name</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_6633b132414aa327d3d3a6b9' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Department</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_6633b132414aa327d3d3a6ba' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Contact Person</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_6633b132414aa327d3d3a6bb' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Contact Point</td><td align='left' balign='left' valign='top'>Contact Point</td><td PORT='attribute_6633b132414aa327d3d3a6bc' align='left' balign='left' valign='top'>many</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Identifier</td><td align='left' balign='left' valign='top'>Identifier</td><td PORT='attribute_6633b1ab414aa327d3d3a9a0' align='left' balign='left' valign='top'>many</td></tr>
+        </table>>, shape=plaintext, URL="entity_6633b04b414aa327d3d3a420"]; 
+
+            entity_66324be3414aa327d3d394e1 [ label=<<table border='0' cellborder='1' cellspacing='0'>
+                <tr>
+                    <td colspan='3' bgcolor='wheat'> Outcome</td></tr>
+                <tr><td bgcolor='wheat'>Attribute</td><td bgcolor='wheat'>Data Type</td><td bgcolor='wheat'>Occurs</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Type</td><td align='left' balign='left' valign='top'>Type</td><td PORT='attribute_66324c5a414aa327d3d3962e' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Description</td><td align='left' balign='left' valign='top'>text</td><td PORT='attribute_66324c5a414aa327d3d3962f' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Date</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_66324c5a414aa327d3d39630' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, URL="entity_66324be3414aa327d3d394e1"]; 
+
+            entity_6631f95a414aa327d3d371cf [ label=<<table border='0' cellborder='1' cellspacing='0'>
+                <tr>
+                    <td colspan='3' bgcolor='wheat'> Person</td></tr>
+                <tr><td bgcolor='wheat'>Attribute</td><td bgcolor='wheat'>Data Type</td><td bgcolor='wheat'>Occurs</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Name</td><td align='left' balign='left' valign='top'>Person Name</td><td PORT='attribute_6631f95a414aa327d3d371d1' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>BirthDate</td><td align='left' balign='left' valign='top'>Birth Date</td><td PORT='attribute_6631f95a414aa327d3d371d2' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>RegisteredSex</td><td align='left' balign='left' valign='top'>lookup</td><td PORT='attribute_69a98b9bf751de507cda89ae' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Gender</td><td align='left' balign='left' valign='top'>lookup</td><td PORT='attribute_6631f95a414aa327d3d371d3' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Identifier</td><td align='left' balign='left' valign='top'>Identifier</td><td PORT='attribute_6631f95a414aa327d3d371d4' align='left' balign='left' valign='top'>many</td></tr>
+                <tr><td align='left' balign='left' valign='top'>PreviousName</td><td align='left' balign='left' valign='top'>Person Name</td><td PORT='attribute_66ea9162c4a94b12e877fbe5' align='left' balign='left' valign='top'>many</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Alias</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_6783b2c9bd425fc54db0b95c' align='left' balign='left' valign='top'>many</td></tr>
+        </table>>, shape=plaintext, URL="entity_6631f95a414aa327d3d371cf"]; 
+
+            entity_6637541e414aa327d3d3e927 [ label=<<table border='0' cellborder='1' cellspacing='0'>
+                <tr>
+                    <td colspan='3' bgcolor='wheat'> Place</td></tr>
+                <tr><td bgcolor='wheat'>Attribute</td><td bgcolor='wheat'>Data Type</td><td bgcolor='wheat'>Occurs</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Name</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_663754ba414aa327d3d3eb58' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Extent</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_663754ba414aa327d3d3eb59' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Identifier</td><td align='left' balign='left' valign='top'>Identifier</td><td PORT='attribute_663754ba414aa327d3d3eb5a' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, URL="entity_6637541e414aa327d3d3e927"]; 
+
+            entity_66373fd1414aa327d3d3bbc2 [ label=<<table border='0' cellborder='1' cellspacing='0'>
+                <tr>
+                    <td colspan='3' bgcolor='wheat'> Plan</td></tr>
+                <tr><td bgcolor='wheat'>Attribute</td><td bgcolor='wheat'>Data Type</td><td bgcolor='wheat'>Occurs</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Start Date</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_663740d8414aa327d3d3bd83' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>End Date</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_663740d8414aa327d3d3bd84' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Description</td><td align='left' balign='left' valign='top'>text</td><td PORT='attribute_663740d8414aa327d3d3bd85' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Activity Type</td><td align='left' balign='left' valign='top'>Type</td><td PORT='attribute_663740d8414aa327d3d3bd86' align='left' balign='left' valign='top'>many</td></tr>
+        </table>>, shape=plaintext, URL="entity_66373fd1414aa327d3d3bbc2"]; 
+
+            entity_669e29e7802c88db048af009 [ label=<<table border='0' cellborder='1' cellspacing='0'>
+                <tr>
+                    <td colspan='3' bgcolor='wheat'> Referral</td></tr>
+                <tr><td bgcolor='wheat'>Attribute</td><td bgcolor='wheat'>Data Type</td><td bgcolor='wheat'>Occurs</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Date</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_669e2a07802c88db048af247' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>End Date</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_669e2aeb802c88db048af3e2' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Type</td><td align='left' balign='left' valign='top'>lookup</td><td PORT='attribute_669e2aeb802c88db048af3e3' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Service Reference</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_669e2d73802c88db048af9f2' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, URL="entity_669e29e7802c88db048af009"]; 
+
+            entity_66320883414aa327d3d37e53 [ label=<<table border='0' cellborder='1' cellspacing='0'>
+                <tr>
+                    <td colspan='3' bgcolor='wheat'> Residence</td></tr>
+                <tr><td bgcolor='wheat'>Attribute</td><td bgcolor='wheat'>Data Type</td><td bgcolor='wheat'>Occurs</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Address</td><td align='left' balign='left' valign='top'>Property Address</td><td PORT='attribute_663208aa414aa327d3d37f5d' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Characteristic</td><td align='left' balign='left' valign='top'>Characteristic</td><td PORT='attribute_66320963414aa327d3d380cb' align='left' balign='left' valign='top'>many</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Identifier</td><td align='left' balign='left' valign='top'>Identifier</td><td PORT='attribute_66320963414aa327d3d380cc' align='left' balign='left' valign='top'>many</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Map Pin</td><td align='left' balign='left' valign='top'>Coordinate</td><td PORT='attribute_66320b99414aa327d3d382e7' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, URL="entity_66320883414aa327d3d37e53"]; 
+
+            entity_66373b7a414aa327d3d3b5db [ label=<<table border='0' cellborder='1' cellspacing='0'>
+                <tr>
+                    <td colspan='3' bgcolor='wheat'> Service</td></tr>
+                <tr><td bgcolor='wheat'>Attribute</td><td bgcolor='wheat'>Data Type</td><td bgcolor='wheat'>Occurs</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Name</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_66373e04414aa327d3d3b7c7' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Identifier</td><td align='left' balign='left' valign='top'>Identifier</td><td PORT='attribute_66373e04414aa327d3d3b7c8' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Type</td><td align='left' balign='left' valign='top'>Type</td><td PORT='attribute_66373e04414aa327d3d3b7c9' align='left' balign='left' valign='top'>many</td></tr>
+                <tr><td align='left' balign='left' valign='top'>URL</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_669e35ea802c88db048afe85' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, URL="entity_66373b7a414aa327d3d3b5db"]; 
+
+            entity_66324545414aa327d3d38a4a [ label=<<table border='0' cellborder='1' cellspacing='0'>
+                <tr>
+                    <td colspan='3' bgcolor='wheat'> Vulnerability</td></tr>
+                <tr><td bgcolor='wheat'>Attribute</td><td bgcolor='wheat'>Data Type</td><td bgcolor='wheat'>Occurs</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Type</td><td align='left' balign='left' valign='top'>Type</td><td PORT='attribute_66324583414aa327d3d38b5e' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Risk Category</td><td align='left' balign='left' valign='top'>Type</td><td PORT='attribute_663245c3414aa327d3d38cab' align='left' balign='left' valign='top'>many</td></tr>
+        </table>>, shape=plaintext, URL="entity_66324545414aa327d3d38a4a"]; 
+
+        }
+        
+        entity_6633b04b414aa327d3d3a420 -> entity_66324d26414aa327d3d39841 [style="solid" xlabel="responsib e\lfor\l" arrowhead=crow arrowtail=none];
+        entity_66320883414aa327d3d37e53 -> entity_6631f95a414aa327d3d371cf [style="solid" xlabel="residence\lof\l" arrowhead=crow arrowtail=crow dir=both];
+        entity_66373b7a414aa327d3d3b5db -> entity_669e29e7802c88db048af009 [style="solid" xlabel="referral\lfrom\l" arrowhead=crow arrowtail=none];
+        entity_66320883414aa327d3d37e53 -> entity_6637541e414aa327d3d3e927 [style="solid" xlabel="contained\lin\l" arrowhead=crow arrowtail=crow dir=both];
+        entity_66324d26414aa327d3d39841 -> entity_6637475f414aa327d3d3c84d [style="solid" xlabel="contains\l" arrowhead=crow arrowtail=none];
+        entity_66324d26414aa327d3d39841 -> entity_66374207414aa327d3d3c36f [style="solid" xlabel="contains\l" arrowhead=crow arrowtail=none];
+        entity_66373fd1414aa327d3d3bbc2 -> entity_66324959414aa327d3d390c4 [style="solid" xlabel="addresses\l" arrowhead=crow arrowtail=crow dir=both];
+        entity_6633b04b414aa327d3d3a420 -> entity_66373fd1414aa327d3d3bbc2 [style="solid" xlabel="determines\l" arrowhead=crow arrowtail=none];
+        entity_66324959414aa327d3d390c4 -> entity_669e29e7802c88db048af009 [style="solid" xlabel="has\lreferral\l" arrowhead=crow arrowtail=crow dir=both];
+        entity_6633b04b414aa327d3d3a420 -> entity_66373b7a414aa327d3d3b5db [style="solid" xlabel="provides\l" arrowhead=crow arrowtail=none];
+        entity_66324959414aa327d3d390c4 -> entity_6633b710414aa327d3d3b091 [style="solid" xlabel="addressed\lby\l" arrowhead=crow arrowtail=none];
+        entity_6633b04b414aa327d3d3a420 -> entity_6633b710414aa327d3d3b091 [style="solid" xlabel="performs\l" arrowhead=crow arrowtail=none];
+        entity_663201f2414aa327d3d37a59 -> entity_6631f95a414aa327d3d371cf [style="solid" xlabel="composed\lfrom\l" arrowhead=crow arrowtail=crow dir=both];
+        entity_66324d26414aa327d3d39841 -> entity_66324959414aa327d3d390c4 [style="solid" xlabel="manages\l" arrowhead=crow arrowtail=none];
+        entity_66324d26414aa327d3d39841 -> entity_66324545414aa327d3d38a4a [style="solid" xlabel="about\l" arrowhead=crow arrowtail=none];
+        entity_66324959414aa327d3d390c4 -> entity_66324be3414aa327d3d394e1 [style="solid" xlabel="has\l" arrowhead=crow arrowtail=none];
+        entity_663201f2414aa327d3d37a59 -> entity_66324959414aa327d3d390c4 [style="solid" xlabel="has need\l" arrowhead=crow arrowtail=none];
+        entity_6631f95a414aa327d3d371cf -> entity_66324959414aa327d3d390c4 [style="solid" xlabel="has need\l" arrowhead=crow arrowtail=none];
+        entity_663201f2414aa327d3d37a59 -> entity_66324545414aa327d3d38a4a [style="solid" xlabel="has\lvulnerabi\lity\l" arrowhead=crow arrowtail=none];
+        entity_6631f95a414aa327d3d371cf -> entity_66324545414aa327d3d38a4a [style="solid" xlabel="has\lvulnerabi\lity\l" arrowhead=crow arrowtail=none];
+        entity_663201f2414aa327d3d37a59 -> entity_66320d12414aa327d3d3852b [style="solid" xlabel="described\lby\l" arrowhead=crow arrowtail=none];
+        entity_6631f95a414aa327d3d371cf -> entity_66320d12414aa327d3d3852b [style="solid" xlabel="described\lby\l" arrowhead=crow arrowtail=none];
+        entity_66320883414aa327d3d37e53 -> entity_663201f2414aa327d3d37a59 [style="solid" xlabel="residence\lof\l" arrowhead=crow arrowtail=none];
+}

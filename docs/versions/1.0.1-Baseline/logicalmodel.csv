@@ -1,0 +1,70 @@
+Entity,Label,Description,AttributeName,DataType,Structure,Occurs,Required
+savviL:Action,Action,,,,,,
+,,,Type,,savviD:Type,once,
+savviL:Assessment,Assessment,,,,,,
+,,,Findings,text,,once,
+,,,Date,date,,once,
+savviL:Attribute,Attribute,,,,,,
+,,,Type,,savviD:Type,once,yes
+,,,Set,yes/no,,once,yes
+,,,Value,line,,once,no
+,,,DateFrom,date,,once,
+savviL:Case,Case,,,,,,
+,,,Status,lookup,,once,
+,,,Date Raised,date,,once,
+,,,Case Outcome,,savviD:Case_Outcome,once,
+savviL:Contact_Event,Contact Event,,,,,,
+,,,Method,line,,once,
+savviL:Household,Household,,,,,,
+,,,Identifier,,savviD:Identifier,many,
+,,,FromDate,date,,once,
+savviL:Need,Need,,,,,,
+,,,Type,,savviD:Type,once,yes
+,,,Rationale,text,,once,
+,,,End Date,date,,once,
+savviL:Organisation,Organisation,,,,,,
+,,,Contact Point,,savviD:Contact_Point,many,
+,,,Identifier,,savviD:Identifier,many,
+savviL:Outcome,Outcome,,,,,,
+,,,Type,,savviD:Type,once,yes
+savviL:Person,Person,,,,,,
+,,,Name,,savviD:Person_Name,once,
+,,,BirthDate,,savviD:Birth_Date,once,
+,,,RegisteredSex,lookup,,once,no
+,,,Gender,lookup,,once,no
+,,,Identifier,,savviD:Identifier,many,
+,,,PreviousName,,savviD:Person_Name,many,no
+,,,Alias,line,,many,
+savviL:Place,Place,,,,,,
+,,,Name,line,,once,yes
+,,,Extent,,savviD:Geographic_Extent,once,
+,,,Identifier,,savviD:Identifier,once,
+savviL:Place,Place,"Can mean
+
+* a one-of polygon
+* a street
+* a neighbourhood
+* an existing statistical or administrative geography",,,,,
+,,,Name,line,,once,yes
+,,,Extent,line,,once,no
+,,,Identifier,,savviD:Identifier,once,no
+savviL:Plan,Plan,,,,,,
+,,,Activity Type,,savviD:Type,many,
+savviL:Referral,Referral,,,,,,
+,,,Date,date,,once,yes
+,,,End Date,date,,once,
+,,,Type,lookup,,once,yes
+,,,Service Reference,line,,once,
+savviL:Residence,Residence,,,,,,
+,,,Address,,savviD:Property_Address,once,
+,,,Characteristic,,savviD:Characteristic,many,
+,,,Identifier,,savviD:Identifier,many,
+,,,Map Pin,,savviD:Coordinate,once,
+savviL:Service,Service,,,,,,
+,,,Name,line,,once,yes
+,,,Identifier,,savviD:Identifier,once,
+,,,Type,,savviD:Type,many,
+,,,URL,line,,once,
+savviL:Vulnerability,Vulnerability,,,,,,
+,,,Type,,savviD:Type,once,yes
+,,,Risk Category,,savviD:Type,many,

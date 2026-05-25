@@ -1,0 +1,49 @@
+digraph  { 
+        graph [overlap=false splines=true nodesep=0.6 ranksep=0.8]
+        node [color=black fillcolor=wheat fontname=Arial fontsize=7]
+        edge [fontname=Arial fontsize=7 labelfontname=Arial labelfontsize=7 labeldistance=1.5]
+    
+        
+        entity_66324959414aa327d3d390c4 [ label=<<table border='0' cellborder='1' cellspacing='0'>
+                <tr>
+                    <td colspan='3' bgcolor='wheat'> Need</td></tr>
+                <tr><td bgcolor='wheat'>Attribute</td><td bgcolor='wheat'>Data Type</td><td bgcolor='wheat'>Occurs</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Type</td><td align='left' balign='left' valign='top'>Type</td><td PORT='attribute_66324ab1414aa327d3d391e4' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Rationale</td><td align='left' balign='left' valign='top'>text</td><td PORT='attribute_66324ab1414aa327d3d391e5' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Date</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_66324ab1414aa327d3d391e6' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>End Date</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_66324ab1414aa327d3d391e7' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Target Date</td><td align='left' balign='left' valign='top'>date</td><td PORT='attribute_66324ab1414aa327d3d391e8' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, URL="entity_66324959414aa327d3d390c4"]; 
+        entity_66324959414aa327d3d390c4_structure_6632051e414aa327d3d37b8e [ label=<<table border='0' cellborder='1' cellspacing='0'>
+            <tr>
+                <td colspan='3' bgcolor='grey'> Type</td>
+            </tr>
+            <tr>
+                <td bgcolor='grey'>Attribute</td><td bgcolor='grey'>Data Type</td><td bgcolor='grey'>Occurs</td>
+            </tr>
+                        <tr><td align='left' balign='left' valign='top'>Scheme</td><td align='left' balign='left' valign='top'>lookup</td><td PORT='attribute_663205a1414aa327d3d37bc1' align='left' balign='left' valign='top'>once</td></tr>
+                        <tr><td align='left' balign='left' valign='top'>Term</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_663205a1414aa327d3d37bc2' align='left' balign='left' valign='top'>once</td></tr>
+                        <tr><td align='left' balign='left' valign='top'>URI</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_663205a1414aa327d3d37bc3' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, fillcolor="grey", URL="structure_6632051e414aa327d3d37b8e"]; 
+        concept_66191483ae822d377fe420dc [ label="Action", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_66191483ae822d377fe420dc"]; 
+        concept_661907c6ae822d377fe41aa1 [ label="Risk Model", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_661907c6ae822d377fe41aa1"]; 
+        concept_661919ffae822d377fe42480 [ label="Person", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_661919ffae822d377fe42480"]; 
+        concept_66191893ae822d377fe423f1 [ label="Household", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_66191893ae822d377fe423f1"]; 
+        concept_661a5167ae822d377fe43f00 [ label="Case", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_661a5167ae822d377fe43f00"]; 
+        concept_66190739ae822d377fe41a87 [ label="Outcome", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_66190739ae822d377fe41a87"]; 
+        concept_66191a58ae822d377fe42765 [ label="Plan", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_66191a58ae822d377fe42765"]; 
+        concept_6619097fae822d377fe41afb [ label="Assessment", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_6619097fae822d377fe41afb"]; 
+        concept_659d51572deb9564771d98b7 [ label="Vulnerability", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_659d51572deb9564771d98b7"]; 
+        concept_669e2520802c88db048ae265 [ label="Referral", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_669e2520802c88db048ae265"]; 
+        entity_66324959414aa327d3d390c4:attribute_66324ab1414aa327d3d391e4 -> entity_66324959414aa327d3d390c4_structure_6632051e414aa327d3d37b8e [style="solid"  arrowhead=none arrowtail=none];
+        concept_66191483ae822d377fe420dc -> entity_66324959414aa327d3d390c4 [style="solid" xlabel="addresses\l" ];
+        concept_661907c6ae822d377fe41aa1 -> entity_66324959414aa327d3d390c4 [style="solid" xlabel="predicts\l" ];
+        entity_66324959414aa327d3d390c4 -> concept_661919ffae822d377fe42480 [style="solid" xlabel="of\l" ];
+        entity_66324959414aa327d3d390c4 -> concept_66191893ae822d377fe423f1 [style="solid" xlabel="of\l" ];
+        concept_661a5167ae822d377fe43f00 -> entity_66324959414aa327d3d390c4 [style="solid" xlabel="manages\l" ];
+        concept_66190739ae822d377fe41a87 -> entity_66324959414aa327d3d390c4 [style="solid" xlabel="of\l" ];
+        concept_66191a58ae822d377fe42765 -> entity_66324959414aa327d3d390c4 [style="solid" xlabel="addresses\l" ];
+        concept_6619097fae822d377fe41afb -> entity_66324959414aa327d3d390c4 [style="solid" xlabel="identifies\l" ];
+        entity_66324959414aa327d3d390c4 -> concept_659d51572deb9564771d98b7 [style="solid" xlabel="arises from\l" ];
+        entity_66324959414aa327d3d390c4 -> concept_669e2520802c88db048ae265 [style="solid" xlabel="has referral\l" ];}
+        

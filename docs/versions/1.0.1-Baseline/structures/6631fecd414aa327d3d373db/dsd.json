@@ -1,0 +1,37 @@
+{
+    "name": "Birth Date",
+    "description": "The date that a Person was born.",
+    "Attributes": [
+        {
+            "name": "Date",
+            "dataType": "date",
+            "occurs": "once",
+            "_id": "6631feea414aa327d3d373ee"
+        },
+        {
+            "name": "Estimated",
+            "description": "To indicate that the date is an estimate.  If false, or absent, then the date is not at estimate.",
+            "type": "data type",
+            "dataType": "yes/no",
+            "occurs": "once",
+            "required": "no",
+            "_id": "66ea9262c4a94b12e877fc94"
+        }
+    ],
+    "status": "in use",
+    "_id": "6631fecd414aa327d3d373db",
+    "createdAt": "2025-04-07T15:36:39.330Z",
+    "updatedAt": "2025-04-07T15:36:39.330Z",
+    "DataDictionary": {
+        "_id": "6631fa5d414aa327d3d372aa",
+        "name": "SAVVI Dictionary",
+        "prefix": "savviD",
+        "idUser": 1,
+        "status": "published",
+        "seq": 1,
+        "createdAt": "2024-05-01T08:16:29.391Z",
+        "updatedAt": "2026-03-11T08:26:13.047Z",
+        "__v": 0,
+        "namespace": "http://def.savviuk.org/dictionary#"
+    }
+}

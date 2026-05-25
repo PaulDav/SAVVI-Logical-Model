@@ -1,0 +1,894 @@
+{
+    "name": "Need",
+    "Concepts": [
+        {
+            "idConcept": "661906c3ae822d377fe41a6f",
+            "_id": "66324959414aa327d3d390c5",
+            "Concept": {
+                "name": "Need",
+                "description": "An unmet requirement of a Person or Household that can be addressed.",
+                "notes": "Examples of NEEDs include\n\n* secure housing\n* managing debt\n* ensure take up of benefits\n* to be evacuated during a flood\nThe [Supporting Families programme](https://www.gov.uk/government/publications/supporting-families-programme-guidance-2022-to-2025/chapter-3-the-national-supporting-families-outcome-framework#getting-a-good-education) lists 34 NEEDs including\n\n* parenting support\n* support with their finances\n* achieve at least 90% school attendance",
+                "proposals": "",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 38,
+                "_id": "661906c3ae822d377fe41a6f",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        }
+    ],
+    "Attributes": [
+        {
+            "name": "Type",
+            "type": "structure",
+            "idStructure": "6632051e414aa327d3d37b8e",
+            "occurs": "once",
+            "required": "yes",
+            "_id": "66324ab1414aa327d3d391e4",
+            "Structure": {
+                "name": "Type",
+                "description": "To tag a thing with a type.",
+                "Attributes": [
+                    {
+                        "name": "Scheme",
+                        "description": "To define the scheme that that the type is taken from. e.g. 'LG Inform Circumstance List'",
+                        "dataType": "lookup",
+                        "occurs": "once",
+                        "_id": "663205a1414aa327d3d37bc1"
+                    },
+                    {
+                        "name": "Term",
+                        "description": "A term that represents a type. e.g. 'unemployed'.  Where a scheme has been defined, this should be a term from that scheme.",
+                        "dataType": "line",
+                        "occurs": "once",
+                        "required": "yes",
+                        "_id": "663205a1414aa327d3d37bc2"
+                    },
+                    {
+                        "name": "URI",
+                        "description": "A persistent identifier for the Term. This should be an HTTP Resolvable Identifier - see [Persistent resolvable identifiers - GOV.UK (www.gov.uk)](https://www.gov.uk/government/publications/open-standards-for-government/persistent-resolvable-identifiers)",
+                        "dataType": "line",
+                        "occurs": "once",
+                        "_id": "663205a1414aa327d3d37bc3"
+                    }
+                ],
+                "status": "in use",
+                "_id": "6632051e414aa327d3d37b8e",
+                "createdAt": "2025-04-07T15:36:39.330Z",
+                "updatedAt": "2025-04-07T15:36:39.330Z",
+                "DataDictionary": {
+                    "_id": "6631fa5d414aa327d3d372aa",
+                    "name": "SAVVI Dictionary",
+                    "prefix": "savviD",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2024-05-01T08:16:29.391Z",
+                    "updatedAt": "2026-03-11T08:26:13.047Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/dictionary#"
+                }
+            }
+        },
+        {
+            "name": "Rationale",
+            "description": "The reasoning for the Need.",
+            "type": "data type",
+            "dataType": "text",
+            "occurs": "once",
+            "_id": "66324ab1414aa327d3d391e5"
+        },
+        {
+            "name": "Date",
+            "description": "The date that the Need is established.",
+            "dataType": "date",
+            "occurs": "once",
+            "_id": "66324ab1414aa327d3d391e6"
+        },
+        {
+            "name": "End Date",
+            "description": "The date that the Need was resolved.",
+            "type": "data type",
+            "dataType": "date",
+            "occurs": "once",
+            "_id": "66324ab1414aa327d3d391e7"
+        },
+        {
+            "name": "Target Date",
+            "description": "The date that the Need should be resolved by, for it to be effective.",
+            "dataType": "date",
+            "occurs": "once",
+            "_id": "66324ab1414aa327d3d391e8"
+        }
+    ],
+    "status": "in use",
+    "seq": 23,
+    "_id": "66324959414aa327d3d390c4",
+    "createdAt": "2025-04-07T15:36:39.462Z",
+    "updatedAt": "2026-03-10T16:10:14.003Z",
+    "Links": [
+        {
+            "name": "ActionAddressesNeed",
+            "label": "addresses",
+            "inverseLabel": "addressed by",
+            "idConceptFrom": "66191483ae822d377fe420dc",
+            "idConceptTo": "661906c3ae822d377fe41a6f",
+            "status": "in use",
+            "seq": 110,
+            "_id": "661a4aa0ae822d377fe42fc1",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Action",
+                "description": "An action that has been carried out as a part of responding to a NEED.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657832eb0d8f43a6ba086a6d"
+                    }
+                ],
+                "seq": 52,
+                "_id": "66191483ae822d377fe420dc",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Need",
+                "description": "An unmet requirement of a Person or Household that can be addressed.",
+                "notes": "Examples of NEEDs include\n\n* secure housing\n* managing debt\n* ensure take up of benefits\n* to be evacuated during a flood\nThe [Supporting Families programme](https://www.gov.uk/government/publications/supporting-families-programme-guidance-2022-to-2025/chapter-3-the-national-supporting-families-outcome-framework#getting-a-good-education) lists 34 NEEDs including\n\n* parenting support\n* support with their finances\n* achieve at least 90% school attendance",
+                "proposals": "",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 38,
+                "_id": "661906c3ae822d377fe41a6f",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "PredictsNeed",
+            "label": "predicts",
+            "inverseLabel": "predicted by",
+            "idConceptFrom": "661907c6ae822d377fe41aa1",
+            "idConceptTo": "661906c3ae822d377fe41a6f",
+            "status": "in use",
+            "seq": 59,
+            "_id": "661a4e82ae822d377fe43a18",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Risk Model",
+                "description": "The rules by which RISK FACTORs will be used to prioritise VULNERABILITY risk, and predict NEEDs.",
+                "notes": "RISK FACTORS can be combined and weighted to identify and categorise people and households who may have a VULNERABILITY, and predict NEEDs.  \n\n  \nRisk Models should be based on evidence and studies, and will be continually improved by learning.",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 93,
+                "_id": "661907c6ae822d377fe41aa1",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Need",
+                "description": "An unmet requirement of a Person or Household that can be addressed.",
+                "notes": "Examples of NEEDs include\n\n* secure housing\n* managing debt\n* ensure take up of benefits\n* to be evacuated during a flood\nThe [Supporting Families programme](https://www.gov.uk/government/publications/supporting-families-programme-guidance-2022-to-2025/chapter-3-the-national-supporting-families-outcome-framework#getting-a-good-education) lists 34 NEEDs including\n\n* parenting support\n* support with their finances\n* achieve at least 90% school attendance",
+                "proposals": "",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 38,
+                "_id": "661906c3ae822d377fe41a6f",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "NeedOfPerson",
+            "label": "of",
+            "inverseLabel": "has need",
+            "idConceptFrom": "661906c3ae822d377fe41a6f",
+            "idConceptTo": "661919ffae822d377fe42480",
+            "status": "in use",
+            "seq": 117,
+            "_id": "661a5d05ae822d377fe458a1",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Need",
+                "description": "An unmet requirement of a Person or Household that can be addressed.",
+                "notes": "Examples of NEEDs include\n\n* secure housing\n* managing debt\n* ensure take up of benefits\n* to be evacuated during a flood\nThe [Supporting Families programme](https://www.gov.uk/government/publications/supporting-families-programme-guidance-2022-to-2025/chapter-3-the-national-supporting-families-outcome-framework#getting-a-good-education) lists 34 NEEDs including\n\n* parenting support\n* support with their finances\n* achieve at least 90% school attendance",
+                "proposals": "",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 38,
+                "_id": "661906c3ae822d377fe41a6f",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Person",
+                "description": "An Individual who may be vulnerable.",
+                "proposals": "",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "6578341b0d8f43a6ba086b76"
+                    }
+                ],
+                "status": "in use",
+                "seq": 97,
+                "_id": "661919ffae822d377fe42480",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "NeedOfHousehold",
+            "label": "of",
+            "inverseLabel": "has need",
+            "idConceptFrom": "661906c3ae822d377fe41a6f",
+            "idConceptTo": "66191893ae822d377fe423f1",
+            "status": "in use",
+            "seq": 118,
+            "_id": "661a5d6eae822d377fe45ad2",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Need",
+                "description": "An unmet requirement of a Person or Household that can be addressed.",
+                "notes": "Examples of NEEDs include\n\n* secure housing\n* managing debt\n* ensure take up of benefits\n* to be evacuated during a flood\nThe [Supporting Families programme](https://www.gov.uk/government/publications/supporting-families-programme-guidance-2022-to-2025/chapter-3-the-national-supporting-families-outcome-framework#getting-a-good-education) lists 34 NEEDs including\n\n* parenting support\n* support with their finances\n* achieve at least 90% school attendance",
+                "proposals": "",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 38,
+                "_id": "661906c3ae822d377fe41a6f",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Household",
+                "description": "A collection of PERSONs who live together at the same RESIDENCE.",
+                "notes": "See definition [https://dictionary.cambridge.org/dictionary/english/household](https://dictionary.cambridge.org/dictionary/english/household)\n\nSome use cases may constrain this definition further, such as **...**\n\n**The** [**ONS definition**](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/articles/familiesandhouseholdsstatisticsexplained/2021-03-02)\n\nOne person living alone, or a group of people (not necessarily related) living at the same address who share cooking facilities and share a living room, sitting room or dining area.\n\n**The** [**Individualised Learner Record definition**](https://guidance.submit-learner-data.service.gov.uk/20-21/psm/article/definitions-used-for-household-data)\n\nA household is defined as a housekeeping unit or, operationally, as a social unit:\n\n* Having common arrangements;\n* Sharing household expenses or daily needs;\n* In a shared common residence.\n\nA household includes either one person living alone or a group of people, not necessarily related, living at the same address with common housekeeping, i.e. sharing at least one meal per day or sharing a living or sitting room.",
+                "proposals": "  \n  ",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 96,
+                "_id": "66191893ae822d377fe423f1",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "CaseManagesNeed",
+            "label": "manages",
+            "inverseLabel": "managed in",
+            "idConceptFrom": "661a5167ae822d377fe43f00",
+            "idConceptTo": "661906c3ae822d377fe41a6f",
+            "status": "in use",
+            "seq": 71,
+            "_id": "661a5decae822d377fe45d0b",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Case",
+                "description": "A container for information established to manage one or more NEEDs for a PERSON or HOUSEHOLD, through which events, evidence, activities, and decisions are recorded and tracked over time in order to achieve an intended OUTCOME.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657832790d8f43a6ba086a2b"
+                    }
+                ],
+                "status": "in use",
+                "seq": 98,
+                "_id": "661a5167ae822d377fe43f00",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-01-26T11:20:24.403Z",
+                "notes": "",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Need",
+                "description": "An unmet requirement of a Person or Household that can be addressed.",
+                "notes": "Examples of NEEDs include\n\n* secure housing\n* managing debt\n* ensure take up of benefits\n* to be evacuated during a flood\nThe [Supporting Families programme](https://www.gov.uk/government/publications/supporting-families-programme-guidance-2022-to-2025/chapter-3-the-national-supporting-families-outcome-framework#getting-a-good-education) lists 34 NEEDs including\n\n* parenting support\n* support with their finances\n* achieve at least 90% school attendance",
+                "proposals": "",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 38,
+                "_id": "661906c3ae822d377fe41a6f",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "OutcomeOfNeed",
+            "label": "of",
+            "inverseLabel": "has",
+            "idConceptFrom": "66190739ae822d377fe41a87",
+            "idConceptTo": "661906c3ae822d377fe41a6f",
+            "status": "in use",
+            "seq": 73,
+            "_id": "661a5f49ae822d377fe4618e",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Outcome",
+                "description": "A result that has been achieved by addressing the NEEDs of a Person or Household.",
+                "notes": "Examples of OUTCOMEs include\n\n* In secure accommodation\n* Good school attendance\nThe [Supporting Families programme](https://www.gov.uk/government/publications/supporting-families-programme-guidance-2022-to-2025/chapter-3-the-national-supporting-families-outcome-framework#getting-a-good-education) lists 64 OUTCOMES including\n\n* Young person not involved in crime or anti-social behaviour\n* Domestic abuse has stopped\n* Adult is in work\n* Debt is being managed or has been resolved",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 92,
+                "_id": "66190739ae822d377fe41a87",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Need",
+                "description": "An unmet requirement of a Person or Household that can be addressed.",
+                "notes": "Examples of NEEDs include\n\n* secure housing\n* managing debt\n* ensure take up of benefits\n* to be evacuated during a flood\nThe [Supporting Families programme](https://www.gov.uk/government/publications/supporting-families-programme-guidance-2022-to-2025/chapter-3-the-national-supporting-families-outcome-framework#getting-a-good-education) lists 34 NEEDs including\n\n* parenting support\n* support with their finances\n* achieve at least 90% school attendance",
+                "proposals": "",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 38,
+                "_id": "661906c3ae822d377fe41a6f",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "PlanAddressesNeed",
+            "label": "addresses",
+            "inverseLabel": "addressed by",
+            "idConceptFrom": "66191a58ae822d377fe42765",
+            "idConceptTo": "661906c3ae822d377fe41a6f",
+            "status": "in use",
+            "seq": 74,
+            "_id": "661a6031ae822d377fe466ab",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Plan",
+                "description": "A set of planned actions designed to respond to a NEED over a period.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657834620d8f43a6ba086bcc"
+                    }
+                ],
+                "status": "in use",
+                "seq": 58,
+                "_id": "66191a58ae822d377fe42765",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Need",
+                "description": "An unmet requirement of a Person or Household that can be addressed.",
+                "notes": "Examples of NEEDs include\n\n* secure housing\n* managing debt\n* ensure take up of benefits\n* to be evacuated during a flood\nThe [Supporting Families programme](https://www.gov.uk/government/publications/supporting-families-programme-guidance-2022-to-2025/chapter-3-the-national-supporting-families-outcome-framework#getting-a-good-education) lists 34 NEEDs including\n\n* parenting support\n* support with their finances\n* achieve at least 90% school attendance",
+                "proposals": "",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 38,
+                "_id": "661906c3ae822d377fe41a6f",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "AssessmentIdentifiesNeed",
+            "label": "identifies",
+            "inverseLabel": "identified by",
+            "idConceptFrom": "6619097fae822d377fe41afb",
+            "idConceptTo": "661906c3ae822d377fe41a6f",
+            "status": "in use",
+            "seq": 121,
+            "_id": "661a651dae822d377fe47378",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Assessment",
+                "description": "An understanding of NEEDs and circumstances.",
+                "notes": "An ASSESSMENT is the result of capturing new information, by direct contact, and/or from information held by other organisations and professionals.",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 43,
+                "_id": "6619097fae822d377fe41afb",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Need",
+                "description": "An unmet requirement of a Person or Household that can be addressed.",
+                "notes": "Examples of NEEDs include\n\n* secure housing\n* managing debt\n* ensure take up of benefits\n* to be evacuated during a flood\nThe [Supporting Families programme](https://www.gov.uk/government/publications/supporting-families-programme-guidance-2022-to-2025/chapter-3-the-national-supporting-families-outcome-framework#getting-a-good-education) lists 34 NEEDs including\n\n* parenting support\n* support with their finances\n* achieve at least 90% school attendance",
+                "proposals": "",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 38,
+                "_id": "661906c3ae822d377fe41a6f",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "NeedArisesFromVulnerability",
+            "label": "arises from",
+            "inverseLabel": "gives rise to",
+            "idConceptFrom": "661906c3ae822d377fe41a6f",
+            "idConceptTo": "659d51572deb9564771d98b7",
+            "status": "in use",
+            "seq": 81,
+            "_id": "661a907eae822d377fe47966",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Need",
+                "description": "An unmet requirement of a Person or Household that can be addressed.",
+                "notes": "Examples of NEEDs include\n\n* secure housing\n* managing debt\n* ensure take up of benefits\n* to be evacuated during a flood\nThe [Supporting Families programme](https://www.gov.uk/government/publications/supporting-families-programme-guidance-2022-to-2025/chapter-3-the-national-supporting-families-outcome-framework#getting-a-good-education) lists 34 NEEDs including\n\n* parenting support\n* support with their finances\n* achieve at least 90% school attendance",
+                "proposals": "",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 38,
+                "_id": "661906c3ae822d377fe41a6f",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Vulnerability",
+                "description": "The increased risk of a poor outcome.",
+                "notes": "VULNERABILITYs might include\n\n* becoming homeless\n* being unsafe during adverse weather such as a flood\n* children disadvantaged by poverty\nThe [Supporting Families programme](https://www.gov.uk/government/publications/supporting-families-programme-guidance-2022-to-2025/chapter-3-the-national-supporting-families-outcome-framework#getting-a-good-education) call these “Headline Outcomes”, with examples such as\n\n* getting a good education\n* children safe from abuse and exploitation",
+                "proposals": "",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 89,
+                "_id": "659d51572deb9564771d98b7",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "NeedHasReferral",
+            "label": "has referral",
+            "inverseLabel": "referral of",
+            "idConceptFrom": "661906c3ae822d377fe41a6f",
+            "idConceptTo": "669e2520802c88db048ae265",
+            "status": "in use",
+            "seq": 127,
+            "_id": "669e2875802c88db048ae7c9",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Need",
+                "description": "An unmet requirement of a Person or Household that can be addressed.",
+                "notes": "Examples of NEEDs include\n\n* secure housing\n* managing debt\n* ensure take up of benefits\n* to be evacuated during a flood\nThe [Supporting Families programme](https://www.gov.uk/government/publications/supporting-families-programme-guidance-2022-to-2025/chapter-3-the-national-supporting-families-outcome-framework#getting-a-good-education) lists 34 NEEDs including\n\n* parenting support\n* support with their finances\n* achieve at least 90% school attendance",
+                "proposals": "",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 38,
+                "_id": "661906c3ae822d377fe41a6f",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Referral",
+                "description": "A decision to direct a NEED to a support SERVICE.",
+                "notes": "A RESPONSIBLE ORGANISATION may refer a NEED directly to a partner Support SERVICE, or make recommendations about other relevant SERVICEs.",
+                "proposals": "Introduced 22/07/2024",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 64,
+                "_id": "669e2520802c88db048ae265",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        }
+    ],
+    "Revisions": [
+        {
+            "_id": "69b04266c3a89f06e1a0217a",
+            "idAbout": "66324959414aa327d3d390c4",
+            "report": true,
+            "idUser": 1,
+            "seq": 758,
+            "createdAt": "2026-03-10T16:10:14.311Z",
+            "updatedAt": "2026-03-10T16:10:14.311Z",
+            "__v": 0
+        }
+    ],
+    "LogicalModel": {
+        "_id": "6631f774414aa327d3d36fe9",
+        "name": "SAVVI Logical Model",
+        "prefix": "savviL",
+        "idUser": 1,
+        "status": "published",
+        "seq": 1,
+        "createdAt": "2024-05-01T08:04:04.933Z",
+        "updatedAt": "2026-03-11T08:27:17.133Z",
+        "__v": 0,
+        "namespace": "http://def.savviuk.org/logical#",
+        "id": "6631f774414aa327d3d36fe9",
+        "uri": "http://def.digitalservicedesigner.com/logicalmodel/1",
+        "Owner": {
+            "id": 1,
+            "username": "savvi",
+            "organisation": "SAVVI Team",
+            "uriOrganisation": "http://id.savviuk.org/organisations/savvi"
+        },
+        "Version": {
+            "_id": "69c419239f84c55e298e9861",
+            "idAbout": "6631f774414aa327d3d36fe9",
+            "name": "1.0.1 - Baseline",
+            "description": "For publication by the Government Digital Service as the baseline for the Vulnerability Working Group to continue to test and develop.\n\nimproved definition of 'Extent' in the Place entity.",
+            "type": "logicalmodel",
+            "idUser": 1,
+            "seq": 59,
+            "createdAt": "2026-03-25T17:19:31.261Z",
+            "updatedAt": "2026-03-25T17:19:31.261Z",
+            "__v": 0
+        }
+    }
+}

@@ -1,0 +1,74 @@
+{
+    "name": "Gender",
+    "proposals": "",
+    "Attributes": [
+        {
+            "name": "Code",
+            "type": "data type",
+            "dataType": "lookup",
+            "idTerminology": "68823993b6f61b177e321be9",
+            "occurs": "once",
+            "required": "no",
+            "_id": "6631ff7a414aa327d3d37516",
+            "Terminology": {
+                "_id": "68823993b6f61b177e321be9",
+                "name": "Genders",
+                "description": "Derived from [Codesystem-administrative-gender - FHIR v5.0.0](http://hl7.org/fhir/codesystem-administrative-gender.html)",
+                "idStructure": null,
+                "status": "in use",
+                "Terms": [
+                    {
+                        "_id": "68823993b6f61b177e321bea",
+                        "term": "male"
+                    },
+                    {
+                        "_id": "68823993b6f61b177e321beb",
+                        "term": "female"
+                    },
+                    {
+                        "_id": "68823993b6f61b177e321bec",
+                        "term": "other",
+                        "description": "The administrative gender is a value other than male/female/unknown."
+                    },
+                    {
+                        "_id": "68823993b6f61b177e321bed",
+                        "term": "unknown",
+                        "description": "A proper value is applicable, but not known. Usage Notes: This means the actual value is not known."
+                    }
+                ],
+                "createdAt": "2025-07-24T13:48:03.470Z",
+                "updatedAt": "2026-01-21T14:33:31.772Z",
+                "namespace": "http://def.savviuk.org/dictionary/genders#",
+                "prefix": "genders",
+                "DataDictionary": {
+                    "_id": "6631fa5d414aa327d3d372aa",
+                    "name": "SAVVI Dictionary",
+                    "prefix": "savviD",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2024-05-01T08:16:29.391Z",
+                    "updatedAt": "2026-03-11T08:26:13.047Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/dictionary#"
+                }
+            }
+        }
+    ],
+    "status": "in use",
+    "_id": "6631ff4b414aa327d3d374ff",
+    "createdAt": "2025-04-07T15:36:39.330Z",
+    "updatedAt": "2025-07-24T13:50:16.881Z",
+    "DataDictionary": {
+        "_id": "6631fa5d414aa327d3d372aa",
+        "name": "SAVVI Dictionary",
+        "prefix": "savviD",
+        "idUser": 1,
+        "status": "published",
+        "seq": 1,
+        "createdAt": "2024-05-01T08:16:29.391Z",
+        "updatedAt": "2026-03-11T08:26:13.047Z",
+        "__v": 0,
+        "namespace": "http://def.savviuk.org/dictionary#"
+    }
+}

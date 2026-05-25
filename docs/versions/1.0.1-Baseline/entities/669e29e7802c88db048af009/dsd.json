@@ -1,0 +1,382 @@
+{
+    "name": "Referral",
+    "Concepts": [
+        {
+            "idConcept": "669e2520802c88db048ae265",
+            "_id": "669e29e7802c88db048af00a",
+            "Concept": {
+                "name": "Referral",
+                "description": "A decision to direct a NEED to a support SERVICE.",
+                "notes": "A RESPONSIBLE ORGANISATION may refer a NEED directly to a partner Support SERVICE, or make recommendations about other relevant SERVICEs.",
+                "proposals": "Introduced 22/07/2024",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 64,
+                "_id": "669e2520802c88db048ae265",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        }
+    ],
+    "Attributes": [
+        {
+            "name": "Date",
+            "description": "The date that a decision was made to make the referral.",
+            "type": "data type",
+            "dataType": "date",
+            "occurs": "once",
+            "required": "yes",
+            "_id": "669e2a07802c88db048af247"
+        },
+        {
+            "name": "End Date",
+            "description": "The date that the referral ended.",
+            "type": "data type",
+            "dataType": "date",
+            "occurs": "once",
+            "_id": "669e2aeb802c88db048af3e2"
+        },
+        {
+            "name": "Type",
+            "description": "* direct\n* recommended\n* signposted",
+            "type": "data type",
+            "dataType": "lookup",
+            "occurs": "once",
+            "required": "yes",
+            "_id": "669e2aeb802c88db048af3e3"
+        },
+        {
+            "name": "Service Reference",
+            "description": "The reference assigned by the Service",
+            "type": "data type",
+            "dataType": "line",
+            "idStructure": "66320049414aa327d3d37720",
+            "occurs": "once",
+            "_id": "669e2d73802c88db048af9f2",
+            "Structure": {
+                "name": "Identifier",
+                "Attributes": [
+                    {
+                        "name": "Scheme",
+                        "description": "The name of a controlled set of identifiers.",
+                        "dataType": "lookup",
+                        "occurs": "once",
+                        "_id": "663200e5414aa327d3d3773b"
+                    },
+                    {
+                        "name": "Reference",
+                        "description": "A reference to uniquely identify a thing",
+                        "dataType": "line",
+                        "occurs": "once",
+                        "required": "yes",
+                        "_id": "663200e5414aa327d3d3773c"
+                    },
+                    {
+                        "name": "Pseudonymised?",
+                        "description": "To indicate that the reference is pseudonymised",
+                        "dataType": "yes/no",
+                        "occurs": "once",
+                        "_id": "663200e5414aa327d3d3773d"
+                    }
+                ],
+                "status": "in use",
+                "_id": "66320049414aa327d3d37720",
+                "createdAt": "2025-04-07T15:36:39.330Z",
+                "updatedAt": "2026-03-09T17:06:30.486Z",
+                "DataDictionary": {
+                    "_id": "6631fa5d414aa327d3d372aa",
+                    "name": "SAVVI Dictionary",
+                    "prefix": "savviD",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2024-05-01T08:16:29.391Z",
+                    "updatedAt": "2026-03-11T08:26:13.047Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/dictionary#"
+                }
+            }
+        }
+    ],
+    "status": "in use",
+    "seq": 34,
+    "_id": "669e29e7802c88db048af009",
+    "createdAt": "2025-04-07T15:36:39.462Z",
+    "updatedAt": "2026-03-10T17:55:02.919Z",
+    "Links": [
+        {
+            "name": "ReferralToService",
+            "label": "referral to",
+            "inverseLabel": "referral from",
+            "idConceptFrom": "669e2520802c88db048ae265",
+            "idConceptTo": "661909e5ae822d377fe41b1d",
+            "status": "in use",
+            "seq": 119,
+            "_id": "661a5e60ae822d377fe45f46",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Referral",
+                "description": "A decision to direct a NEED to a support SERVICE.",
+                "notes": "A RESPONSIBLE ORGANISATION may refer a NEED directly to a partner Support SERVICE, or make recommendations about other relevant SERVICEs.",
+                "proposals": "Introduced 22/07/2024",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 64,
+                "_id": "669e2520802c88db048ae265",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Service",
+                "description": "The ability for a Delivery Organisation to carry out one or more predetermined methods designed to deliver an OUTCOME.",
+                "notes": "Examples of SERVICE include\n\n* Benefits Review\n* Counselling",
+                "proposals": "",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 44,
+                "_id": "661909e5ae822d377fe41b1d",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "NeedHasReferral",
+            "label": "has referral",
+            "inverseLabel": "referral of",
+            "idConceptFrom": "661906c3ae822d377fe41a6f",
+            "idConceptTo": "669e2520802c88db048ae265",
+            "status": "in use",
+            "seq": 127,
+            "_id": "669e2875802c88db048ae7c9",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Need",
+                "description": "An unmet requirement of a Person or Household that can be addressed.",
+                "notes": "Examples of NEEDs include\n\n* secure housing\n* managing debt\n* ensure take up of benefits\n* to be evacuated during a flood\nThe [Supporting Families programme](https://www.gov.uk/government/publications/supporting-families-programme-guidance-2022-to-2025/chapter-3-the-national-supporting-families-outcome-framework#getting-a-good-education) lists 34 NEEDs including\n\n* parenting support\n* support with their finances\n* achieve at least 90% school attendance",
+                "proposals": "",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 38,
+                "_id": "661906c3ae822d377fe41a6f",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Referral",
+                "description": "A decision to direct a NEED to a support SERVICE.",
+                "notes": "A RESPONSIBLE ORGANISATION may refer a NEED directly to a partner Support SERVICE, or make recommendations about other relevant SERVICEs.",
+                "proposals": "Introduced 22/07/2024",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 64,
+                "_id": "669e2520802c88db048ae265",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "OrgamnisationMakesReferral",
+            "label": "makes",
+            "inverseLabel": "by",
+            "idConceptFrom": "66191b2bae822d377fe42a67",
+            "idConceptTo": "669e2520802c88db048ae265",
+            "status": "in use",
+            "seq": 200,
+            "_id": "6977529034ca99d683eac99d",
+            "createdAt": "2026-01-26T11:40:00.749Z",
+            "updatedAt": "2026-01-26T11:40:00.749Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Responsible Organisation",
+                "description": "An organisation who is made responsible for a CASE.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657834040d8f43a6ba086b4e"
+                    }
+                ],
+                "status": "in use",
+                "seq": 60,
+                "_id": "66191b2bae822d377fe42a67",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Referral",
+                "description": "A decision to direct a NEED to a support SERVICE.",
+                "notes": "A RESPONSIBLE ORGANISATION may refer a NEED directly to a partner Support SERVICE, or make recommendations about other relevant SERVICEs.",
+                "proposals": "Introduced 22/07/2024",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 64,
+                "_id": "669e2520802c88db048ae265",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        }
+    ],
+    "Revisions": [
+        {
+            "_id": "69b05af7c3a89f06e1a055e1",
+            "idAbout": "669e29e7802c88db048af009",
+            "report": true,
+            "idUser": 1,
+            "seq": 759,
+            "createdAt": "2026-03-10T17:55:03.185Z",
+            "updatedAt": "2026-03-10T17:55:03.185Z",
+            "__v": 0
+        }
+    ],
+    "LogicalModel": {
+        "_id": "6631f774414aa327d3d36fe9",
+        "name": "SAVVI Logical Model",
+        "prefix": "savviL",
+        "idUser": 1,
+        "status": "published",
+        "seq": 1,
+        "createdAt": "2024-05-01T08:04:04.933Z",
+        "updatedAt": "2026-03-11T08:27:17.133Z",
+        "__v": 0,
+        "namespace": "http://def.savviuk.org/logical#",
+        "id": "6631f774414aa327d3d36fe9",
+        "uri": "http://def.digitalservicedesigner.com/logicalmodel/1",
+        "Owner": {
+            "id": 1,
+            "username": "savvi",
+            "organisation": "SAVVI Team",
+            "uriOrganisation": "http://id.savviuk.org/organisations/savvi"
+        },
+        "Version": {
+            "_id": "69c419239f84c55e298e9861",
+            "idAbout": "6631f774414aa327d3d36fe9",
+            "name": "1.0.1 - Baseline",
+            "description": "For publication by the Government Digital Service as the baseline for the Vulnerability Working Group to continue to test and develop.\n\nimproved definition of 'Extent' in the Place entity.",
+            "type": "logicalmodel",
+            "idUser": 1,
+            "seq": 59,
+            "createdAt": "2026-03-25T17:19:31.261Z",
+            "updatedAt": "2026-03-25T17:19:31.261Z",
+            "__v": 0
+        }
+    }
+}

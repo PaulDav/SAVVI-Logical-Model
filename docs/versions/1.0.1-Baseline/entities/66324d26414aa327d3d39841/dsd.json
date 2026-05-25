@@ -1,0 +1,841 @@
+{
+    "name": "Case",
+    "Concepts": [
+        {
+            "idConcept": "661a5167ae822d377fe43f00",
+            "_id": "66324d26414aa327d3d39842",
+            "Concept": {
+                "name": "Case",
+                "description": "A container for information established to manage one or more NEEDs for a PERSON or HOUSEHOLD, through which events, evidence, activities, and decisions are recorded and tracked over time in order to achieve an intended OUTCOME.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657832790d8f43a6ba086a2b"
+                    }
+                ],
+                "status": "in use",
+                "seq": 98,
+                "_id": "661a5167ae822d377fe43f00",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-01-26T11:20:24.403Z",
+                "notes": "",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        }
+    ],
+    "Attributes": [
+        {
+            "name": "Reference",
+            "description": "The Case Reference.",
+            "dataType": "line",
+            "occurs": "once",
+            "required": "yes",
+            "_id": "66324ed3414aa327d3d39996"
+        },
+        {
+            "name": "Status",
+            "type": "data type",
+            "dataType": "lookup",
+            "idStructure": "66324f0d414aa327d3d399f3",
+            "idTerminology": "68823d1bb6f61b177e321fc6",
+            "occurs": "once",
+            "_id": "66324ed3414aa327d3d39997",
+            "Terminology": {
+                "_id": "68823d1bb6f61b177e321fc6",
+                "name": "Case Statuses",
+                "description": "Derived from [Codesystem-episode-of-care-status - FHIR v5.0.0](http://hl7.org/fhir/codesystem-episode-of-care-status.html)",
+                "idStructure": null,
+                "status": "in use",
+                "Terms": [
+                    {
+                        "_id": "68823d1bb6f61b177e321fc7",
+                        "term": "planned",
+                        "description": "The case is planned to start at the date specified."
+                    },
+                    {
+                        "_id": "68823d1bb6f61b177e321fc8",
+                        "term": "waitlist",
+                        "description": "The episode has been placed on a waitlist."
+                    },
+                    {
+                        "_id": "68823d1bb6f61b177e321fc9",
+                        "term": "active",
+                        "description": "The case is current."
+                    },
+                    {
+                        "_id": "68823d1bb6f61b177e321fca",
+                        "term": "onhold",
+                        "description": "The case is on hold."
+                    },
+                    {
+                        "_id": "68823d1bb6f61b177e321fcb",
+                        "term": "finished",
+                        "description": "The case is finished."
+                    },
+                    {
+                        "_id": "68823d1bb6f61b177e321fcc",
+                        "term": "cancelled",
+                        "description": "The case was cancelled."
+                    },
+                    {
+                        "_id": "68823d1bb6f61b177e321fcd",
+                        "term": "Entered in Error",
+                        "description": "The case should not have been entered."
+                    }
+                ],
+                "createdAt": "2025-07-24T14:03:07.908Z",
+                "updatedAt": "2026-01-21T11:19:29.280Z",
+                "namespace": "http://def.savviuk.org/dictionary/casestatuses#",
+                "prefix": "statuses",
+                "DataDictionary": {
+                    "_id": "6631fa5d414aa327d3d372aa",
+                    "name": "SAVVI Dictionary",
+                    "prefix": "savviD",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2024-05-01T08:16:29.391Z",
+                    "updatedAt": "2026-03-11T08:26:13.047Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/dictionary#"
+                }
+            },
+            "Structure": {
+                "name": "Case Status",
+                "description": "",
+                "Attributes": [
+                    {
+                        "name": "Status",
+                        "description": "",
+                        "dataType": "lookup",
+                        "idTerminology": "68823d1bb6f61b177e321fc6",
+                        "occurs": "once",
+                        "required": "yes",
+                        "_id": "66324f5a414aa327d3d39a2c",
+                        "Terminology": {
+                            "_id": "68823d1bb6f61b177e321fc6",
+                            "name": "Case Statuses",
+                            "description": "Derived from [Codesystem-episode-of-care-status - FHIR v5.0.0](http://hl7.org/fhir/codesystem-episode-of-care-status.html)",
+                            "idStructure": null,
+                            "status": "in use",
+                            "Terms": [
+                                {
+                                    "_id": "68823d1bb6f61b177e321fc7",
+                                    "term": "planned",
+                                    "description": "The case is planned to start at the date specified."
+                                },
+                                {
+                                    "_id": "68823d1bb6f61b177e321fc8",
+                                    "term": "waitlist",
+                                    "description": "The episode has been placed on a waitlist."
+                                },
+                                {
+                                    "_id": "68823d1bb6f61b177e321fc9",
+                                    "term": "active",
+                                    "description": "The case is current."
+                                },
+                                {
+                                    "_id": "68823d1bb6f61b177e321fca",
+                                    "term": "onhold",
+                                    "description": "The case is on hold."
+                                },
+                                {
+                                    "_id": "68823d1bb6f61b177e321fcb",
+                                    "term": "finished",
+                                    "description": "The case is finished."
+                                },
+                                {
+                                    "_id": "68823d1bb6f61b177e321fcc",
+                                    "term": "cancelled",
+                                    "description": "The case was cancelled."
+                                },
+                                {
+                                    "_id": "68823d1bb6f61b177e321fcd",
+                                    "term": "Entered in Error",
+                                    "description": "The case should not have been entered."
+                                }
+                            ],
+                            "createdAt": "2025-07-24T14:03:07.908Z",
+                            "updatedAt": "2026-01-21T11:19:29.280Z",
+                            "namespace": "http://def.savviuk.org/dictionary/casestatuses#",
+                            "prefix": "statuses",
+                            "DataDictionary": {
+                                "_id": "6631fa5d414aa327d3d372aa",
+                                "name": "SAVVI Dictionary",
+                                "prefix": "savviD",
+                                "idUser": 1,
+                                "status": "published",
+                                "seq": 1,
+                                "createdAt": "2024-05-01T08:16:29.391Z",
+                                "updatedAt": "2026-03-11T08:26:13.047Z",
+                                "__v": 0,
+                                "namespace": "http://def.savviuk.org/dictionary#"
+                            }
+                        }
+                    }
+                ],
+                "status": "in use",
+                "_id": "66324f0d414aa327d3d399f3",
+                "createdAt": "2025-04-07T15:36:39.330Z",
+                "updatedAt": "2025-07-24T14:03:51.976Z",
+                "DataDictionary": {
+                    "_id": "6631fa5d414aa327d3d372aa",
+                    "name": "SAVVI Dictionary",
+                    "prefix": "savviD",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2024-05-01T08:16:29.391Z",
+                    "updatedAt": "2026-03-11T08:26:13.047Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/dictionary#"
+                }
+            }
+        },
+        {
+            "name": "Date Raised",
+            "description": "The date that the Case was started.",
+            "type": "data type",
+            "dataType": "date",
+            "occurs": "once",
+            "_id": "66324ed3414aa327d3d39998"
+        },
+        {
+            "name": "Date Closed",
+            "description": "The date that the Case was closed.",
+            "dataType": "date",
+            "occurs": "once",
+            "_id": "66324ed3414aa327d3d39999"
+        },
+        {
+            "name": "Case Outcome",
+            "type": "structure",
+            "idStructure": "66324f6c414aa327d3d39a6b",
+            "occurs": "once",
+            "_id": "66324ed3414aa327d3d3999a",
+            "Structure": {
+                "name": "Case Outcome",
+                "Attributes": [
+                    {
+                        "name": "Code",
+                        "description": "",
+                        "dataType": "lookup",
+                        "occurs": "once",
+                        "required": "yes",
+                        "_id": "66325050414aa327d3d39aa8"
+                    },
+                    {
+                        "name": "Description",
+                        "dataType": "text",
+                        "occurs": "once",
+                        "_id": "66325050414aa327d3d39aa9"
+                    }
+                ],
+                "status": "in use",
+                "_id": "66324f6c414aa327d3d39a6b",
+                "createdAt": "2025-04-07T15:36:39.330Z",
+                "updatedAt": "2025-04-07T15:36:39.330Z",
+                "DataDictionary": {
+                    "_id": "6631fa5d414aa327d3d372aa",
+                    "name": "SAVVI Dictionary",
+                    "prefix": "savviD",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2024-05-01T08:16:29.391Z",
+                    "updatedAt": "2026-03-11T08:26:13.047Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/dictionary#"
+                }
+            }
+        }
+    ],
+    "status": "in use",
+    "seq": 25,
+    "_id": "66324d26414aa327d3d39841",
+    "createdAt": "2025-04-07T15:36:39.462Z",
+    "updatedAt": "2026-03-10T13:44:20.862Z",
+    "Links": [
+        {
+            "name": "about",
+            "label": "about",
+            "inverseLabel": "subject of",
+            "idConceptFrom": "661a5167ae822d377fe43f00",
+            "idConceptTo": "661919ffae822d377fe42480",
+            "status": "deprecated",
+            "seq": 112,
+            "_id": "661a51b3ae822d377fe442ae",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Case",
+                "description": "A container for information established to manage one or more NEEDs for a PERSON or HOUSEHOLD, through which events, evidence, activities, and decisions are recorded and tracked over time in order to achieve an intended OUTCOME.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657832790d8f43a6ba086a2b"
+                    }
+                ],
+                "status": "in use",
+                "seq": 98,
+                "_id": "661a5167ae822d377fe43f00",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-01-26T11:20:24.403Z",
+                "notes": "",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Person",
+                "description": "An Individual who may be vulnerable.",
+                "proposals": "",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "6578341b0d8f43a6ba086b76"
+                    }
+                ],
+                "status": "in use",
+                "seq": 97,
+                "_id": "661919ffae822d377fe42480",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "about",
+            "label": "about",
+            "inverseLabel": "subject of",
+            "idConceptFrom": "661a5167ae822d377fe43f00",
+            "idConceptTo": "66191893ae822d377fe423f1",
+            "status": "deprecated",
+            "seq": 113,
+            "_id": "661a520fae822d377fe444b7",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Case",
+                "description": "A container for information established to manage one or more NEEDs for a PERSON or HOUSEHOLD, through which events, evidence, activities, and decisions are recorded and tracked over time in order to achieve an intended OUTCOME.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657832790d8f43a6ba086a2b"
+                    }
+                ],
+                "status": "in use",
+                "seq": 98,
+                "_id": "661a5167ae822d377fe43f00",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-01-26T11:20:24.403Z",
+                "notes": "",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Household",
+                "description": "A collection of PERSONs who live together at the same RESIDENCE.",
+                "notes": "See definition [https://dictionary.cambridge.org/dictionary/english/household](https://dictionary.cambridge.org/dictionary/english/household)\n\nSome use cases may constrain this definition further, such as **...**\n\n**The** [**ONS definition**](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/articles/familiesandhouseholdsstatisticsexplained/2021-03-02)\n\nOne person living alone, or a group of people (not necessarily related) living at the same address who share cooking facilities and share a living room, sitting room or dining area.\n\n**The** [**Individualised Learner Record definition**](https://guidance.submit-learner-data.service.gov.uk/20-21/psm/article/definitions-used-for-household-data)\n\nA household is defined as a housekeeping unit or, operationally, as a social unit:\n\n* Having common arrangements;\n* Sharing household expenses or daily needs;\n* In a shared common residence.\n\nA household includes either one person living alone or a group of people, not necessarily related, living at the same address with common housekeeping, i.e. sharing at least one meal per day or sharing a living or sitting room.",
+                "proposals": "  \n  ",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 96,
+                "_id": "66191893ae822d377fe423f1",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "OrganisationResponsibleForCase",
+            "label": "responsible for",
+            "inverseLabel": "responsibility of",
+            "idConceptFrom": "66191b2bae822d377fe42a67",
+            "idConceptTo": "661a5167ae822d377fe43f00",
+            "status": "in use",
+            "seq": 114,
+            "_id": "661a53b0ae822d377fe447b5",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Responsible Organisation",
+                "description": "An organisation who is made responsible for a CASE.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657834040d8f43a6ba086b4e"
+                    }
+                ],
+                "status": "in use",
+                "seq": 60,
+                "_id": "66191b2bae822d377fe42a67",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Case",
+                "description": "A container for information established to manage one or more NEEDs for a PERSON or HOUSEHOLD, through which events, evidence, activities, and decisions are recorded and tracked over time in order to achieve an intended OUTCOME.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657832790d8f43a6ba086a2b"
+                    }
+                ],
+                "status": "in use",
+                "seq": 98,
+                "_id": "661a5167ae822d377fe43f00",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-01-26T11:20:24.403Z",
+                "notes": "",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "CaseContainsEvent",
+            "label": "contains",
+            "inverseLabel": "contained in",
+            "idConceptFrom": "661a5167ae822d377fe43f00",
+            "idConceptTo": "66191793ae822d377fe4225a",
+            "status": "in use",
+            "seq": 64,
+            "_id": "661a56afae822d377fe44cef",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Case",
+                "description": "A container for information established to manage one or more NEEDs for a PERSON or HOUSEHOLD, through which events, evidence, activities, and decisions are recorded and tracked over time in order to achieve an intended OUTCOME.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657832790d8f43a6ba086a2b"
+                    }
+                ],
+                "status": "in use",
+                "seq": 98,
+                "_id": "661a5167ae822d377fe43f00",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-01-26T11:20:24.403Z",
+                "notes": "",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Contact Event",
+                "description": "A record of an event in which the situation of a person or household was sought.",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 53,
+                "_id": "66191793ae822d377fe4225a",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "CaseManagesNeed",
+            "label": "manages",
+            "inverseLabel": "managed in",
+            "idConceptFrom": "661a5167ae822d377fe43f00",
+            "idConceptTo": "661906c3ae822d377fe41a6f",
+            "status": "in use",
+            "seq": 71,
+            "_id": "661a5decae822d377fe45d0b",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Case",
+                "description": "A container for information established to manage one or more NEEDs for a PERSON or HOUSEHOLD, through which events, evidence, activities, and decisions are recorded and tracked over time in order to achieve an intended OUTCOME.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657832790d8f43a6ba086a2b"
+                    }
+                ],
+                "status": "in use",
+                "seq": 98,
+                "_id": "661a5167ae822d377fe43f00",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-01-26T11:20:24.403Z",
+                "notes": "",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Need",
+                "description": "An unmet requirement of a Person or Household that can be addressed.",
+                "notes": "Examples of NEEDs include\n\n* secure housing\n* managing debt\n* ensure take up of benefits\n* to be evacuated during a flood\nThe [Supporting Families programme](https://www.gov.uk/government/publications/supporting-families-programme-guidance-2022-to-2025/chapter-3-the-national-supporting-families-outcome-framework#getting-a-good-education) lists 34 NEEDs including\n\n* parenting support\n* support with their finances\n* achieve at least 90% school attendance",
+                "proposals": "",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 38,
+                "_id": "661906c3ae822d377fe41a6f",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "CaseContainsAssessment",
+            "label": "contains",
+            "inverseLabel": "contained in",
+            "idConceptFrom": "661a5167ae822d377fe43f00",
+            "idConceptTo": "6619097fae822d377fe41afb",
+            "status": "in use",
+            "seq": 78,
+            "_id": "661a6486ae822d377fe47004",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Case",
+                "description": "A container for information established to manage one or more NEEDs for a PERSON or HOUSEHOLD, through which events, evidence, activities, and decisions are recorded and tracked over time in order to achieve an intended OUTCOME.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657832790d8f43a6ba086a2b"
+                    }
+                ],
+                "status": "in use",
+                "seq": 98,
+                "_id": "661a5167ae822d377fe43f00",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-01-26T11:20:24.403Z",
+                "notes": "",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Assessment",
+                "description": "An understanding of NEEDs and circumstances.",
+                "notes": "An ASSESSMENT is the result of capturing new information, by direct contact, and/or from information held by other organisations and professionals.",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 43,
+                "_id": "6619097fae822d377fe41afb",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "CaseAboutVulnerability",
+            "label": "about",
+            "inverseLabel": "case",
+            "idConceptFrom": "661a5167ae822d377fe43f00",
+            "idConceptTo": "659d51572deb9564771d98b7",
+            "status": "in use",
+            "seq": 98,
+            "_id": "66290226f29ec56d1b441c54",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Case",
+                "description": "A container for information established to manage one or more NEEDs for a PERSON or HOUSEHOLD, through which events, evidence, activities, and decisions are recorded and tracked over time in order to achieve an intended OUTCOME.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657832790d8f43a6ba086a2b"
+                    }
+                ],
+                "status": "in use",
+                "seq": 98,
+                "_id": "661a5167ae822d377fe43f00",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-01-26T11:20:24.403Z",
+                "notes": "",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Vulnerability",
+                "description": "The increased risk of a poor outcome.",
+                "notes": "VULNERABILITYs might include\n\n* becoming homeless\n* being unsafe during adverse weather such as a flood\n* children disadvantaged by poverty\nThe [Supporting Families programme](https://www.gov.uk/government/publications/supporting-families-programme-guidance-2022-to-2025/chapter-3-the-national-supporting-families-outcome-framework#getting-a-good-education) call these “Headline Outcomes”, with examples such as\n\n* getting a good education\n* children safe from abuse and exploitation",
+                "proposals": "",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 89,
+                "_id": "659d51572deb9564771d98b7",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        }
+    ],
+    "Revisions": [
+        {
+            "_id": "69b02035c3a89f06e1a01ebb",
+            "idAbout": "66324d26414aa327d3d39841",
+            "report": true,
+            "idUser": 1,
+            "seq": 757,
+            "createdAt": "2026-03-10T13:44:21.151Z",
+            "updatedAt": "2026-03-10T13:44:21.151Z",
+            "__v": 0
+        }
+    ],
+    "LogicalModel": {
+        "_id": "6631f774414aa327d3d36fe9",
+        "name": "SAVVI Logical Model",
+        "prefix": "savviL",
+        "idUser": 1,
+        "status": "published",
+        "seq": 1,
+        "createdAt": "2024-05-01T08:04:04.933Z",
+        "updatedAt": "2026-03-11T08:27:17.133Z",
+        "__v": 0,
+        "namespace": "http://def.savviuk.org/logical#",
+        "id": "6631f774414aa327d3d36fe9",
+        "uri": "http://def.digitalservicedesigner.com/logicalmodel/1",
+        "Owner": {
+            "id": 1,
+            "username": "savvi",
+            "organisation": "SAVVI Team",
+            "uriOrganisation": "http://id.savviuk.org/organisations/savvi"
+        },
+        "Version": {
+            "_id": "69c419239f84c55e298e9861",
+            "idAbout": "6631f774414aa327d3d36fe9",
+            "name": "1.0.1 - Baseline",
+            "description": "For publication by the Government Digital Service as the baseline for the Vulnerability Working Group to continue to test and develop.\n\nimproved definition of 'Extent' in the Place entity.",
+            "type": "logicalmodel",
+            "idUser": 1,
+            "seq": 59,
+            "createdAt": "2026-03-25T17:19:31.261Z",
+            "updatedAt": "2026-03-25T17:19:31.261Z",
+            "__v": 0
+        }
+    }
+}

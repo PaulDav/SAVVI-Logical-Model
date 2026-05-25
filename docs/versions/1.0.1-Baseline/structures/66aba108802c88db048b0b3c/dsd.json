@@ -1,0 +1,100 @@
+{
+    "name": "Characteristic",
+    "description": "To describe a feature of a thing.",
+    "Attributes": [
+        {
+            "name": "Type",
+            "description": "The Type of the Characteristic.",
+            "type": "structure",
+            "idStructure": "6632051e414aa327d3d37b8e",
+            "occurs": "once",
+            "required": "yes",
+            "_id": "66aba19a802c88db048b0bf6",
+            "Structure": {
+                "name": "Type",
+                "description": "To tag a thing with a type.",
+                "Attributes": [
+                    {
+                        "name": "Scheme",
+                        "description": "To define the scheme that that the type is taken from. e.g. 'LG Inform Circumstance List'",
+                        "dataType": "lookup",
+                        "occurs": "once",
+                        "_id": "663205a1414aa327d3d37bc1"
+                    },
+                    {
+                        "name": "Term",
+                        "description": "A term that represents a type. e.g. 'unemployed'.  Where a scheme has been defined, this should be a term from that scheme.",
+                        "dataType": "line",
+                        "occurs": "once",
+                        "required": "yes",
+                        "_id": "663205a1414aa327d3d37bc2"
+                    },
+                    {
+                        "name": "URI",
+                        "description": "A persistent identifier for the Term. This should be an HTTP Resolvable Identifier - see [Persistent resolvable identifiers - GOV.UK (www.gov.uk)](https://www.gov.uk/government/publications/open-standards-for-government/persistent-resolvable-identifiers)",
+                        "dataType": "line",
+                        "occurs": "once",
+                        "_id": "663205a1414aa327d3d37bc3"
+                    }
+                ],
+                "status": "in use",
+                "_id": "6632051e414aa327d3d37b8e",
+                "createdAt": "2025-04-07T15:36:39.330Z",
+                "updatedAt": "2025-04-07T15:36:39.330Z",
+                "DataDictionary": {
+                    "_id": "6631fa5d414aa327d3d372aa",
+                    "name": "SAVVI Dictionary",
+                    "prefix": "savviD",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2024-05-01T08:16:29.391Z",
+                    "updatedAt": "2026-03-11T08:26:13.047Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/dictionary#"
+                }
+            }
+        },
+        {
+            "name": "Value",
+            "description": "An optional value that quantifies the Characteristic. e.g. if the Type is\n'number of bedrooms', the Value may be 3. Many Types will not need a value.",
+            "type": "data type",
+            "dataType": "line",
+            "occurs": "once",
+            "required": "no",
+            "_id": "66aba19a802c88db048b0bf7"
+        },
+        {
+            "name": "Date From",
+            "description": "The date from which the Characteristic is true.",
+            "dataType": "date",
+            "occurs": "once",
+            "required": "no",
+            "_id": "66aba212802c88db048b0c70"
+        },
+        {
+            "name": "Date To",
+            "description": "The date from which the Characteristic may no longer be true, or is expected to\nend.",
+            "dataType": "date",
+            "occurs": "once",
+            "required": "no",
+            "_id": "66aba212802c88db048b0c71"
+        }
+    ],
+    "status": "in use",
+    "_id": "66aba108802c88db048b0b3c",
+    "createdAt": "2025-04-07T15:36:39.330Z",
+    "updatedAt": "2026-01-21T16:47:35.412Z",
+    "DataDictionary": {
+        "_id": "6631fa5d414aa327d3d372aa",
+        "name": "SAVVI Dictionary",
+        "prefix": "savviD",
+        "idUser": 1,
+        "status": "published",
+        "seq": 1,
+        "createdAt": "2024-05-01T08:16:29.391Z",
+        "updatedAt": "2026-03-11T08:26:13.047Z",
+        "__v": 0,
+        "namespace": "http://def.savviuk.org/dictionary#"
+    }
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Household</title>
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <nav aria-label="Breadcrumb" id="breadcrumb" hidden></nav>
+  <main class="page-content" id="main-content">
+    <h1 id="household">Household</h1>
+<h2 id="implements-concepts-from-savvi-concept-model">Implements Concepts from SAVVI Concept Model</h2>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Household</td>
+<td>A collection of PERSONs who live together at the same RESIDENCE.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="../../entities/663201f2414aa327d3d37a59/image.svg" alt="Household" /></p>
+<h2 id="attributes">Attributes</h2>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Identifier</td>
+<td></td>
+<td><a href="../../structures/66320049414aa327d3d37720/index.html">Identifier</a></td>
+<td>many</td>
+</tr>
+<tr>
+<td>FromDate</td>
+<td>A date from which the Household is known to be formed.</td>
+<td>date</td>
+<td>once</td>
+</tr>
+<tr>
+<td>ToDate</td>
+<td>A date after which the Household may not be formed.</td>
+<td>date</td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h2 id="relationships">Relationships</h2>
+<ul>
+<li><a href="../../relationships/6632022c414aa327d3d37a79/index.html">Household composed from Person</a> → <a href="../../entities/6631f95a414aa327d3d371cf/index.html">Person</a></li>
+<li><a href="../../relationships/66324b3c414aa327d3d392a4/index.html">Household has need Need</a> → <a href="../../entities/66324959414aa327d3d390c4/index.html">Need</a></li>
+<li><a href="../../relationships/66324907414aa327d3d38ea1/index.html">Household has vulnerability Vulnerability</a> → <a href="../../entities/66324545414aa327d3d38a4a/index.html">Vulnerability</a></li>
+<li><a href="../../relationships/66320e71414aa327d3d386b3/index.html">Household described by Risk Factor</a> → <a href="../../entities/66320d12414aa327d3d3852b/index.html">Attribute</a></li>
+<li><a href="../../relationships/66320c21414aa327d3d3831a/index.html">Residence residence of Household</a> ← <a href="../../entities/66320883414aa327d3d37e53/index.html">Residence</a></li>
+</ul>
+  </main>
+  <script>(function(){
+  var K='dsd_trail',pid="entities/663201f2414aa327d3d37a59",ptitle="Household",phref="entities/663201f2414aa327d3d37a59/index.html";
+  var rootPfx="../../";
+  function h(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  var nav=document.getElementById('breadcrumb');
+  var trail=[];
+  try{trail=JSON.parse(sessionStorage.getItem(K)||'[]');}catch(e){}
+  var idx=-1;
+  for(var i=0;i<trail.length;i++){if(trail[i].id===pid){idx=i;break;}}
+  if(idx>=0){trail=trail.slice(0,idx+1);}
+  else{trail.push({id:pid,href:phref,title:ptitle});}
+  sessionStorage.setItem(K,JSON.stringify(trail));
+  if(!nav)return;
+  var ht="SAVVI Logical Model";
+  var c='<ol><li><a href="'+rootPfx+'index.html">'+h(ht)+'</a></li>';
+  for(var j=0;j<trail.length-1;j++){c+='<li><a href="'+rootPfx+h(trail[j].href)+'">'+h(trail[j].title)+'</a></li>';}
+  c+='<li><span aria-current="page">'+h(ptitle)+'</span></li></ol>';
+  nav.innerHTML=c;
+  nav.removeAttribute('hidden');
+})();</script>
+</body>
+</html>

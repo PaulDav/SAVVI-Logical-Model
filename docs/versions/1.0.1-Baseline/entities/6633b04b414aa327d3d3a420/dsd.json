@@ -1,0 +1,1027 @@
+{
+    "name": "Organisation",
+    "Concepts": [
+        {
+            "idConcept": "66191982ae822d377fe4244c",
+            "_id": "6633b04b414aa327d3d3a421",
+            "Concept": {
+                "name": "Lead Organisation",
+                "description": "An organisation responsible for coordinating a vulnerability initiative, and with remit for the PURPOSE.",
+                "notes": "This organisation will be responsible for the oversight of Information Governance.",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 56,
+                "_id": "66191982ae822d377fe4244c",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "idConcept": "66191b2bae822d377fe42a67",
+            "_id": "6633b04b414aa327d3d3a422",
+            "Concept": {
+                "name": "Responsible Organisation",
+                "description": "An organisation who is made responsible for a CASE.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657834040d8f43a6ba086b4e"
+                    }
+                ],
+                "status": "in use",
+                "seq": 60,
+                "_id": "66191b2bae822d377fe42a67",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "idConcept": "6619181aae822d377fe423be",
+            "_id": "6633b04b414aa327d3d3a423",
+            "Concept": {
+                "name": "Delivery Organisation",
+                "description": "A service provider who delivers actions that respond to a NEED.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657834040d8f43a6ba086b4e"
+                    }
+                ],
+                "status": "in use",
+                "seq": 54,
+                "_id": "6619181aae822d377fe423be",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        }
+    ],
+    "Attributes": [
+        {
+            "name": "Name",
+            "dataType": "line",
+            "occurs": "once",
+            "required": "yes",
+            "_id": "6633b132414aa327d3d3a6b9"
+        },
+        {
+            "name": "Department",
+            "dataType": "line",
+            "occurs": "once",
+            "_id": "6633b132414aa327d3d3a6ba"
+        },
+        {
+            "name": "Contact Person",
+            "dataType": "line",
+            "occurs": "once",
+            "_id": "6633b132414aa327d3d3a6bb"
+        },
+        {
+            "name": "Contact Point",
+            "type": "structure",
+            "idStructure": "6633b216414aa327d3d3aa28",
+            "occurs": "many",
+            "_id": "6633b132414aa327d3d3a6bc",
+            "Structure": {
+                "name": "Contact Point",
+                "description": "Details for all kinds of technology-mediated contact points for a person or organisation, including telephone, email, etc.",
+                "Attributes": [
+                    {
+                        "name": "System",
+                        "description": "Telecommunications form for contact point",
+                        "dataType": "lookup",
+                        "idTerminology": "69b122bcc3a89f06e1a05914",
+                        "occurs": "once",
+                        "_id": "6633b315414aa327d3d3aa6b",
+                        "Terminology": {
+                            "_id": "69b122bcc3a89f06e1a05914",
+                            "name": "Contact System Types",
+                            "prefix": "contactsystemtypes",
+                            "notes": "",
+                            "idStructure": null,
+                            "status": "in use",
+                            "Terms": [
+                                {
+                                    "_id": "69b122bcc3a89f06e1a05915",
+                                    "term": "phone"
+                                },
+                                {
+                                    "_id": "69b122bcc3a89f06e1a05916",
+                                    "term": "email"
+                                },
+                                {
+                                    "_id": "69b122bcc3a89f06e1a05917",
+                                    "term": "sms"
+                                },
+                                {
+                                    "_id": "69b122bcc3a89f06e1a05918",
+                                    "term": "other"
+                                }
+                            ],
+                            "createdAt": "2026-03-11T08:07:24.709Z",
+                            "updatedAt": "2026-03-11T08:16:48.831Z",
+                            "namespace": "http://def.savviuk.org/dictionary/contactsystemtypes#",
+                            "DataDictionary": {
+                                "_id": "6631fa5d414aa327d3d372aa",
+                                "name": "SAVVI Dictionary",
+                                "prefix": "savviD",
+                                "idUser": 1,
+                                "status": "published",
+                                "seq": 1,
+                                "createdAt": "2024-05-01T08:16:29.391Z",
+                                "updatedAt": "2026-03-11T08:26:13.047Z",
+                                "__v": 0,
+                                "namespace": "http://def.savviuk.org/dictionary#"
+                            }
+                        }
+                    },
+                    {
+                        "name": "value",
+                        "dataType": "line",
+                        "_id": "6633b315414aa327d3d3aa6c"
+                    }
+                ],
+                "status": "in use",
+                "_id": "6633b216414aa327d3d3aa28",
+                "createdAt": "2025-04-07T15:36:39.330Z",
+                "updatedAt": "2026-03-11T08:16:00.585Z",
+                "DataDictionary": {
+                    "_id": "6631fa5d414aa327d3d372aa",
+                    "name": "SAVVI Dictionary",
+                    "prefix": "savviD",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2024-05-01T08:16:29.391Z",
+                    "updatedAt": "2026-03-11T08:26:13.047Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/dictionary#"
+                }
+            }
+        },
+        {
+            "name": "Identifier",
+            "description": "Reference by which the organisation is known, e.g.\n\n* GDS Register of Local Authorities\n* Companies House Number\n* Charity Number",
+            "type": "structure",
+            "idStructure": "66320049414aa327d3d37720",
+            "occurs": "many",
+            "_id": "6633b1ab414aa327d3d3a9a0",
+            "Structure": {
+                "name": "Identifier",
+                "Attributes": [
+                    {
+                        "name": "Scheme",
+                        "description": "The name of a controlled set of identifiers.",
+                        "dataType": "lookup",
+                        "occurs": "once",
+                        "_id": "663200e5414aa327d3d3773b"
+                    },
+                    {
+                        "name": "Reference",
+                        "description": "A reference to uniquely identify a thing",
+                        "dataType": "line",
+                        "occurs": "once",
+                        "required": "yes",
+                        "_id": "663200e5414aa327d3d3773c"
+                    },
+                    {
+                        "name": "Pseudonymised?",
+                        "description": "To indicate that the reference is pseudonymised",
+                        "dataType": "yes/no",
+                        "occurs": "once",
+                        "_id": "663200e5414aa327d3d3773d"
+                    }
+                ],
+                "status": "in use",
+                "_id": "66320049414aa327d3d37720",
+                "createdAt": "2025-04-07T15:36:39.330Z",
+                "updatedAt": "2026-03-09T17:06:30.486Z",
+                "DataDictionary": {
+                    "_id": "6631fa5d414aa327d3d372aa",
+                    "name": "SAVVI Dictionary",
+                    "prefix": "savviD",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2024-05-01T08:16:29.391Z",
+                    "updatedAt": "2026-03-11T08:26:13.047Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/dictionary#"
+                }
+            }
+        }
+    ],
+    "status": "in use",
+    "seq": 26,
+    "_id": "6633b04b414aa327d3d3a420",
+    "createdAt": "2025-04-07T15:36:39.462Z",
+    "updatedAt": "2025-04-07T15:36:39.462Z",
+    "Links": [
+        {
+            "name": "OrganisationDefinesRiskModel",
+            "label": "defines",
+            "inverseLabel": "defined by",
+            "idConceptFrom": "66191982ae822d377fe4244c",
+            "idConceptTo": "661907c6ae822d377fe41aa1",
+            "status": "in use",
+            "seq": 122,
+            "_id": "661a659fae822d377fe475db",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Lead Organisation",
+                "description": "An organisation responsible for coordinating a vulnerability initiative, and with remit for the PURPOSE.",
+                "notes": "This organisation will be responsible for the oversight of Information Governance.",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 56,
+                "_id": "66191982ae822d377fe4244c",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Risk Model",
+                "description": "The rules by which RISK FACTORs will be used to prioritise VULNERABILITY risk, and predict NEEDs.",
+                "notes": "RISK FACTORS can be combined and weighted to identify and categorise people and households who may have a VULNERABILITY, and predict NEEDs.  \n\n  \nRisk Models should be based on evidence and studies, and will be continually improved by learning.",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 93,
+                "_id": "661907c6ae822d377fe41aa1",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "OrganisationHasPurpose",
+            "label": "has",
+            "inverseLabel": "of",
+            "idConceptFrom": "66191982ae822d377fe4244c",
+            "idConceptTo": "659d52ba2deb9564771d98c7",
+            "status": "in use",
+            "seq": 95,
+            "_id": "661d1fd3ae822d377fe57fd2",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Lead Organisation",
+                "description": "An organisation responsible for coordinating a vulnerability initiative, and with remit for the PURPOSE.",
+                "notes": "This organisation will be responsible for the oversight of Information Governance.",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 56,
+                "_id": "66191982ae822d377fe4244c",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Purpose",
+                "description": "The remit that an Organisation has to carry out an initiative covering one or more VULNERABILITYs.",
+                "notes": "Examples of PURPOSEs may include\n\n* Civil Contingencies\n* Homeless Prevention\n* Supporting Families\nA PURPOSE can be defined using Powers or Duties, or an established Programme",
+                "proposals": "  ",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 90,
+                "_id": "659d52ba2deb9564771d98c7",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "OrganisationResponsibleForCase",
+            "label": "responsible for",
+            "inverseLabel": "responsibility of",
+            "idConceptFrom": "66191b2bae822d377fe42a67",
+            "idConceptTo": "661a5167ae822d377fe43f00",
+            "status": "in use",
+            "seq": 114,
+            "_id": "661a53b0ae822d377fe447b5",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Responsible Organisation",
+                "description": "An organisation who is made responsible for a CASE.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657834040d8f43a6ba086b4e"
+                    }
+                ],
+                "status": "in use",
+                "seq": 60,
+                "_id": "66191b2bae822d377fe42a67",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Case",
+                "description": "A container for information established to manage one or more NEEDs for a PERSON or HOUSEHOLD, through which events, evidence, activities, and decisions are recorded and tracked over time in order to achieve an intended OUTCOME.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657832790d8f43a6ba086a2b"
+                    }
+                ],
+                "status": "in use",
+                "seq": 98,
+                "_id": "661a5167ae822d377fe43f00",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-01-26T11:20:24.403Z",
+                "notes": "",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "OrganisationMakesAssessment",
+            "label": "makes",
+            "inverseLabel": "made by",
+            "idConceptFrom": "66191b2bae822d377fe42a67",
+            "idConceptTo": "6619097fae822d377fe41afb",
+            "status": "in use",
+            "seq": 77,
+            "_id": "661a6418ae822d377fe46da4",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Responsible Organisation",
+                "description": "An organisation who is made responsible for a CASE.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657834040d8f43a6ba086b4e"
+                    }
+                ],
+                "status": "in use",
+                "seq": 60,
+                "_id": "66191b2bae822d377fe42a67",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Assessment",
+                "description": "An understanding of NEEDs and circumstances.",
+                "notes": "An ASSESSMENT is the result of capturing new information, by direct contact, and/or from information held by other organisations and professionals.",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 43,
+                "_id": "6619097fae822d377fe41afb",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "OrgamnisationMakesReferral",
+            "label": "makes",
+            "inverseLabel": "by",
+            "idConceptFrom": "66191b2bae822d377fe42a67",
+            "idConceptTo": "669e2520802c88db048ae265",
+            "status": "in use",
+            "seq": 200,
+            "_id": "6977529034ca99d683eac99d",
+            "createdAt": "2026-01-26T11:40:00.749Z",
+            "updatedAt": "2026-01-26T11:40:00.749Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Responsible Organisation",
+                "description": "An organisation who is made responsible for a CASE.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657834040d8f43a6ba086b4e"
+                    }
+                ],
+                "status": "in use",
+                "seq": 60,
+                "_id": "66191b2bae822d377fe42a67",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Referral",
+                "description": "A decision to direct a NEED to a support SERVICE.",
+                "notes": "A RESPONSIBLE ORGANISATION may refer a NEED directly to a partner Support SERVICE, or make recommendations about other relevant SERVICEs.",
+                "proposals": "Introduced 22/07/2024",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 64,
+                "_id": "669e2520802c88db048ae265",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "ActionPerformedByOrganisation",
+            "label": "performed by",
+            "inverseLabel": "performs",
+            "idConceptFrom": "66191483ae822d377fe420dc",
+            "idConceptTo": "6619181aae822d377fe423be",
+            "status": "in use",
+            "seq": 109,
+            "_id": "661a491aae822d377fe42ddf",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Action",
+                "description": "An action that has been carried out as a part of responding to a NEED.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657832eb0d8f43a6ba086a6d"
+                    }
+                ],
+                "seq": 52,
+                "_id": "66191483ae822d377fe420dc",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Delivery Organisation",
+                "description": "A service provider who delivers actions that respond to a NEED.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657834040d8f43a6ba086b4e"
+                    }
+                ],
+                "status": "in use",
+                "seq": 54,
+                "_id": "6619181aae822d377fe423be",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "serves",
+            "label": "serves",
+            "inverseLabel": "served by",
+            "idConceptFrom": "6619181aae822d377fe423be",
+            "idConceptTo": "657834430d8f43a6ba086ba0",
+            "status": "deprecated",
+            "seq": 115,
+            "_id": "661a57a2ae822d377fe44f0a",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Delivery Organisation",
+                "description": "A service provider who delivers actions that respond to a NEED.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657834040d8f43a6ba086b4e"
+                    }
+                ],
+                "status": "in use",
+                "seq": 54,
+                "_id": "6619181aae822d377fe423be",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Place",
+                "description": "A geographic or virtual part of space.",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 23,
+                "_id": "657834430d8f43a6ba086ba0",
+                "createdAt": "2025-04-07T15:01:35.164Z",
+                "updatedAt": "2025-04-07T15:01:35.164Z",
+                "ConceptModel": {
+                    "_id": "64ff193fe3250c7e6f357cc5",
+                    "name": "Smart City Concept Model",
+                    "description": "[ISO/IEC 30182:2017](https://www.iso.org/standard/53302.html \"ISO/IEC 30182:2017\") - see [www.smartcityconceptmodel.com](http://localhost:3040/www.smartcityconceptmodel.com)",
+                    "prefix": "sccm",
+                    "idUser": 5,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2023-09-11T13:42:23.385Z",
+                    "updatedAt": "2026-01-21T16:16:47.312Z",
+                    "__v": 0,
+                    "namespace": "http://data.smartcityconceptmodel.com/model/"
+                }
+            }
+        },
+        {
+            "name": "OrganisationDeterminesPlan",
+            "label": "determines",
+            "inverseLabel": "determined by",
+            "idConceptFrom": "6619181aae822d377fe423be",
+            "idConceptTo": "66191a58ae822d377fe42765",
+            "status": "in use",
+            "seq": 75,
+            "_id": "661a60e5ae822d377fe468f5",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Delivery Organisation",
+                "description": "A service provider who delivers actions that respond to a NEED.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657834040d8f43a6ba086b4e"
+                    }
+                ],
+                "status": "in use",
+                "seq": 54,
+                "_id": "6619181aae822d377fe423be",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Plan",
+                "description": "A set of planned actions designed to respond to a NEED over a period.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657834620d8f43a6ba086bcc"
+                    }
+                ],
+                "status": "in use",
+                "seq": 58,
+                "_id": "66191a58ae822d377fe42765",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "OrganisationProvidesService",
+            "label": "provides",
+            "inverseLabel": "provided by",
+            "idConceptFrom": "6619181aae822d377fe423be",
+            "idConceptTo": "661909e5ae822d377fe41b1d",
+            "status": "in use",
+            "seq": 86,
+            "_id": "661a9cdeae822d377fe49082",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Delivery Organisation",
+                "description": "A service provider who delivers actions that respond to a NEED.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657834040d8f43a6ba086b4e"
+                    }
+                ],
+                "status": "in use",
+                "seq": 54,
+                "_id": "6619181aae822d377fe423be",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Service",
+                "description": "The ability for a Delivery Organisation to carry out one or more predetermined methods designed to deliver an OUTCOME.",
+                "notes": "Examples of SERVICE include\n\n* Benefits Review\n* Counselling",
+                "proposals": "",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 44,
+                "_id": "661909e5ae822d377fe41b1d",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "OrganisationServesPlace",
+            "label": "serves",
+            "inverseLabel": "served by",
+            "idConceptFrom": "6619181aae822d377fe423be",
+            "idConceptTo": "663750f1414aa327d3d3d69d",
+            "status": "in use",
+            "seq": 99,
+            "_id": "663751ff414aa327d3d3dc82",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Delivery Organisation",
+                "description": "A service provider who delivers actions that respond to a NEED.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657834040d8f43a6ba086b4e"
+                    }
+                ],
+                "status": "in use",
+                "seq": 54,
+                "_id": "6619181aae822d377fe423be",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Place",
+                "description": "A geographic area.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657834430d8f43a6ba086ba0"
+                    }
+                ],
+                "status": "in use",
+                "seq": 99,
+                "_id": "663750f1414aa327d3d3d69d",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-11-12T17:09:21.053Z",
+                "notes": "This should be a recognised geospatial definition with an identifier.",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        }
+    ],
+    "Revisions": [],
+    "LogicalModel": {
+        "_id": "6631f774414aa327d3d36fe9",
+        "name": "SAVVI Logical Model",
+        "prefix": "savviL",
+        "idUser": 1,
+        "status": "published",
+        "seq": 1,
+        "createdAt": "2024-05-01T08:04:04.933Z",
+        "updatedAt": "2026-03-11T08:27:17.133Z",
+        "__v": 0,
+        "namespace": "http://def.savviuk.org/logical#",
+        "id": "6631f774414aa327d3d36fe9",
+        "uri": "http://def.digitalservicedesigner.com/logicalmodel/1",
+        "Owner": {
+            "id": 1,
+            "username": "savvi",
+            "organisation": "SAVVI Team",
+            "uriOrganisation": "http://id.savviuk.org/organisations/savvi"
+        },
+        "Version": {
+            "_id": "69c419239f84c55e298e9861",
+            "idAbout": "6631f774414aa327d3d36fe9",
+            "name": "1.0.1 - Baseline",
+            "description": "For publication by the Government Digital Service as the baseline for the Vulnerability Working Group to continue to test and develop.\n\nimproved definition of 'Extent' in the Place entity.",
+            "type": "logicalmodel",
+            "idUser": 1,
+            "seq": 59,
+            "createdAt": "2026-03-25T17:19:31.261Z",
+            "updatedAt": "2026-03-25T17:19:31.261Z",
+            "__v": 0
+        }
+    }
+}

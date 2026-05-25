@@ -1,0 +1,34 @@
+digraph  { 
+        graph [overlap=false splines=true nodesep=0.6 ranksep=0.8]
+        node [color=black fillcolor=wheat fontname=Arial fontsize=7]
+        edge [fontname=Arial fontsize=7 labelfontname=Arial labelfontsize=7 labeldistance=1.5]
+    
+        
+        entity_6637541e414aa327d3d3e927 [ label=<<table border='0' cellborder='1' cellspacing='0'>
+                <tr>
+                    <td colspan='3' bgcolor='wheat'> Place</td></tr>
+                <tr><td bgcolor='wheat'>Attribute</td><td bgcolor='wheat'>Data Type</td><td bgcolor='wheat'>Occurs</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Name</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_663754ba414aa327d3d3eb58' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Extent</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_663754ba414aa327d3d3eb59' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Identifier</td><td align='left' balign='left' valign='top'>Identifier</td><td PORT='attribute_663754ba414aa327d3d3eb5a' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, URL="entity_6637541e414aa327d3d3e927"]; 
+        entity_6637541e414aa327d3d3e927_structure_66320049414aa327d3d37720 [ label=<<table border='0' cellborder='1' cellspacing='0'>
+            <tr>
+                <td colspan='3' bgcolor='grey'> Identifier</td>
+            </tr>
+            <tr>
+                <td bgcolor='grey'>Attribute</td><td bgcolor='grey'>Data Type</td><td bgcolor='grey'>Occurs</td>
+            </tr>
+                        <tr><td align='left' balign='left' valign='top'>Scheme</td><td align='left' balign='left' valign='top'>lookup</td><td PORT='attribute_663200e5414aa327d3d3773b' align='left' balign='left' valign='top'>once</td></tr>
+                        <tr><td align='left' balign='left' valign='top'>Reference</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_663200e5414aa327d3d3773c' align='left' balign='left' valign='top'>once</td></tr>
+                        <tr><td align='left' balign='left' valign='top'>Pseudonymised?</td><td align='left' balign='left' valign='top'>yes/no</td><td PORT='attribute_663200e5414aa327d3d3773d' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, fillcolor="grey", URL="structure_66320049414aa327d3d37720"]; 
+        concept_6619181aae822d377fe423be [ label="Delivery
+Organisation", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_6619181aae822d377fe423be"]; 
+        concept_66191accae822d377fe428e5 [ label="Residence", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_66191accae822d377fe428e5"]; 
+        concept_66190593ae822d377fe41a4c [ label="Metric", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_66190593ae822d377fe41a4c"]; 
+        entity_6637541e414aa327d3d3e927:attribute_663754ba414aa327d3d3eb5a -> entity_6637541e414aa327d3d3e927_structure_66320049414aa327d3d37720 [style="solid"  arrowhead=none arrowtail=none];
+        concept_6619181aae822d377fe423be -> entity_6637541e414aa327d3d3e927 [style="solid" xlabel="serves\l" ];
+        concept_66191accae822d377fe428e5 -> entity_6637541e414aa327d3d3e927 [style="solid" xlabel="contained in\l" ];
+        concept_66190593ae822d377fe41a4c -> entity_6637541e414aa327d3d3e927 [style="solid" xlabel="about\l" ];}
+        

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Place</title>
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <nav aria-label="Breadcrumb" id="breadcrumb" hidden></nav>
+  <main class="page-content" id="main-content">
+    <h1 id="place">Place</h1>
+<p>Can mean</p>
+<ul>
+<li>a one-of polygon</li>
+<li>a street</li>
+<li>a neighbourhood</li>
+<li>an existing statistical or administrative geography</li>
+</ul>
+<h2 id="implements-concepts-from-savvi-concept-model">Implements Concepts from SAVVI Concept Model</h2>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Place</td>
+<td>A geographic area.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="../../entities/6637541e414aa327d3d3e927/image.svg" alt="Place" /></p>
+<h2 id="attributes">Attributes</h2>
+<table>
+<thead>
+<tr>
+<th>Attribute</th>
+<th>Description</th>
+<th>Data type /<br>Structure /<br>Enumeration</th>
+<th>Occurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Name</td>
+<td>The name of the Place</td>
+<td>line</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Extent</td>
+<td>A geographic shape expressed using an established data standard such as  * the OGC Well-Known Text (WKT) geometry format (<code>POLYGON</code>). * GeoJSON</td>
+<td>line</td>
+<td>once</td>
+</tr>
+<tr>
+<td>Identifier</td>
+<td></td>
+<td><a href="../../structures/66320049414aa327d3d37720/index.html">Identifier</a></td>
+<td>once</td>
+</tr>
+</tbody>
+</table>
+<h2 id="relationships">Relationships</h2>
+<ul>
+<li><a href="../../relationships/663760d2414aa327d3d3ff0a/index.html">Residence contained in Place</a> ← <a href="../../entities/66320883414aa327d3d37e53/index.html">Residence</a></li>
+</ul>
+  </main>
+  <script>(function(){
+  var K='dsd_trail',pid="entities/6637541e414aa327d3d3e927",ptitle="Place",phref="entities/6637541e414aa327d3d3e927/index.html";
+  var rootPfx="../../";
+  function h(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  var nav=document.getElementById('breadcrumb');
+  var trail=[];
+  try{trail=JSON.parse(sessionStorage.getItem(K)||'[]');}catch(e){}
+  var idx=-1;
+  for(var i=0;i<trail.length;i++){if(trail[i].id===pid){idx=i;break;}}
+  if(idx>=0){trail=trail.slice(0,idx+1);}
+  else{trail.push({id:pid,href:phref,title:ptitle});}
+  sessionStorage.setItem(K,JSON.stringify(trail));
+  if(!nav)return;
+  var ht="SAVVI Logical Model";
+  var c='<ol><li><a href="'+rootPfx+'index.html">'+h(ht)+'</a></li>';
+  for(var j=0;j<trail.length-1;j++){c+='<li><a href="'+rootPfx+h(trail[j].href)+'">'+h(trail[j].title)+'</a></li>';}
+  c+='<li><span aria-current="page">'+h(ptitle)+'</span></li></ol>';
+  nav.innerHTML=c;
+  nav.removeAttribute('hidden');
+})();</script>
+</body>
+</html>

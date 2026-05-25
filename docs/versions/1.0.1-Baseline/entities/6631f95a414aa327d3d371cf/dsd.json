@@ -1,0 +1,1084 @@
+{
+    "name": "Person",
+    "proposals": "",
+    "Concepts": [
+        {
+            "idConcept": "661919ffae822d377fe42480",
+            "_id": "6631f95a414aa327d3d371d0",
+            "Concept": {
+                "name": "Person",
+                "description": "An Individual who may be vulnerable.",
+                "proposals": "",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "6578341b0d8f43a6ba086b76"
+                    }
+                ],
+                "status": "in use",
+                "seq": 97,
+                "_id": "661919ffae822d377fe42480",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        }
+    ],
+    "Attributes": [
+        {
+            "name": "Name",
+            "description": "The official name of a person.",
+            "type": "structure",
+            "idStructure": "6631fb90414aa327d3d372b2",
+            "occurs": "once",
+            "_id": "6631f95a414aa327d3d371d1",
+            "Structure": {
+                "name": "Person Name",
+                "Attributes": [
+                    {
+                        "name": "Title",
+                        "dataType": "line",
+                        "occurs": "once",
+                        "_id": "6631fcca414aa327d3d372bc"
+                    },
+                    {
+                        "name": "Family Name",
+                        "dataType": "line",
+                        "occurs": "once",
+                        "_id": "6631fcca414aa327d3d372bd"
+                    },
+                    {
+                        "name": "Given Name",
+                        "dataType": "line",
+                        "occurs": "many",
+                        "_id": "6631fcca414aa327d3d372be"
+                    },
+                    {
+                        "name": "Unstructured Name",
+                        "description": "A rendition of the name that does not attempt to indicate meaning of the parts in the name. e.g. Mr Bert Smith.",
+                        "dataType": "line",
+                        "occurs": "once",
+                        "_id": "6631fcca414aa327d3d372bf"
+                    }
+                ],
+                "status": "in use",
+                "_id": "6631fb90414aa327d3d372b2",
+                "createdAt": "2025-04-07T15:36:39.330Z",
+                "updatedAt": "2025-04-07T15:36:39.330Z",
+                "DataDictionary": {
+                    "_id": "6631fa5d414aa327d3d372aa",
+                    "name": "SAVVI Dictionary",
+                    "prefix": "savviD",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2024-05-01T08:16:29.391Z",
+                    "updatedAt": "2026-03-11T08:26:13.047Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/dictionary#"
+                }
+            }
+        },
+        {
+            "name": "BirthDate",
+            "description": "The date that a person was born.",
+            "type": "structure",
+            "idStructure": "6631fecd414aa327d3d373db",
+            "occurs": "once",
+            "_id": "6631f95a414aa327d3d371d2",
+            "Structure": {
+                "name": "Birth Date",
+                "description": "The date that a Person was born.",
+                "Attributes": [
+                    {
+                        "name": "Date",
+                        "dataType": "date",
+                        "occurs": "once",
+                        "_id": "6631feea414aa327d3d373ee"
+                    },
+                    {
+                        "name": "Estimated",
+                        "description": "To indicate that the date is an estimate.  If false, or absent, then the date is not at estimate.",
+                        "type": "data type",
+                        "dataType": "yes/no",
+                        "occurs": "once",
+                        "required": "no",
+                        "_id": "66ea9262c4a94b12e877fc94"
+                    }
+                ],
+                "status": "in use",
+                "_id": "6631fecd414aa327d3d373db",
+                "createdAt": "2025-04-07T15:36:39.330Z",
+                "updatedAt": "2025-04-07T15:36:39.330Z",
+                "DataDictionary": {
+                    "_id": "6631fa5d414aa327d3d372aa",
+                    "name": "SAVVI Dictionary",
+                    "prefix": "savviD",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2024-05-01T08:16:29.391Z",
+                    "updatedAt": "2026-03-11T08:26:13.047Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/dictionary#"
+                }
+            }
+        },
+        {
+            "name": "RegisteredSex",
+            "description": "The sex recorded for a person in an official civil registration or legal record, such as the sex recorded at birth.",
+            "type": "data type",
+            "dataType": "lookup",
+            "idTerminology": "68823993b6f61b177e321be9",
+            "occurs": "once",
+            "required": "no",
+            "_id": "69a98b9bf751de507cda89ae",
+            "Terminology": {
+                "_id": "68823993b6f61b177e321be9",
+                "name": "Genders",
+                "description": "Derived from [Codesystem-administrative-gender - FHIR v5.0.0](http://hl7.org/fhir/codesystem-administrative-gender.html)",
+                "idStructure": null,
+                "status": "in use",
+                "Terms": [
+                    {
+                        "_id": "68823993b6f61b177e321bea",
+                        "term": "male"
+                    },
+                    {
+                        "_id": "68823993b6f61b177e321beb",
+                        "term": "female"
+                    },
+                    {
+                        "_id": "68823993b6f61b177e321bec",
+                        "term": "other",
+                        "description": "The administrative gender is a value other than male/female/unknown."
+                    },
+                    {
+                        "_id": "68823993b6f61b177e321bed",
+                        "term": "unknown",
+                        "description": "A proper value is applicable, but not known. Usage Notes: This means the actual value is not known."
+                    }
+                ],
+                "createdAt": "2025-07-24T13:48:03.470Z",
+                "updatedAt": "2026-01-21T14:33:31.772Z",
+                "namespace": "http://def.savviuk.org/dictionary/genders#",
+                "prefix": "genders",
+                "DataDictionary": {
+                    "_id": "6631fa5d414aa327d3d372aa",
+                    "name": "SAVVI Dictionary",
+                    "prefix": "savviD",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2024-05-01T08:16:29.391Z",
+                    "updatedAt": "2026-03-11T08:26:13.047Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/dictionary#"
+                }
+            }
+        },
+        {
+            "name": "Gender",
+            "description": "A social category for the sex that a person self-presents as.",
+            "type": "data type",
+            "dataType": "lookup",
+            "idStructure": "6631ff4b414aa327d3d374ff",
+            "idTerminology": "68823993b6f61b177e321be9",
+            "occurs": "once",
+            "required": "no",
+            "_id": "6631f95a414aa327d3d371d3",
+            "Terminology": {
+                "_id": "68823993b6f61b177e321be9",
+                "name": "Genders",
+                "description": "Derived from [Codesystem-administrative-gender - FHIR v5.0.0](http://hl7.org/fhir/codesystem-administrative-gender.html)",
+                "idStructure": null,
+                "status": "in use",
+                "Terms": [
+                    {
+                        "_id": "68823993b6f61b177e321bea",
+                        "term": "male"
+                    },
+                    {
+                        "_id": "68823993b6f61b177e321beb",
+                        "term": "female"
+                    },
+                    {
+                        "_id": "68823993b6f61b177e321bec",
+                        "term": "other",
+                        "description": "The administrative gender is a value other than male/female/unknown."
+                    },
+                    {
+                        "_id": "68823993b6f61b177e321bed",
+                        "term": "unknown",
+                        "description": "A proper value is applicable, but not known. Usage Notes: This means the actual value is not known."
+                    }
+                ],
+                "createdAt": "2025-07-24T13:48:03.470Z",
+                "updatedAt": "2026-01-21T14:33:31.772Z",
+                "namespace": "http://def.savviuk.org/dictionary/genders#",
+                "prefix": "genders",
+                "DataDictionary": {
+                    "_id": "6631fa5d414aa327d3d372aa",
+                    "name": "SAVVI Dictionary",
+                    "prefix": "savviD",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2024-05-01T08:16:29.391Z",
+                    "updatedAt": "2026-03-11T08:26:13.047Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/dictionary#"
+                }
+            },
+            "Structure": {
+                "name": "Gender",
+                "proposals": "",
+                "Attributes": [
+                    {
+                        "name": "Code",
+                        "type": "data type",
+                        "dataType": "lookup",
+                        "idTerminology": "68823993b6f61b177e321be9",
+                        "occurs": "once",
+                        "required": "no",
+                        "_id": "6631ff7a414aa327d3d37516",
+                        "Terminology": {
+                            "_id": "68823993b6f61b177e321be9",
+                            "name": "Genders",
+                            "description": "Derived from [Codesystem-administrative-gender - FHIR v5.0.0](http://hl7.org/fhir/codesystem-administrative-gender.html)",
+                            "idStructure": null,
+                            "status": "in use",
+                            "Terms": [
+                                {
+                                    "_id": "68823993b6f61b177e321bea",
+                                    "term": "male"
+                                },
+                                {
+                                    "_id": "68823993b6f61b177e321beb",
+                                    "term": "female"
+                                },
+                                {
+                                    "_id": "68823993b6f61b177e321bec",
+                                    "term": "other",
+                                    "description": "The administrative gender is a value other than male/female/unknown."
+                                },
+                                {
+                                    "_id": "68823993b6f61b177e321bed",
+                                    "term": "unknown",
+                                    "description": "A proper value is applicable, but not known. Usage Notes: This means the actual value is not known."
+                                }
+                            ],
+                            "createdAt": "2025-07-24T13:48:03.470Z",
+                            "updatedAt": "2026-01-21T14:33:31.772Z",
+                            "namespace": "http://def.savviuk.org/dictionary/genders#",
+                            "prefix": "genders",
+                            "DataDictionary": {
+                                "_id": "6631fa5d414aa327d3d372aa",
+                                "name": "SAVVI Dictionary",
+                                "prefix": "savviD",
+                                "idUser": 1,
+                                "status": "published",
+                                "seq": 1,
+                                "createdAt": "2024-05-01T08:16:29.391Z",
+                                "updatedAt": "2026-03-11T08:26:13.047Z",
+                                "__v": 0,
+                                "namespace": "http://def.savviuk.org/dictionary#"
+                            }
+                        }
+                    }
+                ],
+                "status": "in use",
+                "_id": "6631ff4b414aa327d3d374ff",
+                "createdAt": "2025-04-07T15:36:39.330Z",
+                "updatedAt": "2025-07-24T13:50:16.881Z",
+                "DataDictionary": {
+                    "_id": "6631fa5d414aa327d3d372aa",
+                    "name": "SAVVI Dictionary",
+                    "prefix": "savviD",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2024-05-01T08:16:29.391Z",
+                    "updatedAt": "2026-03-11T08:26:13.047Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/dictionary#"
+                }
+            }
+        },
+        {
+            "name": "Identifier",
+            "description": "References by which a person is known, in various schemes. e.g. NiNo, Health\nNumber, a local reference.",
+            "type": "structure",
+            "idStructure": "66320049414aa327d3d37720",
+            "occurs": "many",
+            "_id": "6631f95a414aa327d3d371d4",
+            "Structure": {
+                "name": "Identifier",
+                "Attributes": [
+                    {
+                        "name": "Scheme",
+                        "description": "The name of a controlled set of identifiers.",
+                        "dataType": "lookup",
+                        "occurs": "once",
+                        "_id": "663200e5414aa327d3d3773b"
+                    },
+                    {
+                        "name": "Reference",
+                        "description": "A reference to uniquely identify a thing",
+                        "dataType": "line",
+                        "occurs": "once",
+                        "required": "yes",
+                        "_id": "663200e5414aa327d3d3773c"
+                    },
+                    {
+                        "name": "Pseudonymised?",
+                        "description": "To indicate that the reference is pseudonymised",
+                        "dataType": "yes/no",
+                        "occurs": "once",
+                        "_id": "663200e5414aa327d3d3773d"
+                    }
+                ],
+                "status": "in use",
+                "_id": "66320049414aa327d3d37720",
+                "createdAt": "2025-04-07T15:36:39.330Z",
+                "updatedAt": "2026-03-09T17:06:30.486Z",
+                "DataDictionary": {
+                    "_id": "6631fa5d414aa327d3d372aa",
+                    "name": "SAVVI Dictionary",
+                    "prefix": "savviD",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2024-05-01T08:16:29.391Z",
+                    "updatedAt": "2026-03-11T08:26:13.047Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/dictionary#"
+                }
+            }
+        },
+        {
+            "name": "PreviousName",
+            "description": "Names that a person has previously been known as.",
+            "type": "structure",
+            "idStructure": "6631fb90414aa327d3d372b2",
+            "occurs": "many",
+            "required": "no",
+            "_id": "66ea9162c4a94b12e877fbe5",
+            "Structure": {
+                "name": "Person Name",
+                "Attributes": [
+                    {
+                        "name": "Title",
+                        "dataType": "line",
+                        "occurs": "once",
+                        "_id": "6631fcca414aa327d3d372bc"
+                    },
+                    {
+                        "name": "Family Name",
+                        "dataType": "line",
+                        "occurs": "once",
+                        "_id": "6631fcca414aa327d3d372bd"
+                    },
+                    {
+                        "name": "Given Name",
+                        "dataType": "line",
+                        "occurs": "many",
+                        "_id": "6631fcca414aa327d3d372be"
+                    },
+                    {
+                        "name": "Unstructured Name",
+                        "description": "A rendition of the name that does not attempt to indicate meaning of the parts in the name. e.g. Mr Bert Smith.",
+                        "dataType": "line",
+                        "occurs": "once",
+                        "_id": "6631fcca414aa327d3d372bf"
+                    }
+                ],
+                "status": "in use",
+                "_id": "6631fb90414aa327d3d372b2",
+                "createdAt": "2025-04-07T15:36:39.330Z",
+                "updatedAt": "2025-04-07T15:36:39.330Z",
+                "DataDictionary": {
+                    "_id": "6631fa5d414aa327d3d372aa",
+                    "name": "SAVVI Dictionary",
+                    "prefix": "savviD",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2024-05-01T08:16:29.391Z",
+                    "updatedAt": "2026-03-11T08:26:13.047Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/dictionary#"
+                }
+            }
+        },
+        {
+            "name": "Alias",
+            "description": "An assumed or additional name that a Person sometimes uses, or a shortened diminutive version of a name, e.g. Betty, Smithy, by which a Person is generally known by family and friends, or to a Service.",
+            "type": "data type",
+            "dataType": "line",
+            "occurs": "many",
+            "_id": "6783b2c9bd425fc54db0b95c"
+        }
+    ],
+    "status": "in use",
+    "seq": 18,
+    "_id": "6631f95a414aa327d3d371cf",
+    "createdAt": "2025-04-07T15:36:39.462Z",
+    "updatedAt": "2026-03-05T13:59:12.360Z",
+    "Links": [
+        {
+            "name": "RiskFactorDescribesPerson",
+            "label": "describes",
+            "inverseLabel": "described by",
+            "idConceptFrom": "66190885ae822d377fe41abd",
+            "idConceptTo": "661919ffae822d377fe42480",
+            "status": "in use",
+            "seq": 56,
+            "_id": "661a4bbdae822d377fe432c3",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Risk Factor",
+                "description": "A single fact about a Person or Household that can be combined with others to\ncategorise the risk of a VULNERABILITY , and predict NEEDs.",
+                "notes": "Examples of RISK FACTORs include\n\n* Lives Alone\n* has a Blue Badge\n* has Rent Arrears\n* Not Registered with a GP\n* No Adult in Household in Employment\nRISK FACTORs can also be ‘protective’ - that is, information that demonstrates that a risk is reduced, or is already being managed.\n\n  \nA RISK-FACTOR is a type of ATTRIBUTE so that it can be represented as a single fact about a Person or Household; preferably boolean but could have a single value that can be acted on in a Rules Engine.\n\n  \nATTRIBUTEs support data-minimisation so that only the necessary information is passed, using a precise definition.\n\n  \nATTRIBUTEs are also useful for other uses such as establishing eligibility for a Service.  ",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "66190f33ae822d377fe41ca5"
+                    }
+                ],
+                "status": "in use",
+                "seq": 94,
+                "_id": "66190885ae822d377fe41abd",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Person",
+                "description": "An Individual who may be vulnerable.",
+                "proposals": "",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "6578341b0d8f43a6ba086b76"
+                    }
+                ],
+                "status": "in use",
+                "seq": 97,
+                "_id": "661919ffae822d377fe42480",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "about",
+            "label": "about",
+            "inverseLabel": "subject of",
+            "idConceptFrom": "657832790d8f43a6ba086a2b",
+            "idConceptTo": "661919ffae822d377fe42480",
+            "status": "deprecated",
+            "seq": 111,
+            "_id": "661a503eae822d377fe43c16",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Case",
+                "description": "A container for information recording the history of EVENTS initiated by a SERVICE Demand.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657835230d8f43a6ba086cc6"
+                    }
+                ],
+                "status": "in use",
+                "seq": 69,
+                "_id": "657832790d8f43a6ba086a2b",
+                "createdAt": "2025-04-07T15:01:35.164Z",
+                "updatedAt": "2025-04-07T15:01:35.164Z",
+                "ConceptModel": {
+                    "_id": "64ff193fe3250c7e6f357cc5",
+                    "name": "Smart City Concept Model",
+                    "description": "[ISO/IEC 30182:2017](https://www.iso.org/standard/53302.html \"ISO/IEC 30182:2017\") - see [www.smartcityconceptmodel.com](http://localhost:3040/www.smartcityconceptmodel.com)",
+                    "prefix": "sccm",
+                    "idUser": 5,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2023-09-11T13:42:23.385Z",
+                    "updatedAt": "2026-01-21T16:16:47.312Z",
+                    "__v": 0,
+                    "namespace": "http://data.smartcityconceptmodel.com/model/"
+                }
+            },
+            "ConceptTo": {
+                "name": "Person",
+                "description": "An Individual who may be vulnerable.",
+                "proposals": "",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "6578341b0d8f43a6ba086b76"
+                    }
+                ],
+                "status": "in use",
+                "seq": 97,
+                "_id": "661919ffae822d377fe42480",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "about",
+            "label": "about",
+            "inverseLabel": "subject of",
+            "idConceptFrom": "661a5167ae822d377fe43f00",
+            "idConceptTo": "661919ffae822d377fe42480",
+            "status": "deprecated",
+            "seq": 112,
+            "_id": "661a51b3ae822d377fe442ae",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Case",
+                "description": "A container for information established to manage one or more NEEDs for a PERSON or HOUSEHOLD, through which events, evidence, activities, and decisions are recorded and tracked over time in order to achieve an intended OUTCOME.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657832790d8f43a6ba086a2b"
+                    }
+                ],
+                "status": "in use",
+                "seq": 98,
+                "_id": "661a5167ae822d377fe43f00",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-01-26T11:20:24.403Z",
+                "notes": "",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Person",
+                "description": "An Individual who may be vulnerable.",
+                "proposals": "",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "6578341b0d8f43a6ba086b76"
+                    }
+                ],
+                "status": "in use",
+                "seq": 97,
+                "_id": "661919ffae822d377fe42480",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "HouseholdComposedFromPerson",
+            "label": "composed from",
+            "inverseLabel": "part of",
+            "idConceptFrom": "66191893ae822d377fe423f1",
+            "idConceptTo": "661919ffae822d377fe42480",
+            "status": "in use",
+            "seq": 67,
+            "_id": "661a5b42ae822d377fe45349",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Household",
+                "description": "A collection of PERSONs who live together at the same RESIDENCE.",
+                "notes": "See definition [https://dictionary.cambridge.org/dictionary/english/household](https://dictionary.cambridge.org/dictionary/english/household)\n\nSome use cases may constrain this definition further, such as **...**\n\n**The** [**ONS definition**](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/articles/familiesandhouseholdsstatisticsexplained/2021-03-02)\n\nOne person living alone, or a group of people (not necessarily related) living at the same address who share cooking facilities and share a living room, sitting room or dining area.\n\n**The** [**Individualised Learner Record definition**](https://guidance.submit-learner-data.service.gov.uk/20-21/psm/article/definitions-used-for-household-data)\n\nA household is defined as a housekeeping unit or, operationally, as a social unit:\n\n* Having common arrangements;\n* Sharing household expenses or daily needs;\n* In a shared common residence.\n\nA household includes either one person living alone or a group of people, not necessarily related, living at the same address with common housekeeping, i.e. sharing at least one meal per day or sharing a living or sitting room.",
+                "proposals": "  \n  ",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 96,
+                "_id": "66191893ae822d377fe423f1",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Person",
+                "description": "An Individual who may be vulnerable.",
+                "proposals": "",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "6578341b0d8f43a6ba086b76"
+                    }
+                ],
+                "status": "in use",
+                "seq": 97,
+                "_id": "661919ffae822d377fe42480",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "NeedOfPerson",
+            "label": "of",
+            "inverseLabel": "has need",
+            "idConceptFrom": "661906c3ae822d377fe41a6f",
+            "idConceptTo": "661919ffae822d377fe42480",
+            "status": "in use",
+            "seq": 117,
+            "_id": "661a5d05ae822d377fe458a1",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Need",
+                "description": "An unmet requirement of a Person or Household that can be addressed.",
+                "notes": "Examples of NEEDs include\n\n* secure housing\n* managing debt\n* ensure take up of benefits\n* to be evacuated during a flood\nThe [Supporting Families programme](https://www.gov.uk/government/publications/supporting-families-programme-guidance-2022-to-2025/chapter-3-the-national-supporting-families-outcome-framework#getting-a-good-education) lists 34 NEEDs including\n\n* parenting support\n* support with their finances\n* achieve at least 90% school attendance",
+                "proposals": "",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 38,
+                "_id": "661906c3ae822d377fe41a6f",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Person",
+                "description": "An Individual who may be vulnerable.",
+                "proposals": "",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "6578341b0d8f43a6ba086b76"
+                    }
+                ],
+                "status": "in use",
+                "seq": 97,
+                "_id": "661919ffae822d377fe42480",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "VulnerabilityOfPerson",
+            "label": "of",
+            "inverseLabel": "has vulnerability",
+            "idConceptFrom": "659d51572deb9564771d98b7",
+            "idConceptTo": "661919ffae822d377fe42480",
+            "status": "in use",
+            "seq": 126,
+            "_id": "6628f714f29ec56d1b43f604",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Vulnerability",
+                "description": "The increased risk of a poor outcome.",
+                "notes": "VULNERABILITYs might include\n\n* becoming homeless\n* being unsafe during adverse weather such as a flood\n* children disadvantaged by poverty\nThe [Supporting Families programme](https://www.gov.uk/government/publications/supporting-families-programme-guidance-2022-to-2025/chapter-3-the-national-supporting-families-outcome-framework#getting-a-good-education) call these “Headline Outcomes”, with examples such as\n\n* getting a good education\n* children safe from abuse and exploitation",
+                "proposals": "",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 89,
+                "_id": "659d51572deb9564771d98b7",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Person",
+                "description": "An Individual who may be vulnerable.",
+                "proposals": "",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "6578341b0d8f43a6ba086b76"
+                    }
+                ],
+                "status": "in use",
+                "seq": 97,
+                "_id": "661919ffae822d377fe42480",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "PersonResidesAt",
+            "label": "resides at",
+            "inverseLabel": "residence of",
+            "idConceptFrom": "661919ffae822d377fe42480",
+            "idConceptTo": "66191accae822d377fe428e5",
+            "status": "in use",
+            "seq": 103,
+            "_id": "6734667b16d33080f7eccae8",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Person",
+                "description": "An Individual who may be vulnerable.",
+                "proposals": "",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "6578341b0d8f43a6ba086b76"
+                    }
+                ],
+                "status": "in use",
+                "seq": 97,
+                "_id": "661919ffae822d377fe42480",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Residence",
+                "description": "A home of a PERSON",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657832570d8f43a6ba086a19"
+                    }
+                ],
+                "status": "in use",
+                "seq": 59,
+                "_id": "66191accae822d377fe428e5",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        }
+    ],
+    "Revisions": [
+        {
+            "_id": "66ea8ef3c4a94b12e877f82d",
+            "idAbout": "6631f95a414aa327d3d371cf",
+            "description": "Proposal for Registered Sex",
+            "report": true,
+            "idUser": 1,
+            "seq": 2,
+            "createdAt": "2024-09-18T08:27:31.322Z",
+            "updatedAt": "2024-09-18T08:33:17.463Z",
+            "__v": 0
+        },
+        {
+            "_id": "66ea9162c4a94b12e877fb61",
+            "idAbout": "6631f95a414aa327d3d371cf",
+            "description": "Add PreviousName",
+            "report": true,
+            "idUser": 1,
+            "seq": 4,
+            "createdAt": "2024-09-18T08:37:54.650Z",
+            "updatedAt": "2024-09-18T08:37:54.650Z",
+            "__v": 0
+        },
+        {
+            "_id": "6783b2c9bd425fc54db0b8d7",
+            "idAbout": "6631f95a414aa327d3d371cf",
+            "description": "Moved Alias out of the Name structure, so that it is now a core attribute of Person",
+            "report": true,
+            "idUser": 1,
+            "seq": 65,
+            "createdAt": "2025-01-12T12:17:13.861Z",
+            "updatedAt": "2025-01-12T12:17:13.861Z",
+            "__v": 0
+        },
+        {
+            "_id": "678b8b54bd425fc54db0bb35",
+            "idAbout": "6631f95a414aa327d3d371cf",
+            "report": true,
+            "idUser": 1,
+            "seq": 67,
+            "createdAt": "2025-01-18T11:07:01.009Z",
+            "updatedAt": "2025-01-18T11:07:01.009Z",
+            "__v": 0
+        },
+        {
+            "_id": "678b8c68bd425fc54db0bdb1",
+            "idAbout": "6631f95a414aa327d3d371cf",
+            "report": true,
+            "idUser": 1,
+            "seq": 68,
+            "createdAt": "2025-01-18T11:11:36.114Z",
+            "updatedAt": "2025-01-18T11:11:36.114Z",
+            "__v": 0
+        },
+        {
+            "_id": "69a98b9bf751de507cda8928",
+            "idAbout": "6631f95a414aa327d3d371cf",
+            "description": "Added Registered Sex",
+            "report": true,
+            "idUser": 1,
+            "seq": 754,
+            "createdAt": "2026-03-05T13:56:43.490Z",
+            "updatedAt": "2026-03-05T13:56:43.490Z",
+            "__v": 0
+        },
+        {
+            "_id": "69a98c30f751de507cda8fc4",
+            "idAbout": "6631f95a414aa327d3d371cf",
+            "report": true,
+            "idUser": 1,
+            "seq": 755,
+            "createdAt": "2026-03-05T13:59:12.346Z",
+            "updatedAt": "2026-03-05T13:59:12.346Z",
+            "__v": 0
+        }
+    ],
+    "LogicalModel": {
+        "_id": "6631f774414aa327d3d36fe9",
+        "name": "SAVVI Logical Model",
+        "prefix": "savviL",
+        "idUser": 1,
+        "status": "published",
+        "seq": 1,
+        "createdAt": "2024-05-01T08:04:04.933Z",
+        "updatedAt": "2026-03-11T08:27:17.133Z",
+        "__v": 0,
+        "namespace": "http://def.savviuk.org/logical#",
+        "id": "6631f774414aa327d3d36fe9",
+        "uri": "http://def.digitalservicedesigner.com/logicalmodel/1",
+        "Owner": {
+            "id": 1,
+            "username": "savvi",
+            "organisation": "SAVVI Team",
+            "uriOrganisation": "http://id.savviuk.org/organisations/savvi"
+        },
+        "Version": {
+            "_id": "69c419239f84c55e298e9861",
+            "idAbout": "6631f774414aa327d3d36fe9",
+            "name": "1.0.1 - Baseline",
+            "description": "For publication by the Government Digital Service as the baseline for the Vulnerability Working Group to continue to test and develop.\n\nimproved definition of 'Extent' in the Place entity.",
+            "type": "logicalmodel",
+            "idUser": 1,
+            "seq": 59,
+            "createdAt": "2026-03-25T17:19:31.261Z",
+            "updatedAt": "2026-03-25T17:19:31.261Z",
+            "__v": 0
+        }
+    }
+}

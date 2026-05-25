@@ -1,0 +1,45 @@
+digraph  { 
+        graph [overlap=false splines=true nodesep=0.6 ranksep=0.8]
+        node [color=black fillcolor=wheat fontname=Arial fontsize=7]
+        edge [fontname=Arial fontsize=7 labelfontname=Arial labelfontsize=7 labeldistance=1.5]
+    
+        
+        entity_66324545414aa327d3d38a4a [ label=<<table border='0' cellborder='1' cellspacing='0'>
+                <tr>
+                    <td colspan='3' bgcolor='wheat'> Vulnerability</td></tr>
+                <tr><td bgcolor='wheat'>Attribute</td><td bgcolor='wheat'>Data Type</td><td bgcolor='wheat'>Occurs</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Type</td><td align='left' balign='left' valign='top'>Type</td><td PORT='attribute_66324583414aa327d3d38b5e' align='left' balign='left' valign='top'>once</td></tr>
+                <tr><td align='left' balign='left' valign='top'>Risk Category</td><td align='left' balign='left' valign='top'>Type</td><td PORT='attribute_663245c3414aa327d3d38cab' align='left' balign='left' valign='top'>many</td></tr>
+        </table>>, shape=plaintext, URL="entity_66324545414aa327d3d38a4a"]; 
+        entity_66324545414aa327d3d38a4a_structure_6632051e414aa327d3d37b8e [ label=<<table border='0' cellborder='1' cellspacing='0'>
+            <tr>
+                <td colspan='3' bgcolor='grey'> Type</td>
+            </tr>
+            <tr>
+                <td bgcolor='grey'>Attribute</td><td bgcolor='grey'>Data Type</td><td bgcolor='grey'>Occurs</td>
+            </tr>
+                        <tr><td align='left' balign='left' valign='top'>Scheme</td><td align='left' balign='left' valign='top'>lookup</td><td PORT='attribute_663205a1414aa327d3d37bc1' align='left' balign='left' valign='top'>once</td></tr>
+                        <tr><td align='left' balign='left' valign='top'>Term</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_663205a1414aa327d3d37bc2' align='left' balign='left' valign='top'>once</td></tr>
+                        <tr><td align='left' balign='left' valign='top'>URI</td><td align='left' balign='left' valign='top'>line</td><td PORT='attribute_663205a1414aa327d3d37bc3' align='left' balign='left' valign='top'>once</td></tr>
+        </table>>, shape=plaintext, fillcolor="grey", URL="structure_6632051e414aa327d3d37b8e"]; 
+        concept_659d52ba2deb9564771d98c7 [ label="Purpose", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_659d52ba2deb9564771d98c7"]; 
+        concept_661906c3ae822d377fe41a6f [ label="Need", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_661906c3ae822d377fe41a6f"]; 
+        concept_66190593ae822d377fe41a4c [ label="Metric", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_66190593ae822d377fe41a4c"]; 
+        concept_661908ddae822d377fe41adb [ label="Cohort", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_661908ddae822d377fe41adb"]; 
+        concept_661907c6ae822d377fe41aa1 [ label="Risk Model", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_661907c6ae822d377fe41aa1"]; 
+        concept_6619097fae822d377fe41afb [ label="Assessment", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_6619097fae822d377fe41afb"]; 
+        concept_661919ffae822d377fe42480 [ label="Person", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_661919ffae822d377fe42480"]; 
+        concept_66191893ae822d377fe423f1 [ label="Household", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_66191893ae822d377fe423f1"]; 
+        concept_661a5167ae822d377fe43f00 [ label="Case", shape=oval, height=0.8, width=1, style="filled,rounded", fillcolor="lightblue", URL="concept_661a5167ae822d377fe43f00"]; 
+        entity_66324545414aa327d3d38a4a:attribute_66324583414aa327d3d38b5e -> entity_66324545414aa327d3d38a4a_structure_6632051e414aa327d3d37b8e [style="solid"  arrowhead=none arrowtail=none];
+        entity_66324545414aa327d3d38a4a:attribute_663245c3414aa327d3d38cab -> entity_66324545414aa327d3d38a4a_structure_6632051e414aa327d3d37b8e [style="solid"  arrowhead=none arrowtail=none];
+        concept_659d52ba2deb9564771d98c7 -> entity_66324545414aa327d3d38a4a [style="solid" xlabel="gives remit for\l" ];
+        concept_661906c3ae822d377fe41a6f -> entity_66324545414aa327d3d38a4a [style="solid" xlabel="arises from\l" ];
+        concept_66190593ae822d377fe41a4c -> entity_66324545414aa327d3d38a4a [style="solid" xlabel="informs\l" ];
+        concept_661908ddae822d377fe41adb -> entity_66324545414aa327d3d38a4a [style="solid" xlabel="contains\l" ];
+        concept_661907c6ae822d377fe41aa1 -> entity_66324545414aa327d3d38a4a [style="solid" xlabel="predicts\l" ];
+        concept_6619097fae822d377fe41afb -> entity_66324545414aa327d3d38a4a [style="solid" xlabel="assesses risk\l" ];
+        entity_66324545414aa327d3d38a4a -> concept_661919ffae822d377fe42480 [style="solid" xlabel="of\l" ];
+        entity_66324545414aa327d3d38a4a -> concept_66191893ae822d377fe423f1 [style="solid" xlabel="of\l" ];
+        concept_661a5167ae822d377fe43f00 -> entity_66324545414aa327d3d38a4a [style="solid" xlabel="about\l" ];}
+        

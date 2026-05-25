@@ -1,0 +1,583 @@
+{
+    "name": "Household",
+    "Concepts": [
+        {
+            "idConcept": "66191893ae822d377fe423f1",
+            "_id": "663201f2414aa327d3d37a5a",
+            "Concept": {
+                "name": "Household",
+                "description": "A collection of PERSONs who live together at the same RESIDENCE.",
+                "notes": "See definition [https://dictionary.cambridge.org/dictionary/english/household](https://dictionary.cambridge.org/dictionary/english/household)\n\nSome use cases may constrain this definition further, such as **...**\n\n**The** [**ONS definition**](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/articles/familiesandhouseholdsstatisticsexplained/2021-03-02)\n\nOne person living alone, or a group of people (not necessarily related) living at the same address who share cooking facilities and share a living room, sitting room or dining area.\n\n**The** [**Individualised Learner Record definition**](https://guidance.submit-learner-data.service.gov.uk/20-21/psm/article/definitions-used-for-household-data)\n\nA household is defined as a housekeeping unit or, operationally, as a social unit:\n\n* Having common arrangements;\n* Sharing household expenses or daily needs;\n* In a shared common residence.\n\nA household includes either one person living alone or a group of people, not necessarily related, living at the same address with common housekeeping, i.e. sharing at least one meal per day or sharing a living or sitting room.",
+                "proposals": "  \n  ",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 96,
+                "_id": "66191893ae822d377fe423f1",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        }
+    ],
+    "Attributes": [
+        {
+            "name": "Identifier",
+            "type": "structure",
+            "idStructure": "66320049414aa327d3d37720",
+            "occurs": "many",
+            "_id": "663204bb414aa327d3d37b68",
+            "Structure": {
+                "name": "Identifier",
+                "Attributes": [
+                    {
+                        "name": "Scheme",
+                        "description": "The name of a controlled set of identifiers.",
+                        "dataType": "lookup",
+                        "occurs": "once",
+                        "_id": "663200e5414aa327d3d3773b"
+                    },
+                    {
+                        "name": "Reference",
+                        "description": "A reference to uniquely identify a thing",
+                        "dataType": "line",
+                        "occurs": "once",
+                        "required": "yes",
+                        "_id": "663200e5414aa327d3d3773c"
+                    },
+                    {
+                        "name": "Pseudonymised?",
+                        "description": "To indicate that the reference is pseudonymised",
+                        "dataType": "yes/no",
+                        "occurs": "once",
+                        "_id": "663200e5414aa327d3d3773d"
+                    }
+                ],
+                "status": "in use",
+                "_id": "66320049414aa327d3d37720",
+                "createdAt": "2025-04-07T15:36:39.330Z",
+                "updatedAt": "2026-03-09T17:06:30.486Z",
+                "DataDictionary": {
+                    "_id": "6631fa5d414aa327d3d372aa",
+                    "name": "SAVVI Dictionary",
+                    "prefix": "savviD",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 1,
+                    "createdAt": "2024-05-01T08:16:29.391Z",
+                    "updatedAt": "2026-03-11T08:26:13.047Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/dictionary#"
+                }
+            }
+        },
+        {
+            "name": "FromDate",
+            "description": "A date from which the Household is known to be formed.",
+            "type": "data type",
+            "dataType": "date",
+            "occurs": "once",
+            "_id": "663204bb414aa327d3d37b69"
+        },
+        {
+            "name": "ToDate",
+            "description": "A date after which the Household may not be formed.",
+            "dataType": "date",
+            "occurs": "once",
+            "_id": "663204bb414aa327d3d37b6a"
+        }
+    ],
+    "status": "in use",
+    "seq": 19,
+    "_id": "663201f2414aa327d3d37a59",
+    "createdAt": "2025-04-07T15:36:39.462Z",
+    "updatedAt": "2025-04-07T15:36:39.462Z",
+    "Links": [
+        {
+            "name": "RiskFactorDescribesHousehold",
+            "label": "describes",
+            "inverseLabel": "described by",
+            "idConceptFrom": "66190885ae822d377fe41abd",
+            "idConceptTo": "66191893ae822d377fe423f1",
+            "status": "in use",
+            "seq": 57,
+            "_id": "661a4c38ae822d377fe434af",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Risk Factor",
+                "description": "A single fact about a Person or Household that can be combined with others to\ncategorise the risk of a VULNERABILITY , and predict NEEDs.",
+                "notes": "Examples of RISK FACTORs include\n\n* Lives Alone\n* has a Blue Badge\n* has Rent Arrears\n* Not Registered with a GP\n* No Adult in Household in Employment\nRISK FACTORs can also be ‘protective’ - that is, information that demonstrates that a risk is reduced, or is already being managed.\n\n  \nA RISK-FACTOR is a type of ATTRIBUTE so that it can be represented as a single fact about a Person or Household; preferably boolean but could have a single value that can be acted on in a Rules Engine.\n\n  \nATTRIBUTEs support data-minimisation so that only the necessary information is passed, using a precise definition.\n\n  \nATTRIBUTEs are also useful for other uses such as establishing eligibility for a Service.  ",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "66190f33ae822d377fe41ca5"
+                    }
+                ],
+                "status": "in use",
+                "seq": 94,
+                "_id": "66190885ae822d377fe41abd",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Household",
+                "description": "A collection of PERSONs who live together at the same RESIDENCE.",
+                "notes": "See definition [https://dictionary.cambridge.org/dictionary/english/household](https://dictionary.cambridge.org/dictionary/english/household)\n\nSome use cases may constrain this definition further, such as **...**\n\n**The** [**ONS definition**](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/articles/familiesandhouseholdsstatisticsexplained/2021-03-02)\n\nOne person living alone, or a group of people (not necessarily related) living at the same address who share cooking facilities and share a living room, sitting room or dining area.\n\n**The** [**Individualised Learner Record definition**](https://guidance.submit-learner-data.service.gov.uk/20-21/psm/article/definitions-used-for-household-data)\n\nA household is defined as a housekeeping unit or, operationally, as a social unit:\n\n* Having common arrangements;\n* Sharing household expenses or daily needs;\n* In a shared common residence.\n\nA household includes either one person living alone or a group of people, not necessarily related, living at the same address with common housekeeping, i.e. sharing at least one meal per day or sharing a living or sitting room.",
+                "proposals": "  \n  ",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 96,
+                "_id": "66191893ae822d377fe423f1",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "about",
+            "label": "about",
+            "inverseLabel": "subject of",
+            "idConceptFrom": "661a5167ae822d377fe43f00",
+            "idConceptTo": "66191893ae822d377fe423f1",
+            "status": "deprecated",
+            "seq": 113,
+            "_id": "661a520fae822d377fe444b7",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Case",
+                "description": "A container for information established to manage one or more NEEDs for a PERSON or HOUSEHOLD, through which events, evidence, activities, and decisions are recorded and tracked over time in order to achieve an intended OUTCOME.",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657832790d8f43a6ba086a2b"
+                    }
+                ],
+                "status": "in use",
+                "seq": 98,
+                "_id": "661a5167ae822d377fe43f00",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-01-26T11:20:24.403Z",
+                "notes": "",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Household",
+                "description": "A collection of PERSONs who live together at the same RESIDENCE.",
+                "notes": "See definition [https://dictionary.cambridge.org/dictionary/english/household](https://dictionary.cambridge.org/dictionary/english/household)\n\nSome use cases may constrain this definition further, such as **...**\n\n**The** [**ONS definition**](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/articles/familiesandhouseholdsstatisticsexplained/2021-03-02)\n\nOne person living alone, or a group of people (not necessarily related) living at the same address who share cooking facilities and share a living room, sitting room or dining area.\n\n**The** [**Individualised Learner Record definition**](https://guidance.submit-learner-data.service.gov.uk/20-21/psm/article/definitions-used-for-household-data)\n\nA household is defined as a housekeeping unit or, operationally, as a social unit:\n\n* Having common arrangements;\n* Sharing household expenses or daily needs;\n* In a shared common residence.\n\nA household includes either one person living alone or a group of people, not necessarily related, living at the same address with common housekeeping, i.e. sharing at least one meal per day or sharing a living or sitting room.",
+                "proposals": "  \n  ",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 96,
+                "_id": "66191893ae822d377fe423f1",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "HouseholdHasResidence",
+            "label": "resides at",
+            "inverseLabel": "residence of",
+            "idConceptFrom": "66191893ae822d377fe423f1",
+            "idConceptTo": "66191accae822d377fe428e5",
+            "status": "in use",
+            "seq": 66,
+            "_id": "661a5822ae822d377fe45127",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Household",
+                "description": "A collection of PERSONs who live together at the same RESIDENCE.",
+                "notes": "See definition [https://dictionary.cambridge.org/dictionary/english/household](https://dictionary.cambridge.org/dictionary/english/household)\n\nSome use cases may constrain this definition further, such as **...**\n\n**The** [**ONS definition**](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/articles/familiesandhouseholdsstatisticsexplained/2021-03-02)\n\nOne person living alone, or a group of people (not necessarily related) living at the same address who share cooking facilities and share a living room, sitting room or dining area.\n\n**The** [**Individualised Learner Record definition**](https://guidance.submit-learner-data.service.gov.uk/20-21/psm/article/definitions-used-for-household-data)\n\nA household is defined as a housekeeping unit or, operationally, as a social unit:\n\n* Having common arrangements;\n* Sharing household expenses or daily needs;\n* In a shared common residence.\n\nA household includes either one person living alone or a group of people, not necessarily related, living at the same address with common housekeeping, i.e. sharing at least one meal per day or sharing a living or sitting room.",
+                "proposals": "  \n  ",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 96,
+                "_id": "66191893ae822d377fe423f1",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Residence",
+                "description": "A home of a PERSON",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "657832570d8f43a6ba086a19"
+                    }
+                ],
+                "status": "in use",
+                "seq": 59,
+                "_id": "66191accae822d377fe428e5",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "HouseholdComposedFromPerson",
+            "label": "composed from",
+            "inverseLabel": "part of",
+            "idConceptFrom": "66191893ae822d377fe423f1",
+            "idConceptTo": "661919ffae822d377fe42480",
+            "status": "in use",
+            "seq": 67,
+            "_id": "661a5b42ae822d377fe45349",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Household",
+                "description": "A collection of PERSONs who live together at the same RESIDENCE.",
+                "notes": "See definition [https://dictionary.cambridge.org/dictionary/english/household](https://dictionary.cambridge.org/dictionary/english/household)\n\nSome use cases may constrain this definition further, such as **...**\n\n**The** [**ONS definition**](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/articles/familiesandhouseholdsstatisticsexplained/2021-03-02)\n\nOne person living alone, or a group of people (not necessarily related) living at the same address who share cooking facilities and share a living room, sitting room or dining area.\n\n**The** [**Individualised Learner Record definition**](https://guidance.submit-learner-data.service.gov.uk/20-21/psm/article/definitions-used-for-household-data)\n\nA household is defined as a housekeeping unit or, operationally, as a social unit:\n\n* Having common arrangements;\n* Sharing household expenses or daily needs;\n* In a shared common residence.\n\nA household includes either one person living alone or a group of people, not necessarily related, living at the same address with common housekeeping, i.e. sharing at least one meal per day or sharing a living or sitting room.",
+                "proposals": "  \n  ",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 96,
+                "_id": "66191893ae822d377fe423f1",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Person",
+                "description": "An Individual who may be vulnerable.",
+                "proposals": "",
+                "SuperConcepts": [
+                    {
+                        "idConcept": "6578341b0d8f43a6ba086b76"
+                    }
+                ],
+                "status": "in use",
+                "seq": 97,
+                "_id": "661919ffae822d377fe42480",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "NeedOfHousehold",
+            "label": "of",
+            "inverseLabel": "has need",
+            "idConceptFrom": "661906c3ae822d377fe41a6f",
+            "idConceptTo": "66191893ae822d377fe423f1",
+            "status": "in use",
+            "seq": 118,
+            "_id": "661a5d6eae822d377fe45ad2",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Need",
+                "description": "An unmet requirement of a Person or Household that can be addressed.",
+                "notes": "Examples of NEEDs include\n\n* secure housing\n* managing debt\n* ensure take up of benefits\n* to be evacuated during a flood\nThe [Supporting Families programme](https://www.gov.uk/government/publications/supporting-families-programme-guidance-2022-to-2025/chapter-3-the-national-supporting-families-outcome-framework#getting-a-good-education) lists 34 NEEDs including\n\n* parenting support\n* support with their finances\n* achieve at least 90% school attendance",
+                "proposals": "",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 38,
+                "_id": "661906c3ae822d377fe41a6f",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Household",
+                "description": "A collection of PERSONs who live together at the same RESIDENCE.",
+                "notes": "See definition [https://dictionary.cambridge.org/dictionary/english/household](https://dictionary.cambridge.org/dictionary/english/household)\n\nSome use cases may constrain this definition further, such as **...**\n\n**The** [**ONS definition**](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/articles/familiesandhouseholdsstatisticsexplained/2021-03-02)\n\nOne person living alone, or a group of people (not necessarily related) living at the same address who share cooking facilities and share a living room, sitting room or dining area.\n\n**The** [**Individualised Learner Record definition**](https://guidance.submit-learner-data.service.gov.uk/20-21/psm/article/definitions-used-for-household-data)\n\nA household is defined as a housekeeping unit or, operationally, as a social unit:\n\n* Having common arrangements;\n* Sharing household expenses or daily needs;\n* In a shared common residence.\n\nA household includes either one person living alone or a group of people, not necessarily related, living at the same address with common housekeeping, i.e. sharing at least one meal per day or sharing a living or sitting room.",
+                "proposals": "  \n  ",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 96,
+                "_id": "66191893ae822d377fe423f1",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        },
+        {
+            "name": "VulnerabilityOfHousehold",
+            "label": "of",
+            "inverseLabel": "has vulnerability",
+            "idConceptFrom": "659d51572deb9564771d98b7",
+            "idConceptTo": "66191893ae822d377fe423f1",
+            "status": "in use",
+            "seq": 97,
+            "_id": "6628f764f29ec56d1b43f8bb",
+            "createdAt": "2025-04-07T15:45:03.557Z",
+            "updatedAt": "2025-04-07T15:45:03.557Z",
+            "ConceptModel": {
+                "_id": "659d50a72deb9564771d98a5",
+                "name": "SAVVI Concept Model",
+                "prefix": "savvi",
+                "idUser": 1,
+                "status": "published",
+                "seq": 2,
+                "createdAt": "2024-01-09T13:56:55.191Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "__v": 0,
+                "namespace": "http://def.savviuk.org/concepts#"
+            },
+            "ConceptFrom": {
+                "name": "Vulnerability",
+                "description": "The increased risk of a poor outcome.",
+                "notes": "VULNERABILITYs might include\n\n* becoming homeless\n* being unsafe during adverse weather such as a flood\n* children disadvantaged by poverty\nThe [Supporting Families programme](https://www.gov.uk/government/publications/supporting-families-programme-guidance-2022-to-2025/chapter-3-the-national-supporting-families-outcome-framework#getting-a-good-education) call these “Headline Outcomes”, with examples such as\n\n* getting a good education\n* children safe from abuse and exploitation",
+                "proposals": "",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 89,
+                "_id": "659d51572deb9564771d98b7",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2025-04-07T15:45:03.557Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            },
+            "ConceptTo": {
+                "name": "Household",
+                "description": "A collection of PERSONs who live together at the same RESIDENCE.",
+                "notes": "See definition [https://dictionary.cambridge.org/dictionary/english/household](https://dictionary.cambridge.org/dictionary/english/household)\n\nSome use cases may constrain this definition further, such as **...**\n\n**The** [**ONS definition**](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/articles/familiesandhouseholdsstatisticsexplained/2021-03-02)\n\nOne person living alone, or a group of people (not necessarily related) living at the same address who share cooking facilities and share a living room, sitting room or dining area.\n\n**The** [**Individualised Learner Record definition**](https://guidance.submit-learner-data.service.gov.uk/20-21/psm/article/definitions-used-for-household-data)\n\nA household is defined as a housekeeping unit or, operationally, as a social unit:\n\n* Having common arrangements;\n* Sharing household expenses or daily needs;\n* In a shared common residence.\n\nA household includes either one person living alone or a group of people, not necessarily related, living at the same address with common housekeeping, i.e. sharing at least one meal per day or sharing a living or sitting room.",
+                "proposals": "  \n  ",
+                "SuperConcepts": [],
+                "status": "in use",
+                "seq": 96,
+                "_id": "66191893ae822d377fe423f1",
+                "createdAt": "2025-04-07T15:45:03.557Z",
+                "updatedAt": "2026-02-15T10:05:03.578Z",
+                "ConceptModel": {
+                    "_id": "659d50a72deb9564771d98a5",
+                    "name": "SAVVI Concept Model",
+                    "prefix": "savvi",
+                    "idUser": 1,
+                    "status": "published",
+                    "seq": 2,
+                    "createdAt": "2024-01-09T13:56:55.191Z",
+                    "updatedAt": "2026-02-15T10:05:03.578Z",
+                    "__v": 0,
+                    "namespace": "http://def.savviuk.org/concepts#"
+                }
+            }
+        }
+    ],
+    "Revisions": [],
+    "LogicalModel": {
+        "_id": "6631f774414aa327d3d36fe9",
+        "name": "SAVVI Logical Model",
+        "prefix": "savviL",
+        "idUser": 1,
+        "status": "published",
+        "seq": 1,
+        "createdAt": "2024-05-01T08:04:04.933Z",
+        "updatedAt": "2026-03-11T08:27:17.133Z",
+        "__v": 0,
+        "namespace": "http://def.savviuk.org/logical#",
+        "id": "6631f774414aa327d3d36fe9",
+        "uri": "http://def.digitalservicedesigner.com/logicalmodel/1",
+        "Owner": {
+            "id": 1,
+            "username": "savvi",
+            "organisation": "SAVVI Team",
+            "uriOrganisation": "http://id.savviuk.org/organisations/savvi"
+        },
+        "Version": {
+            "_id": "69c419239f84c55e298e9861",
+            "idAbout": "6631f774414aa327d3d36fe9",
+            "name": "1.0.1 - Baseline",
+            "description": "For publication by the Government Digital Service as the baseline for the Vulnerability Working Group to continue to test and develop.\n\nimproved definition of 'Extent' in the Place entity.",
+            "type": "logicalmodel",
+            "idUser": 1,
+            "seq": 59,
+            "createdAt": "2026-03-25T17:19:31.261Z",
+            "updatedAt": "2026-03-25T17:19:31.261Z",
+            "__v": 0
+        }
+    }
+}

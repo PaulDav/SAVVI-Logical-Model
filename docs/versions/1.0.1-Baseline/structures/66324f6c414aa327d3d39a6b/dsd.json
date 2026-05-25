@@ -1,0 +1,35 @@
+{
+    "name": "Case Outcome",
+    "Attributes": [
+        {
+            "name": "Code",
+            "description": "",
+            "dataType": "lookup",
+            "occurs": "once",
+            "required": "yes",
+            "_id": "66325050414aa327d3d39aa8"
+        },
+        {
+            "name": "Description",
+            "dataType": "text",
+            "occurs": "once",
+            "_id": "66325050414aa327d3d39aa9"
+        }
+    ],
+    "status": "in use",
+    "_id": "66324f6c414aa327d3d39a6b",
+    "createdAt": "2025-04-07T15:36:39.330Z",
+    "updatedAt": "2025-04-07T15:36:39.330Z",
+    "DataDictionary": {
+        "_id": "6631fa5d414aa327d3d372aa",
+        "name": "SAVVI Dictionary",
+        "prefix": "savviD",
+        "idUser": 1,
+        "status": "published",
+        "seq": 1,
+        "createdAt": "2024-05-01T08:16:29.391Z",
+        "updatedAt": "2026-03-11T08:26:13.047Z",
+        "__v": 0,
+        "namespace": "http://def.savviuk.org/dictionary#"
+    }
+}
